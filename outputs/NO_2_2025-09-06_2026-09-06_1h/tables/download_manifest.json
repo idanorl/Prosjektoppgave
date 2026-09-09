@@ -1,0 +1,4619 @@
+[
+  {
+    "column": "load_actual_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.078171+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20250905T2200_20250919T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20250906_20250920.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "11a29d4548fb7bd2dfac064b4549115e2d6461702fa9d72f2c76f35dbcda1342",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.155299+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20250919T2200_20251003T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20250920_20251004.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "7013f9d730b4a90b653c2ff1f427c9f4304a9ed8d490da203ec8af0e5cee5143",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.213746+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251003T2200_20251017T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251004_20251018.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "829fb1dd788da083e918b34ffac85443081de17962e57d66d7fbd0b8440f1259",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.257792+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251017T2200_20251031T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251018_20251031.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "9b000707805a0e7f5508f97f71a07aefd4e0bbd826851a1f61ceac90f6ab6375",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.336853+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251031T2200_20251114T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251031_20251114.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "70e68afbe14dc83955c1c0594242dee91eb172b149f72aaf306377136d589ee4",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.381717+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251114T2200_20251128T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251114_20251128.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "aeefba675294e8830b66c94b7efdea95e18b577bea5f59ddbc936fff648dfa6d",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.449416+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251128T2200_20251212T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251128_20251212.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "2fcc66b922a8e297ad253c993af80a4cf1b16e138101e0506ae0afeb236674d6",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.505278+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251212T2200_20251226T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251212_20251226.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "87fe395c74bfa4e8802ce0f6180973812e586a9b8e3a05841e30f41edfb2d899",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.566143+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20251226T2200_20260109T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20251226_20260109.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "2d598d452a571f92153686182d662e3840d50330f6df2a54336fe22e4c0218a8",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.626753+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260109T2200_20260123T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260109_20260123.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "9d53d3d5574ebb3af437f3b095593aa24f2ad31aa94914bfd514ed61f4b90936",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.680581+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260123T2200_20260206T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260123_20260206.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "6a6c7359cf3eea885c6db83de002c5a55b1e37278e0e791a0118a6c813c417d3",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.742661+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260206T2200_20260220T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260206_20260220.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "dd61126878d4b2169d1994e1f323723ceef02c79be7c620a6256d9474d4d3be4",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.812346+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260220T2200_20260306T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260220_20260306.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "36486ec1a2126729ad8714ca017c6530a1b00a2bb431289cf2ee8ce107cab5cd",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.874544+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260306T2200_20260320T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260306_20260320.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "3340c60d70bd331b832527a024c4a1aa8ddc3798879b1e57be7240401b972477",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.927772+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260320T2200_20260403T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260320_20260404.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "47c9a0c14e1c3a671b50bbd15581f16dc1ac87d29d5d8cdc50e44995912fe6c4",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.997755+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260403T2200_20260417T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260404_20260418.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "2e2db34ea500a70c6e030ff908aa155e740d352793dfcff0df85ef88877772d9",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.060535+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260417T2200_20260501T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260418_20260502.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "9d7c364b57184cdef11eb0f105bc0b78a39c33f24a45c58c22740f5c6bfdf8d8",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.125801+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260501T2200_20260515T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260502_20260516.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "5f7a5dfe8d5f76699a13543f5f2920802822281aa81b64aa806a3cb0c79d4c6a",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.178485+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260515T2200_20260529T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260516_20260530.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "6048caa13356d4d0a903c6c319f9fcb50a7fb527edbdedca30515b5737fe6161",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.251660+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260529T2200_20260612T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260530_20260613.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "cda7810d393fc5c5486378282f90cd728034524c9e76b8b4f9b31e8ea39f3a4c",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.318983+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260612T2200_20260626T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260613_20260627.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "df9159584245a7056dd27ececc82b3952533b7b3213683be2f8116dd1c94ecd3",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.378282+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260626T2200_20260710T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260627_20260711.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "5c9c06481d89ffb7869b0bd169e03e5f282db2cdd4477e3a9e230764e0e4da14",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.427086+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260710T2200_20260724T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260711_20260725.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "ca32cd1884ccb4bea74249cd846adaef1d55defe55634993270d00784c4903c9",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.474391+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260724T2200_20260807T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260725_20260808.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "e48b2bcbb72af0b4ba418c627428e1452e7b4ac521655bcdd1fca23be8f71937",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.536889+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260807T2200_20260821T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260808_20260822.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "4d1ec336a3ed263b9f229f66ac6aa1eac22d5f843e246d93d7c77084ec39428e",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.592808+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260821T2200_20260904T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260822_20260905.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "de4852f1f1eb5f4cc195f1c2954276126db42e4b479de7eba9ad1f17ebd25c5a",
+    "rows": 1344
+  },
+  {
+    "column": "load_actual_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_actual",
+      "method": "query_load",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.648401+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260904T2200_20260905T2200.csv",
+    "original_path": "Data\\entsoe_no2\\faktisk_MW_20260905_20260906.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "14764c7ccbba285941444b14ba0ad4989a1cae40e09d0434b84a7f53e2a2aa39",
+    "rows": 96
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.078478+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20250905T2200_20250919T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20250906_20250920.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "ce6c7c47f6a73d4496a85ae43a31af0d7ae14e356f806887af72ecf2661e7d5a",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.157704+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20250919T2200_20251003T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20250920_20251004.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "fb340c7fe45b0081c8feef6215a063c55d2b7eed6e8e4bfedcdae83e7e0eddb0",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.246253+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251003T2200_20251017T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251004_20251018.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "c59a4abf6966d1665b1cdc2deeaad9c78fb0ce66058cbe6de6837375463eba57",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.305435+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251017T2200_20251031T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251018_20251031.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "15b58bdae5f0cc4f9eb7d1bfc449d1ff5ab89923712bb5346d7867bf94566ffe",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.372048+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251031T2200_20251114T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251031_20251114.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "fd1f1e1d4fc07e67a434c943395eada8c16128b843ce8e9ab24a2a2cd4dd0c82",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.438612+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251114T2200_20251128T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251114_20251128.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "91d30d6f626c83b72a68692c4e1707493c67a1e6881fb1e5cb6c2a0286d56a28",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.496556+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251128T2200_20251212T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251128_20251212.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "3249d069ac042ce8c1731f87d48d5d02ac69d89871eba4b1158e3cc685450d21",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.557650+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251212T2200_20251226T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251212_20251226.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "12fba75e1f63dc93fbd6a611d8af6a86918d6f2bcdd33d19fe1cc7d184ed1c23",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.615680+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251226T2200_20260109T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20251226_20260109.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "9c8198169c427e4ba08aa39c053986acc3482d17e7c4d94a929ea9da174a8e61",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.680991+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260109T2200_20260123T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260109_20260123.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "feaab61eb822b32d6d666407df46dd8de7770b7029b9fc8e46d7389ddeabe638",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.762322+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260123T2200_20260206T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260123_20260206.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "ae866d463f4a10a9775e900bb77f2e37c85b08aff39cd5b401285c825de48cc4",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.814220+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260206T2200_20260220T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260206_20260220.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "cca7a88b68f6fe1c821429618dbbc9ab32996590a97fe10a98256de63d819d60",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.878529+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260220T2200_20260306T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260220_20260306.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "18d007624d26db246c15e044479b7b5e79162af9fb5593b7ec38297ee2c1614b",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.958399+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260306T2200_20260320T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260306_20260320.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "493f41c886d98127d27112bac7e59f25191f124ddfdbf00462139be8ce6d84cd",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.010869+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260320T2200_20260403T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260320_20260404.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "87d68a16c36fd7cf509dbe4111c02b21e701009c4fc3762f12c7ff286bc29af7",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.081899+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260403T2200_20260417T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260404_20260418.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "bc8462952582438bac1d0b657766549942ad5cf7ee1ba3c12daf81bd03375861",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.158243+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260417T2200_20260501T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260418_20260502.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "af586b435c4eddb13d2730dfa37d5c91fbb1e12fa23a05963229d758de70cd31",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.210193+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260501T2200_20260515T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260502_20260516.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "77f3953769371bd26a175ca1d273314a4acfcf29dccbae7a96d2703ac857462d",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.262106+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260515T2200_20260529T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260516_20260530.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "013c1964b2ce0a0d4b6646d579da643af87dc7c14d772bcdaee4683e2dbc80ce",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.338511+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260529T2200_20260612T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260530_20260613.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "331605bb1880f199e2382b59c740d457728eaaa7c5444e38aa36818bcb110ee5",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.408081+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260612T2200_20260626T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260613_20260627.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "327f31109374beac22aba9a54000461960b4bb8622cb7622860b6b7e53001c7a",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.465208+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260626T2200_20260710T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260627_20260711.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "aae2ec5160ba898d57d301e8a7c28a5ff13ce5f271721b7e88c20fe5ed1aec5f",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.529732+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260710T2200_20260724T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260711_20260725.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "ee9993e0aa62495e5cdd292d766897906dfed2b5d21e79a905b4a9d2e90313be",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.588607+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260724T2200_20260807T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260725_20260808.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "8bdea1416e29645962f108a24b3870ec10f30d0eba72171aea93608ad00a9fa1",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.641741+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260807T2200_20260821T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260808_20260822.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "798443c2cb8b52fc5e9dfe88fe75f64a395207dab01f5866dccfd1efe452a0da",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.688610+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260821T2200_20260904T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260822_20260905.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "59482f18c95088cd6b67f81236562cb6dadc4095efaa38ab6b1a98b771f1422e",
+    "rows": 1344
+  },
+  {
+    "column": "load_forecast_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "load_forecast",
+      "method": "query_load_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "load_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.746859+00:00",
+    "status": "legacy_csv",
+    "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20260904T2200_20260905T2200.csv",
+    "original_path": "Data\\entsoe_no2\\prognose_MW_20260905_20260906.csv",
+    "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+    "sha256": "8d9713c2b7d8969918fc7b9252dc0a25be0389d8829a45692b303a8732445ec3",
+    "rows": 96
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:39.078007+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20250905T2200_20250919T2200.xml",
+    "sha256": "24a28327868ac544b587e84a563fa278f5a1a7dbab2c971abfeb06e86404b11c",
+    "rows": 1342
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:41.959798+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20250919T2200_20251003T2200.xml",
+    "sha256": "a081dad60d7ed3d957213365e751d8c59981a059033d47c1cc04a9395b5d6584",
+    "rows": 1342
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:44.559176+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251003T2200_20251017T2200.xml",
+    "sha256": "b4d9023afd8e8d44bea754b08ddea1dc2362d00e46e4cad9d4b3509e97eb4df6",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:47.462503+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251017T2200_20251031T2200.xml",
+    "sha256": "ce4dc09315610f93d45ecfea3cd2213bd74adbb5ccb7fc38224ee4901560fbd4",
+    "rows": 1339
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:49.630137+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251031T2200_20251114T2200.xml",
+    "sha256": "c393b3c1c3f96130cda97d7163f7488c683b1d41f6fb68f0558dea9c7802cd2e",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:52.654332+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251114T2200_20251128T2200.xml",
+    "sha256": "0932ef53d7879c417db27f47931b949d87ba4fcde8167b4414c10ce7072ee0b5",
+    "rows": 1342
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T14:59:58.264906+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251128T2200_20251212T2200.xml",
+    "sha256": "ef65da0b0cb3978bc04b44832fedd0671fb9bd8a110ed08d44581ffa6bffd2fc",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:00:04.630612+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251212T2200_20251226T2200.xml",
+    "sha256": "4dfb09918d8bc47eb69a4543133e82026edff01f14bccf23d9854c7df02ec309",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:00:22.751480+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20251226T2200_20260109T2200.xml",
+    "sha256": "b57f687a812b0b882e80e6140b9e81dc5fc9691faf5219613cf730a26158e574",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:00:50.149288+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260109T2200_20260123T2200.xml",
+    "sha256": "f9a61215ad28500de198b13eee7d0530820b6cca4f6f81cde8fc15202b7a2857",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:01:15.112597+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260123T2200_20260206T2200.xml",
+    "sha256": "46ef4dc5a09e57c433ebb489b85b7268b3dc66f914ee2f84a95260f1f2831435",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:01:48.026770+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260206T2200_20260220T2200.xml",
+    "sha256": "ec731fbe77caeb5315e37756f6ed69ab72a0f11612d70c7dbe9a6ba6aa9806e1",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:02:20.949983+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260220T2200_20260306T2200.xml",
+    "sha256": "24af447e9856ea47c83c308b0154fb648a7c74462db04281590a7f73eed5bc5c",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:02:32.993760+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260306T2200_20260320T2200.xml",
+    "sha256": "c7d22b071ce78a1f0624db84b84bfde6f3745a28da8904fe87e523d0f396105a",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:02:53.159295+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260320T2200_20260403T2200.xml",
+    "sha256": "259452931616a35ba6d7a2c320ceb94ec84e91db7d3d7b0b5697a0983f8c3a9b",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:03:12.786605+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260403T2200_20260417T2200.xml",
+    "sha256": "523b0f8cdbb5169cc155c5752f0d8136d89b9052b119277de2aa1ab0afae12fe",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:03:35.552752+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260417T2200_20260501T2200.xml",
+    "sha256": "b86b5093c30a1359ac206b1444e924dee1493b66c36b05b053f2fa91cce67b23",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:03:39.995978+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260501T2200_20260515T2200.xml",
+    "sha256": "be409ccb43f98ea50e844fc82bcc7b2249792597359bf439918f9f7009ea2df0",
+    "rows": 1328
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:03:43.098572+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260515T2200_20260529T2200.xml",
+    "sha256": "b4cd944a5a9e30fb544b44b64e95e0b341f357883bd7adb0b20f64367ff13428",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:10.611860+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260529T2200_20260612T2200.xml",
+    "sha256": "786658dd8563dd3e8a0bb8ee0f1d4645ec0fb3e99defdd52a6108f375fa73958",
+    "rows": 1341
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:18.789440+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260612T2200_20260626T2200.xml",
+    "sha256": "93ee8bc70609c6ea8d903b51547714f88840c7fa34c10e8c3f8a8f29abd81059",
+    "rows": 1337
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:36.901604+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260626T2200_20260710T2200.xml",
+    "sha256": "3b28a8460996de1e46b2b50303251220bc59de3be09ab78802c8f8261589c354",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:45.538993+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260710T2200_20260724T2200.xml",
+    "sha256": "35a242cfb63a8b816b569980171c485f7f0a78576acf72c47393dfe2429badd5",
+    "rows": 1324
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:45.813566+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260724T2200_20260807T2200.xml",
+    "sha256": "56e0ebdf6726213f06b9aee0d5b6d0a8c20c6ef1b6a3601d7939e4dc7ec2f072",
+    "rows": 1343
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:07.637134+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260807T2200_20260821T2200.xml",
+    "sha256": "db40659a3be855e05efb0ebd356fe1f1917f5c781dd7a78052421c42bae27cc9",
+    "rows": 1344
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:31.137781+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260821T2200_20260904T2200.xml",
+    "sha256": "defedd60e945d41472c1957d10509e7a89436ed9c79603e4e028d88f40c39a77",
+    "rows": 1328
+  },
+  {
+    "column": "wind_actual_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_actual",
+      "method": "query_generation",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_actual_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:31.444600+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260904T2200_20260905T2200.xml",
+    "sha256": "396232325b6011e39d7a2e94b0686abf180ae32f7177dcfc4572e4e57b48e646",
+    "rows": 96
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.750500+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20250905T2200_20250919T2200.xml",
+    "sha256": "f74d28f64f2985e8434997ab90dd748c775d5fd8f68b3f6f72b228769bf9b4fd",
+    "rows": 1343
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:45.597257+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20250919T2200_20251003T2200.xml",
+    "sha256": "e53df780cbab1b6610d9850509bd66a3d2816ce82f89d462592ba1888bba4acf",
+    "rows": 1343
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:48.291962+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251003T2200_20251017T2200.xml",
+    "sha256": "3c7b0f8f688dbf6efd3411292191cff9456d1ca1771b059bd8fdee3735fef510",
+    "rows": 1342
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:52.002656+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251017T2200_20251031T2200.xml",
+    "sha256": "0cf7af29d642832293e6cce2fe2511e126839cc2e4080b8384e691a7576d9568",
+    "rows": 1256
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:55.904187+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251031T2200_20251114T2200.xml",
+    "sha256": "8e015ad1488b68db18962eee083d48d815d9cde49b8d7446c3d19fa7a72d855e",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:01.044828+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251114T2200_20251128T2200.xml",
+    "sha256": "cbf0d8f06e1f51199ec71b9d618c76ecd14969ab89fce698b0aa83cf11e26e7a",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:15.148251+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251128T2200_20251212T2200.xml",
+    "sha256": "4b41705ac7b5b9aed0ad1867889c56004e2a54539f4d4d7f1050ae225c9143e9",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:33.268632+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251212T2200_20251226T2200.xml",
+    "sha256": "1a2cf651020c3cd5883d792565b792e2a01c1df5b48fb51932dd07e85e18d92e",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:12:44.816653+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20251226T2200_20260109T2200.xml",
+    "sha256": "1113883480bdc3d2836bd545e325a2d5c8980cc8d50a2baf22046e23399abb3f",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:04.697885+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260109T2200_20260123T2200.xml",
+    "sha256": "942e9bc562f2dde2e402e3a27c0dc19407bbff207a67d9346053fe6303200a61",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:11.190337+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260123T2200_20260206T2200.xml",
+    "sha256": "485478ce75ed0692cc8262fc76d20603df7fc7f838b78dc6073925b2a9d2ec33",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:39.401762+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260206T2200_20260220T2200.xml",
+    "sha256": "5dab13f41a21a1abbc4a3540477a82b4f963f7e89659523590673c4a18a8cddb",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:12.044810+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260220T2200_20260306T2200.xml",
+    "sha256": "fc645c2b95bfa460df4ca55371eea8f97157cf0759e927a4b270f3a4d29f048f",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:20.434254+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260306T2200_20260320T2200.xml",
+    "sha256": "60f65d263c7193037ce43934ee8a52b2ac44985936e88128a84ce2f21073d09d",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:31.623807+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260320T2200_20260403T2200.xml",
+    "sha256": "2d8391abae389ff05cde864cadc49004c0298b84d78632ceb616a7137992adbb",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:48.181802+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260403T2200_20260417T2200.xml",
+    "sha256": "f06c2a0ebf1fdfa888a65b84571ec6b5741e52b45fccd00073881782292e7dad",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:04.005336+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260417T2200_20260501T2200.xml",
+    "sha256": "de9cc9aac996dfff8154649bec8fa5fc20273cad8dccce77dc2915c707853a36",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:08.783023+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260501T2200_20260515T2200.xml",
+    "sha256": "073aaae903bd5e5412e459ffa0745bd3dfe219ee65c5e9e328bfe28a98ddcf86",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:22.037961+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260515T2200_20260529T2200.xml",
+    "sha256": "e571a5d473393d551e93ad60a7efd2827f9644916e5b925ead7d0016846bc0d9",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:25.154642+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260529T2200_20260612T2200.xml",
+    "sha256": "4d5d3a212ebe3790f2aa6b0911d6ef9e2373b6f4ef2012e8082beac51e13019a",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:53.308720+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260612T2200_20260626T2200.xml",
+    "sha256": "c383cdda4d26f4082dbd9651dd1771054e57d4585f224e3fe320d62e4874cf02",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:04:20.114198+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260626T2200_20260710T2200.xml",
+    "sha256": "e0c522b97350ed96bdf8c0bbda1e5bfbd79b47907c0eaf49b51c557a8b351657",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:04:31.240589+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260710T2200_20260724T2200.xml",
+    "sha256": "b667ba377def5960d2a7cf6f56a36be1473248154d97b04a749f10180de76be4",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:04:31.730904+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260724T2200_20260807T2200.xml",
+    "sha256": "4d08f8354f64b6702cee8d35f9e1861060bce5d633e7a419df40780f7578e0dd",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:04:42.628658+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260807T2200_20260821T2200.xml",
+    "sha256": "676a19b0c96d942e244189c37ffb391fe900c81df18b8c86b2d7c930cd60c554",
+    "rows": 1344
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:05:04.341318+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260821T2200_20260904T2200.xml",
+    "sha256": "eb4924356afaff9fd6f2e438cd77fbe4b3863632062f09cfc9bd7cf4b47cfc86",
+    "rows": 1343
+  },
+  {
+    "column": "wind_forecast_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "wind_forecast",
+      "method": "query_wind_and_solar_forecast",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {
+        "psr_type": "B19"
+      },
+      "column": "wind_forecast_MW",
+      "unit": "MW",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:05:22.063079+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260904T2200_20260905T2200.xml",
+    "sha256": "a579f289dfbf27536a66d90fc082b64e74ae08cace6fb6ca9cf329db9606d43b",
+    "rows": 96
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:40.802794+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20250905T2200_20250919T2200.xml",
+    "sha256": "9cc616f605bd0ac1f1786017925e59a0b38b270072abfa116a59918e7aae4da0",
+    "rows": 334
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:43.606364+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20250919T2200_20251003T2200.xml",
+    "sha256": "ac6d8e193d28b0bbd9825904b0bccf06bd342d14736288523d8cf5cf210e25fe",
+    "rows": 543
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:46.562141+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251003T2200_20251017T2200.xml",
+    "sha256": "ffc5467cefad38a2bb694486619f0f125286e8b6177f6fca23f0e8647a79fc77",
+    "rows": 1310
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:50.582243+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251017T2200_20251031T2200.xml",
+    "sha256": "1833d246a34b085d0b92629666297832235b1c46e2c3974116f561f90405b96c",
+    "rows": 1335
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:52.994852+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251031T2200_20251114T2200.xml",
+    "sha256": "d0fdde2723385fc167b54f6aff999191c3670751d71cbe433746f5673f0a335c",
+    "rows": 1310
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T14:59:58.500926+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251114T2200_20251128T2200.xml",
+    "sha256": "1494c2bd613efccd432de8162ad9d8ba563dcebfe005610eb78ac1739367bf14",
+    "rows": 1335
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:02.988740+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251128T2200_20251212T2200.xml",
+    "sha256": "803f54030cfe47bffae12b5f2d164cbe0e04b5389be0ad41ef3a7e0ac6e598a5",
+    "rows": 1321
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:22.905603+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251212T2200_20251226T2200.xml",
+    "sha256": "1f12de23ae37e97c96582ba638327789c0957de205d7cbafafb012ec4240bffb",
+    "rows": 1310
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:00:47.053548+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20251226T2200_20260109T2200.xml",
+    "sha256": "3ca5cb4757475e75f938412178b474f35671ba980f68fe7ed9737028c0a74d87",
+    "rows": 1331
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:03.816226+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260109T2200_20260123T2200.xml",
+    "sha256": "9695df0a6fbf4e354f1afe606eb9aae47ac1a80b521da6c405e79233c5806dc6",
+    "rows": 1338
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:06.722279+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260123T2200_20260206T2200.xml",
+    "sha256": "0c1810aca236d922a0e64e11f83e5cc7e5f67010f42b003cdf9f22260dfd9c3a",
+    "rows": 1336
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:24.225896+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260206T2200_20260220T2200.xml",
+    "sha256": "d315dc6962bf675b456535bde9ce92fb5fe0b6d47b4368b88057f5cfab8cc33c",
+    "rows": 1332
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:24.948269+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260220T2200_20260306T2200.xml",
+    "sha256": "a91475feda4ec98b29166cba19aa664ed1e0d9de4f5fd425f4c8862dba32cda7",
+    "rows": 1326
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:26.750276+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260306T2200_20260320T2200.xml",
+    "sha256": "991fcee0e73e9bf8389941b522034bb01c4cdb72aa91bf8d947c414ee0d0fb9f",
+    "rows": 1328
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:28.379673+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260320T2200_20260403T2200.xml",
+    "sha256": "c79ab109a35a89c210e1e99c01f2d527e59ae6ebc2a9c4de6da7a9ac64672ff8",
+    "rows": 1327
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:28.578811+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260403T2200_20260417T2200.xml",
+    "sha256": "8f811d73b1bca2f9ff1fa22590f83e7381f70118a0f0dff931b857a5ecb6408b",
+    "rows": 1328
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:30.891787+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260417T2200_20260501T2200.xml",
+    "sha256": "8c7b6febdb4742b34f6422975b6246d1f8f795e719154920e8533816f99fa885",
+    "rows": 1329
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:01:33.096916+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260501T2200_20260515T2200.xml",
+    "sha256": "919219546b561366d22522820bd080453fe8cce54e4451c2cbd88bfdda593a0b",
+    "rows": 1331
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:06.186732+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260515T2200_20260529T2200.xml",
+    "sha256": "1ea63047dee7f63ed9dd1a8320b06254199a7d7d55c40158b3051f1e1c9c1fbe",
+    "rows": 1328
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:11.244453+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260529T2200_20260612T2200.xml",
+    "sha256": "fbdc9991bdd09d407ec1812e1dc07cdc9827cf65ed4602adc5528acec22f89db",
+    "rows": 1335
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:19.385350+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260612T2200_20260626T2200.xml",
+    "sha256": "dc1dd2f4c9389e813bc3d72edbd0cf809761569a168089f480229b6350a7850f",
+    "rows": 1321
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:29.503519+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260626T2200_20260710T2200.xml",
+    "sha256": "ab70d9b3c71cdf4cafee2bdc2c4f1dcff22b3322a9cf7cad6db74d0d460626ca",
+    "rows": 1325
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:02:44.365277+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260710T2200_20260724T2200.xml",
+    "sha256": "0c12c9fb96a0673d8dfaf14d86d67b30443d563e9fcf28389e78cdcc6b7e158e",
+    "rows": 1333
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:06.310547+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260724T2200_20260807T2200.xml",
+    "sha256": "396c3887ee72b3d67bebad2f540bc6b2f023e16ad9fa9d127d360a327d38c037",
+    "rows": 1300
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:13.978113+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260807T2200_20260821T2200.xml",
+    "sha256": "b31ad995733404ef019e005088d78cec00282002e1ad0b7b01e71474554e2681",
+    "rows": 1330
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:39.388497+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260821T2200_20260904T2200.xml",
+    "sha256": "f0bc6f4d5380dc129acff662ddb1966d174c7aaf907a7959597479e61ad30e77",
+    "rows": 1318
+  },
+  {
+    "column": "da_price_EUR_MWh",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "EUR/MWh",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "da_price",
+      "method": "query_day_ahead_prices",
+      "args": [
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "da_price_EUR_MWh",
+      "unit": "EUR/MWh",
+      "basis": "day_ahead"
+    },
+    "downloaded_at": "2026-09-06T15:03:42.870409+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260904T2200_20260905T2200.xml",
+    "sha256": "d67571b97c8f1e72a5c7d5c6c6a88a8336ee83c9c2abf750d1852924f777f7dd",
+    "rows": 94
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:10.268098+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20250905T2200_20250919T2200.xml",
+    "sha256": "d720a1d42a26827733800f5dc46fff18e0fafc3b302798d1c38387c30dd2ceac",
+    "rows": 1179
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:18.797642+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20250919T2200_20251003T2200.xml",
+    "sha256": "dcdff2d9abff111939deb6bed7710db893c533dc0d86d58b232898f428bce640",
+    "rows": 1233
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:36.947548+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251003T2200_20251017T2200.xml",
+    "sha256": "e4e65da58ef71db7d3f60cf08eba056bcf9a2305b92be6581f2808e7c0d5b4fe",
+    "rows": 1110
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:57.300450+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251017T2200_20251031T2200.xml",
+    "sha256": "dfa5aa780c87c31dc7c5b87a9aaa38d3678a0a54f313e36b71350e746153cf09",
+    "rows": 1061
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:04:58.736869+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251031T2200_20251114T2200.xml",
+    "sha256": "95b11967c24495c4392a5a53ee04a14bc140c73d15436838dc725092fceaea0f",
+    "rows": 1129
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:13.650329+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251114T2200_20251128T2200.xml",
+    "sha256": "c105165daedd980acc70fbd40e3087339705b7859a921a83e09c59ae777d5aa7",
+    "rows": 1130
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:16.827860+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251128T2200_20251212T2200.xml",
+    "sha256": "bbf44365718258406353f1e3c9056673150723cb6b037a68a77b393a848b9099",
+    "rows": 1005
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:18.246103+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251212T2200_20251226T2200.xml",
+    "sha256": "c0dc2b6bc8049ee8d8bf6b2f5adedd7d928f1e2f4ab4a7ad2ece17f3478f2580",
+    "rows": 1134
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:18.652079+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20251226T2200_20260109T2200.xml",
+    "sha256": "4d98e99be5fccb303289e796496f36f2ee5e2ee0ddbb48d8f7ee844fc7fd536f",
+    "rows": 997
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:20.217054+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260109T2200_20260123T2200.xml",
+    "sha256": "e46b21eb177dc31e22897e3acc3bd9d284672edd3818864d7fb6ac24bae4f0b2",
+    "rows": 1114
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:21.379252+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260123T2200_20260206T2200.xml",
+    "sha256": "b525123bae42fc76e79e50150ab37be52c4a4d0ab6ab9300387da42d67fbbf36",
+    "rows": 693
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:53.615240+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260206T2200_20260220T2200.xml",
+    "sha256": "34b9a021fe2a5197abb4335e30b873f532565b2a4f69b8f3970c4e241bf92c75",
+    "rows": 856
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:58.060042+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260220T2200_20260306T2200.xml",
+    "sha256": "213d433e2ee42d40c1207d0c59b9dfb3ae6916d7316aac302a2826a74ba62c75",
+    "rows": 569
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:01.854336+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260306T2200_20260320T2200.xml",
+    "sha256": "9b405631ceb0593bce6c7b4c66165d6655d83948da9259ea37f0e454fea59e42",
+    "rows": 776
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:10.423972+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260320T2200_20260403T2200.xml",
+    "sha256": "b60d2f8240ef5d24deddffc1ce6b9139329e29178a257ef4164a7af8dbf28f24",
+    "rows": 584
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:21.779232+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260403T2200_20260417T2200.xml",
+    "sha256": "af47883f6b4d11a75c88a6f1860afbd85a5127c6cd2ee30d8db4ecc38952af14",
+    "rows": 613
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:24.432764+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260417T2200_20260501T2200.xml",
+    "sha256": "1c1b4dbd5a9bd330bc0d00f90a708ec690149c74cd766ce7c24062e3456e0ff8",
+    "rows": 766
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:39.343044+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260501T2200_20260515T2200.xml",
+    "sha256": "e34ffa78bc2b6700894e8799ebcbaece98eb4444462a5f52217e83cbc1edb12d",
+    "rows": 848
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:42.510931+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260515T2200_20260529T2200.xml",
+    "sha256": "2289d84ca99f34f16afae330e644b7893f3e49281acfde9a1543b12ed6628834",
+    "rows": 903
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:03.675975+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260529T2200_20260612T2200.xml",
+    "sha256": "82585919e86ff216270603eca7604572cc41fbac902caa927246f4da5d988243",
+    "rows": 969
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:35.709845+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260612T2200_20260626T2200.xml",
+    "sha256": "62b7c11a4567523c3bd345d720cfe8b1c32ed9331ab56235098fd81469ab0c20",
+    "rows": 833
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:38.881203+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260626T2200_20260710T2200.xml",
+    "sha256": "2cab85028a5e4d1d6f8419ba532443c7bb5f9e70a27c798fb0601e41516cfc8d",
+    "rows": 794
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:41.773427+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260710T2200_20260724T2200.xml",
+    "sha256": "d2c554413fea1bae30b73a0fb4b7fa982e1ee6dcc2dbaa6c1ac97293c7450a0b",
+    "rows": 836
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:46.640724+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260724T2200_20260807T2200.xml",
+    "sha256": "16e01bb793cf3ce669c5f9b28bee10bfaead782f3a25cc2a256a317c5351e813",
+    "rows": 824
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:48.939100+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260807T2200_20260821T2200.xml",
+    "sha256": "270621d1db28de95cf6c4d0970361a6d3c9287bfec4ac2623904bc30e1e6ce5d",
+    "rows": 963
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:51.565314+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260821T2200_20260904T2200.xml",
+    "sha256": "4ecbba0b24c7ef3368ef398cd2efb2a63e255e6b3ab7700329aa1198dbeb2e2b",
+    "rows": 705
+  },
+  {
+    "column": "flow_NO_2_DK_1_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "NO_2",
+        "DK_1"
+      ],
+      "kwargs": {},
+      "column": "flow_NO_2_DK_1_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:55.906363+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260904T2200_20260905T2200.xml",
+    "sha256": "879ce284c91be6783d84746beaacdb23e7c9921cbbd571620bcd2f13e7d5cdf2",
+    "rows": 11
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-09-05T22:00:00+00:00",
+    "end": "2025-09-19T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:22.262148+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20250905T2200_20250919T2200.xml",
+    "sha256": "e9436656b389d5eda037c8043ee5b455cb41a001910ff05cb4b582af453ed9ff",
+    "rows": 227
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-09-19T22:00:00+00:00",
+    "end": "2025-10-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:22.926338+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20250919T2200_20251003T2200.xml",
+    "sha256": "af187660aaa473abe1fd0b8e93c206132d393b990b04205966fd909147cbddf1",
+    "rows": 127
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-10-03T22:00:00+00:00",
+    "end": "2025-10-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:54.185293+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251003T2200_20251017T2200.xml",
+    "sha256": "619c53c9c206ad0651de5fffc888c4cd5ade104690526c6d82c4526f46a2d886",
+    "rows": 248
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-10-17T22:00:00+00:00",
+    "end": "2025-10-31T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:05:57.463664+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251017T2200_20251031T2200.xml",
+    "sha256": "b301e121fbc24dbb7d8a54432d871f802088720f268a3b619d787a18a128ed04",
+    "rows": 453
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-10-31T22:00:00+00:00",
+    "end": "2025-11-14T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:01.463176+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251031T2200_20251114T2200.xml",
+    "sha256": "aabdfd12833d6cebd3f3b45d1874adafeaebc795ed74e538a5b6bb2022a4757d",
+    "rows": 252
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-11-14T22:00:00+00:00",
+    "end": "2025-11-28T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:09.379900+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251114T2200_20251128T2200.xml",
+    "sha256": "b7376330537ac77d098cf64b358b045d60f7fbe547909c8735d234a8ce4f0526",
+    "rows": 312
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-11-28T22:00:00+00:00",
+    "end": "2025-12-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:20.169512+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251128T2200_20251212T2200.xml",
+    "sha256": "1aab922bad4e949099e7512798b0248d7450dd6c9266cba6680085bfaba68479",
+    "rows": 411
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-12-12T22:00:00+00:00",
+    "end": "2025-12-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:21.709215+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251212T2200_20251226T2200.xml",
+    "sha256": "14d1c9c67b837878bff44d5bb3f16ca91ef819c54973e82ced06d94cd4236c62",
+    "rows": 266
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2025-12-26T22:00:00+00:00",
+    "end": "2026-01-09T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:36.508466+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20251226T2200_20260109T2200.xml",
+    "sha256": "d2b27c7afd6c4cf78a2c2e0f879c4c27985774c7588dc2c856863b49b239e842",
+    "rows": 438
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-01-09T22:00:00+00:00",
+    "end": "2026-01-23T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:06:57.195565+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260109T2200_20260123T2200.xml",
+    "sha256": "6a6a9c376413fb3a431126e58af4df29287d069775e3a13e47be37868b096b93",
+    "rows": 269
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-01-23T22:00:00+00:00",
+    "end": "2026-02-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:05.521471+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260123T2200_20260206T2200.xml",
+    "sha256": "2e6d57c29dbe2dcc4958c7e26e57416457aa1db6300340d1a99899114d8b8198",
+    "rows": 717
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-02-06T22:00:00+00:00",
+    "end": "2026-02-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:42.674620+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260206T2200_20260220T2200.xml",
+    "sha256": "62be178d33eb081dcd1444a5a0e6205d5aad3827dc57fd86691650fa4da3d9a5",
+    "rows": 588
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-02-20T22:00:00+00:00",
+    "end": "2026-03-06T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:07:45.237525+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260220T2200_20260306T2200.xml",
+    "sha256": "da092df1b6ea2aab85de46abe7f12c8bf0829502be4ce6b0aa006cd27554551c",
+    "rows": 822
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-03-06T22:00:00+00:00",
+    "end": "2026-03-20T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:08:19.235022+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260306T2200_20260320T2200.xml",
+    "sha256": "fc5dde37e8b627e0889de8a7363fda837408be82d21263971928cd50f0d3b5e2",
+    "rows": 633
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-03-20T22:00:00+00:00",
+    "end": "2026-04-03T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:08:32.385145+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260320T2200_20260403T2200.xml",
+    "sha256": "c27faa045762b77c01bb5fac10be891fd54c7f22a536f8aaf557b3c0902f96f7",
+    "rows": 829
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-04-03T22:00:00+00:00",
+    "end": "2026-04-17T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:08:34.976825+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260403T2200_20260417T2200.xml",
+    "sha256": "070d0f9a386f638754bb655b15b507c78c3acd79b62527d8636af6ad9f9b2266",
+    "rows": 804
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-04-17T22:00:00+00:00",
+    "end": "2026-05-01T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:08:53.727739+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260417T2200_20260501T2200.xml",
+    "sha256": "02c94c885bc013498224f9516ff50223556a12a5872a31bd30822e4ba1db395f",
+    "rows": 632
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-05-01T22:00:00+00:00",
+    "end": "2026-05-15T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:08:58.897646+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260501T2200_20260515T2200.xml",
+    "sha256": "a0d40a3e28b80b3f17cbba8acdd21506c4328f2492fbceb405e97d46a93b208c",
+    "rows": 567
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-05-15T22:00:00+00:00",
+    "end": "2026-05-29T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:09:09.120434+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260515T2200_20260529T2200.xml",
+    "sha256": "15647102d615badd7419407d30628fc64e8d548ee73fd26b2281ad65482901b3",
+    "rows": 565
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-05-29T22:00:00+00:00",
+    "end": "2026-06-12T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:09:11.932699+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260529T2200_20260612T2200.xml",
+    "sha256": "3442ae5aa728d106e4dc832def413d6de7afb4bf210e674f940cea2002ef2320",
+    "rows": 466
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-06-12T22:00:00+00:00",
+    "end": "2026-06-26T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:09:33.040234+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260612T2200_20260626T2200.xml",
+    "sha256": "65c58395b9ba4a28835cd9779c863555dac9f03dc347a5a2dba513b91fce3ee0",
+    "rows": 558
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-06-26T22:00:00+00:00",
+    "end": "2026-07-10T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:09:52.788657+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260626T2200_20260710T2200.xml",
+    "sha256": "a8a28ab899d912073c9132e38d6486adae616fc223fd4a51092f48806795ce56",
+    "rows": 601
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-07-10T22:00:00+00:00",
+    "end": "2026-07-24T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:10:00.924382+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260710T2200_20260724T2200.xml",
+    "sha256": "986b663b7ce109a52dcd9585931ca1761c95395feed773866a34eaf72deae141",
+    "rows": 549
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-07-24T22:00:00+00:00",
+    "end": "2026-08-07T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:10:14.341716+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260724T2200_20260807T2200.xml",
+    "sha256": "b6e6cd525ba985ed836493c98551c5138fce29c1e4a4119520a5ea6e9e7fe8d9",
+    "rows": 561
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-08-07T22:00:00+00:00",
+    "end": "2026-08-21T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:10:14.529113+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260807T2200_20260821T2200.xml",
+    "sha256": "0015e1f7f353583b9d4cb9271872d494bfee85133d5497ecc91ce70575662cd3",
+    "rows": 425
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-08-21T22:00:00+00:00",
+    "end": "2026-09-04T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:10:38.764306+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260821T2200_20260904T2200.xml",
+    "sha256": "eaa599d4cd0fa1c464b17fbc70e925a6e8ce532967533b517c2063008b7f3685",
+    "rows": 703
+  },
+  {
+    "column": "flow_DK_1_NO_2_MW",
+    "start": "2026-09-04T22:00:00+00:00",
+    "end": "2026-09-05T22:00:00+00:00",
+    "unit": "MW",
+    "source": "ENTSO-E",
+    "query": {
+      "product": "flow",
+      "method": "query_crossborder_flows",
+      "args": [
+        "DK_1",
+        "NO_2"
+      ],
+      "kwargs": {},
+      "column": "flow_DK_1_NO_2_MW",
+      "unit": "MW",
+      "basis": "actual"
+    },
+    "downloaded_at": "2026-09-06T15:10:38.927622+00:00",
+    "status": "downloaded",
+    "path": "Data\\raw\\entsoe\\NO_2\\flow_DK_1_NO_2_MW_d06d9a8cb475\\20260904T2200_20260905T2200.xml",
+    "sha256": "7af5f6ca2b08afdafb785f433f5108bb1bc6ceafdfcafa54d999fd8c7b7a02fb",
+    "rows": 91
+  }
+]

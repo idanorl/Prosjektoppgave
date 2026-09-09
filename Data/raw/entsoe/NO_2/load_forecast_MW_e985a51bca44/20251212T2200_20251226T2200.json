@@ -1,0 +1,24 @@
+{
+  "column": "load_forecast_MW",
+  "start": "2025-12-12T22:00:00+00:00",
+  "end": "2025-12-26T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "load_forecast",
+    "method": "query_load_forecast",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {},
+    "column": "load_forecast_MW",
+    "unit": "MW",
+    "basis": "day_ahead"
+  },
+  "downloaded_at": "2026-09-06T14:59:39.557650+00:00",
+  "status": "legacy_csv",
+  "path": "Data\\raw\\entsoe\\NO_2\\load_forecast_MW_e985a51bca44\\20251212T2200_20251226T2200.csv",
+  "original_path": "Data\\entsoe_no2\\prognose_MW_20251212_20251226.csv",
+  "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+  "sha256": "12fba75e1f63dc93fbd6a611d8af6a86918d6f2bcdd33d19fe1cc7d184ed1c23"
+}

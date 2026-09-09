@@ -1,0 +1,24 @@
+{
+  "column": "load_actual_MW",
+  "start": "2026-05-29T22:00:00+00:00",
+  "end": "2026-06-12T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "load_actual",
+    "method": "query_load",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {},
+    "column": "load_actual_MW",
+    "unit": "MW",
+    "basis": "actual"
+  },
+  "downloaded_at": "2026-09-06T14:59:40.251660+00:00",
+  "status": "legacy_csv",
+  "path": "Data\\raw\\entsoe\\NO_2\\load_actual_MW_f2c7e6a22ff4\\20260529T2200_20260612T2200.csv",
+  "original_path": "Data\\entsoe_no2\\faktisk_MW_20260530_20260613.csv",
+  "resolution_basis": "15 min inferred from complete regular legacy CSV; original XML unavailable",
+  "sha256": "cda7810d393fc5c5486378282f90cd728034524c9e76b8b4f9b31e8ea39f3a4c"
+}

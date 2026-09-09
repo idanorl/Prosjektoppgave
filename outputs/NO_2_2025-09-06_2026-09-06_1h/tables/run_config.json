@@ -1,0 +1,35 @@
+{
+  "area": "NO_2",
+  "start": "2025-09-06",
+  "end": "2026-09-06",
+  "timezone": "Europe/Oslo",
+  "chunk_days": 14,
+  "borders": [
+    "DK_1"
+  ],
+  "products": [
+    "load_actual",
+    "load_forecast",
+    "wind_actual",
+    "wind_forecast",
+    "da_price",
+    "flow"
+  ],
+  "train_fraction": 0.7,
+  "min_group_hours": 24,
+  "start_ts": "2025-09-05 22:00:00+00:00",
+  "end_ts": "2026-09-05 22:00:00+00:00",
+  "run_name": "NO_2_2025-09-06_2026-09-06_1h",
+  "output": "C:\\Users\\idano\\OneDrive - NTNU\\Prosjektoppgave\\VSCODE_PROJECT_THESIS\\outputs\\NO_2_2025-09-06_2026-09-06_1h",
+  "freq": "1h",
+  "reserve_file": null,
+  "reservoir_file": null,
+  "model_file": null,
+  "external_sha256": {},
+  "versions": {
+    "entsoe-py": "0.8.0",
+    "pandas": "3.0.0",
+    "numpy": "2.4.1",
+    "matplotlib": "3.10.8"
+  }
+}

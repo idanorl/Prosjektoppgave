@@ -1,0 +1,24 @@
+{
+  "column": "wind_forecast_MW",
+  "start": "2026-03-20T22:00:00+00:00",
+  "end": "2026-04-03T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "wind_forecast",
+    "method": "query_wind_and_solar_forecast",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {
+      "psr_type": "B19"
+    },
+    "column": "wind_forecast_MW",
+    "unit": "MW",
+    "basis": "day_ahead"
+  },
+  "downloaded_at": "2026-09-06T15:02:31.623807+00:00",
+  "status": "downloaded",
+  "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20260320T2200_20260403T2200.xml",
+  "sha256": "2d8391abae389ff05cde864cadc49004c0298b84d78632ceb616a7137992adbb"
+}

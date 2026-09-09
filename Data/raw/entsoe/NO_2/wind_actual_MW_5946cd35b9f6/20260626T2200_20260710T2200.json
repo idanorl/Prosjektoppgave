@@ -1,0 +1,24 @@
+{
+  "column": "wind_actual_MW",
+  "start": "2026-06-26T22:00:00+00:00",
+  "end": "2026-07-10T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "wind_actual",
+    "method": "query_generation",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {
+      "psr_type": "B19"
+    },
+    "column": "wind_actual_MW",
+    "unit": "MW",
+    "basis": "actual"
+  },
+  "downloaded_at": "2026-09-06T15:04:36.901604+00:00",
+  "status": "downloaded",
+  "path": "Data\\raw\\entsoe\\NO_2\\wind_actual_MW_5946cd35b9f6\\20260626T2200_20260710T2200.xml",
+  "sha256": "3b28a8460996de1e46b2b50303251220bc59de3be09ab78802c8f8261589c354"
+}

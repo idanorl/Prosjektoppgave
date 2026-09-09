@@ -1,0 +1,18 @@
+NO2 - samlet stromforbruk og dagen-for-prognose
+Onsket periode: 06.09.2025 til 05.09.2026
+Faktiske data tilgjengelig: 2025-09-06 00:00:00+02:00 til 2026-09-05 23:00:00+02:00
+Datadekning faktisk: 8760/8760 timer (100.0%)
+Datadekning prognose: 8760/8760 timer
+Gjennomsnittlig forbruk: 4311 MW
+Hoyeste timemiddel: 6769 MW, 2026-01-20 08:00:00+01:00
+Energi over dekkede timer: 37.766 TWh
+Sammenlignbare timer: 8760
+Gjennomsnittlig absolutt prognosefeil (MAE): 126.7 MW
+Absolutt feil / samlet faktisk forbruk (WAPE): 2.94 %
+Bias (prognose minus faktisk): -14.1 MW
+
+MW er gjennomsnittlig effekt; MW ganger en time gir MWh.
+Manglende timer fylles ikke. Dognmiddel krever minst 90 % dekning.
+Dognprofiler er gjennomsnitt over tilgjengelige timer, ikke arsaksforklaringer.
+Tidssone: Europe/Oslo, inkludert sommer-/vintertid.
+Kilde: ENTSO-E Transparency Platform, A65/A16 og A65/A01.

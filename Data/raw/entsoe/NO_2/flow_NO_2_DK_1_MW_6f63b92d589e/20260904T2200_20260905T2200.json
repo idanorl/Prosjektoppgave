@@ -1,0 +1,23 @@
+{
+  "column": "flow_NO_2_DK_1_MW",
+  "start": "2026-09-04T22:00:00+00:00",
+  "end": "2026-09-05T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "flow",
+    "method": "query_crossborder_flows",
+    "args": [
+      "NO_2",
+      "DK_1"
+    ],
+    "kwargs": {},
+    "column": "flow_NO_2_DK_1_MW",
+    "unit": "MW",
+    "basis": "actual"
+  },
+  "downloaded_at": "2026-09-06T15:07:55.906363+00:00",
+  "status": "downloaded",
+  "path": "Data\\raw\\entsoe\\NO_2\\flow_NO_2_DK_1_MW_6f63b92d589e\\20260904T2200_20260905T2200.xml",
+  "sha256": "879ce284c91be6783d84746beaacdb23e7c9921cbbd571620bcd2f13e7d5cdf2"
+}

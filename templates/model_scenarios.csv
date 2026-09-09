@@ -1,0 +1,1 @@
+timestamp,scenario_id,area,load_actual_MW,load_forecast_MW,wind_actual_MW,wind_forecast_MW,da_price_EUR_MWh,reservoir_deviation_z,reserve_target

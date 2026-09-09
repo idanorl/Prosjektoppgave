@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Publication_MarketDocument xmlns="urn:iec62325.351:tc57wg16:451-3:publicationdocument:7:0">
+  <mRID>b818f20d8fd542178501366a6fa70a4c</mRID>
+  <revisionNumber>1</revisionNumber>
+  <type>A11</type>
+  <sender_MarketParticipant.mRID codingScheme="A01">10X1001A1001A450</sender_MarketParticipant.mRID>
+  <sender_MarketParticipant.marketRole.type>A32</sender_MarketParticipant.marketRole.type>
+  <receiver_MarketParticipant.mRID codingScheme="A01">10X1001A1001A450</receiver_MarketParticipant.mRID>
+  <receiver_MarketParticipant.marketRole.type>A33</receiver_MarketParticipant.marketRole.type>
+  <createdDateTime>2026-09-06T15:08:01Z</createdDateTime>
+  <period.timeInterval>
+    <start>2026-09-04T22:00Z</start>
+    <end>2026-09-05T22:00Z</end>
+  </period.timeInterval>
+    <TimeSeries>
+      <mRID>1</mRID>
+      <businessType>A66</businessType>
+      <in_Domain.mRID codingScheme="A01">10YDK-1--------W</in_Domain.mRID>
+      <out_Domain.mRID codingScheme="A01">10YNO-2--------T</out_Domain.mRID>
+      <quantity_Measure_Unit.name>MAW</quantity_Measure_Unit.name>
+      <curveType>A03</curveType>
+        <Period>
+          <timeInterval>
+            <start>2026-09-04T22:00Z</start>
+            <end>2026-09-05T22:00Z</end>
+          </timeInterval>
+          <resolution>PT15M</resolution>
+            <Point>
+              <position>1</position>
+              <quantity>0</quantity>
+            </Point>
+            <Point>
+              <position>47</position>
+              <quantity>18.29</quantity>
+            </Point>
+            <Point>
+              <position>48</position>
+              <quantity>0</quantity>
+            </Point>
+            <Point>
+              <position>52</position>
+              <quantity>0.13</quantity>
+            </Point>
+            <Point>
+              <position>53</position>
+              <quantity>51.36</quantity>
+            </Point>
+            <Point>
+              <position>54</position>
+              <quantity>88.22</quantity>
+            </Point>
+            <Point>
+              <position>55</position>
+              <quantity>150.16</quantity>
+            </Point>
+            <Point>
+              <position>56</position>
+              <quantity>201.88</quantity>
+            </Point>
+            <Point>
+              <position>57</position>
+              <quantity>52.79</quantity>
+            </Point>
+            <Point>
+              <position>58</position>
+              <quantity>37.36</quantity>
+            </Point>
+            <Point>
+              <position>59</position>
+              <quantity>0</quantity>
+            </Point>
+        </Period>
+    </TimeSeries>
+</Publication_MarketDocument>

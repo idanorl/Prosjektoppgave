@@ -1,0 +1,11 @@
+{
+  "area": "NO_2",
+  "start": "2025-09-06",
+  "end": "2026-09-06",
+  "timezone": "Europe/Oslo",
+  "chunk_days": 14,
+  "borders": ["DK_1"],
+  "products": ["load_actual", "load_forecast", "wind_actual", "wind_forecast", "da_price", "flow"],
+  "train_fraction": 0.7,
+  "min_group_hours": 24
+}

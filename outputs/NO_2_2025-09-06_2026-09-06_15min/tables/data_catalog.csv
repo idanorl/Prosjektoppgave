@@ -1,0 +1,8 @@
+variable,source,data_item,area,unit,basis,resolution_seconds,transformation,revision_status,caveat,legacy_csv_chunks
+load_actual_MW,ENTSO-E,query_load,NO_2,MW,actual,900,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,actual kan inkludere estimerte/reviderte verdier,27
+load_forecast_MW,ENTSO-E,query_load_forecast,NO_2,MW,day_ahead,900,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,actual kan inkludere estimerte/reviderte verdier,27
+wind_actual_MW,ENTSO-E,query_generation,NO_2,MW,actual,900.0,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,landbasert vind B19,0
+wind_forecast_MW,ENTSO-E,query_wind_and_solar_forecast,NO_2,MW,day_ahead,900.0,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,landbasert vind B19,0
+da_price_EUR_MWh,ENTSO-E,query_day_ahead_prices,NO_2,EUR/MWh,day_ahead,900.0,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,actual kan inkludere estimerte/reviderte verdier,0
+flow_NO_2_DK_1_MW,ENTSO-E,query_crossborder_flows,NO_2 → DK_1,MW,actual,900.0,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,actual kan inkludere estimerte/reviderte verdier,0
+flow_DK_1_NO_2_MW,ENTSO-E,query_crossborder_flows,DK_1 → NO_2,MW,actual,900.0,duration weighted mean; complete 15min intervals only,snapshot at retrieval; prior publication vintage unknown,actual kan inkludere estimerte/reviderte verdier,0

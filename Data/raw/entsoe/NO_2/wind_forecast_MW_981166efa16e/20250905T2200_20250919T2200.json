@@ -1,0 +1,24 @@
+{
+  "column": "wind_forecast_MW",
+  "start": "2025-09-05T22:00:00+00:00",
+  "end": "2025-09-19T22:00:00+00:00",
+  "unit": "MW",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "wind_forecast",
+    "method": "query_wind_and_solar_forecast",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {
+      "psr_type": "B19"
+    },
+    "column": "wind_forecast_MW",
+    "unit": "MW",
+    "basis": "day_ahead"
+  },
+  "downloaded_at": "2026-09-06T14:59:40.750500+00:00",
+  "status": "downloaded",
+  "path": "Data\\raw\\entsoe\\NO_2\\wind_forecast_MW_981166efa16e\\20250905T2200_20250919T2200.xml",
+  "sha256": "f74d28f64f2985e8434997ab90dd748c775d5fd8f68b3f6f72b228769bf9b4fd"
+}

@@ -1,0 +1,22 @@
+{
+  "column": "da_price_EUR_MWh",
+  "start": "2026-01-23T22:00:00+00:00",
+  "end": "2026-02-06T22:00:00+00:00",
+  "unit": "EUR/MWh",
+  "source": "ENTSO-E",
+  "query": {
+    "product": "da_price",
+    "method": "query_day_ahead_prices",
+    "args": [
+      "NO_2"
+    ],
+    "kwargs": {},
+    "column": "da_price_EUR_MWh",
+    "unit": "EUR/MWh",
+    "basis": "day_ahead"
+  },
+  "downloaded_at": "2026-09-06T15:01:06.722279+00:00",
+  "status": "downloaded",
+  "path": "Data\\raw\\entsoe\\NO_2\\da_price_EUR_MWh_ae96d9c93e08\\20260123T2200_20260206T2200.xml",
+  "sha256": "0c1810aca236d922a0e64e11f83e5cc7e5f67010f42b003cdf9f22260dfd9c3a"
+}
