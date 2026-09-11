@@ -1,5 +1,4 @@
 """Konfigurasjon og eksplisitt katalog over datavariabler."""
-import ast
 import json
 import os
 from pathlib import Path
@@ -57,16 +56,7 @@ def get_key():
     key = os.environ.get("ENTSOE_API_KEY")
     if key and key.strip():
         return key.strip()
-    # Bakoverkompatibilitet: les en konstant, ikke kjør brukerens prisskript.
-    source = ROOT / "Test_entsoe.py"
-    if source.exists():
-        tree = ast.parse(source.read_text(encoding="utf-8-sig"))
-        for node in tree.body:
-            if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "api_key" for t in node.targets):
-                key = ast.literal_eval(node.value)
-                if isinstance(key, str) and key:
-                    return key
-    raise ValueError("Sett miljøvariabelen ENTSOE_API_KEY.")
+    raise ValueError("Sett ENTSOE_API_KEY i miljøet eller prosjektets .env.")
 
 
 def specifications(cfg):

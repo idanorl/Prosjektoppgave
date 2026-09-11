@@ -17,7 +17,6 @@ Bruk prosjektets Python-miljø. Kjør kommandoene fra prosjektroten:
 
 `download` henter døgnmarkedspris, faktisk vind og vindprognose fra ENTSO-E.
 API-nøkkelen leses fra `ENTSOE_API_KEY` i miljøet eller prosjektets `.env`.
-En eldre reservefunksjon kan fortsatt lese nøkkelen fra `Test_entsoe.py`.
 Ikke legg nøkler i nye Python-filer eller versjonskontroll.
 
 Statnett- og NVE-eksportene må ligge her før `analyse` kjøres:
@@ -60,7 +59,7 @@ filnavn og kalendergrenser må også tilpasses før andre perioder analyseres.
 | `kraftanalyse/fetch.py` | Felles API-kall, nye forsøk og mellomlager |
 | `kraftanalyse/intervals.py` | Tolkning av intervaller, enheter og tidsvekting |
 | `configs/no2_2025.json` | ENTSO-E-produkter og periode for årsanalysen |
-| `scripts/` | Valgfrie inspeksjons- og diagnoseverktøy |
+| `scripts/diagnose_entsoe.py` | Valgfritt diagnoseverktøy; ikke del av normal kjøring |
 | `Data/raw/` | Kildedata som skal bevares |
 | `Data/interim/` | Normaliserte ENTSO-E-intervaller |
 | `Data/processed/` | Bearbeidede time- og ukedata |
@@ -72,34 +71,22 @@ De viktigste figurene er `2025_weekly_overview.png` og
 `2025_correlations.png`; begge lagres også som PDF.
 Se [dataordboken](docs/DATA_DICTIONARY_2025.md) for enheter og analysevalg.
 
-## Hva skjedde med de gamle filnavnene?
+## Omfang
 
-| Tidligere inngang | Bruk nå |
-|---|---|
-| `scripts/03_download_day_ahead.py` | `analyse_2025.py download --product day-ahead` |
-| `scripts/04_download_wind.py` | `analyse_2025.py download --product wind` |
-| `scripts/07_analyse_2025.py` | `analyse_2025.py analyse` |
-| `scripts/02_process_mfrr_cm.py` og `scripts/06_process_nve_hydrology.py` | Behandling inngår i `analyse_2025.py analyse` |
-| `scripts/01_inspect_mfrr_cm.py` | `scripts/inspect_statnett_mfrr.py` |
-| `scripts/05_inspect_nve_hydrology.py` | `scripts/inspect_nve_hydrology.py` |
-| `run_analysis.py` | `analyse_system_state.py` |
-| `analyse_entsoe.py` | `legacy/analyse_entsoe.py` |
+`analyse_2025.py` er den eneste aktive analyseinngangen. `download` henter
+ENTSO-E-data, og `analyse` behandler Statnett/NVE og lager årets figurer.
+Den tidligere systemtilstandsarbeidsflyten er fjernet; historikken ligger i Git.
+Eksisterende `legacy/` er beholdt som arkiv og er ikke del av kjøringen.
 
-De fem små kjøreinngangene er erstattet av hovedkommandoen. Lukk gamle faner
-og oppdater eventuelle egne IDE-kjørekonfigurasjoner til de nye navnene.
-`Test_entsoe.py` er et eldre eksperiment og er ikke del av hovedarbeidsflyten.
+`2025_weekly_overview.png/.pdf` viser ukesmiddel av reservepris,
+day-ahead-pris og vind, samt nyttbart tilsig i GWh per uke.
+`2025_correlations.png/.pdf` viser tre paneler i én rad: day-ahead-pris,
+tilsig og faktisk vind mot ukesmiddel av reservepris. Hvert punkt er én uke.
+Panelene har en enkel trendlinje og viser n, Pearson r og Spearman ρ.
+Ukeendringer vises ikke i hovedfiguren. Beregninger i CSV-tabellene er beholdt.
 
-## Feilsøking og andre analyser
-
-Inspeksjonsskriptene skriver kildeoversikter til terminalen og endrer ingen
-kildedata. `scripts/diagnose_entsoe.py` gjør nettverksforespørsler og skriver
-`outputs/review_2025/entsoe_diagnostic.json`; det trengs bare ved feilsøking.
-
-`analyse_system_state.py` er en separat, valgfri analyse av last,
-prognosefeil, flyt og scenarioer. Den har andre spørsmål og standardperiode
-enn 2025-analysen. Se [egen veiledning](docs/SYSTEM_STATE.md).
-Prototypen i `legacy` beholdes som historikk og bruker motsatt fortegn for
-prognosefeil. Bruk den ikke som parallell kilde til årsanalysens resultater.
+`scripts/diagnose_entsoe.py` er bare for særskilt feilsøking: den sender
+nettverksforespørsler og skriver en diagnoserapport. Den trengs ikke for analyse.
 
 ## Hold prosjektet ryddig
 
@@ -115,5 +102,5 @@ Kjør kontrollene etter endringer i beregninger eller databehandling:
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Se også [kodegjennomgangen](docs/REVIEW_2025.md) og
-[metoden for systemtilstandsanalysen](docs/METODE.md).
+Se også [den historiske kodegjennomgangen](docs/REVIEW_2025.md).
+Dataordboken beskriver den aktive analysen; eldre metodenotater er historikk.

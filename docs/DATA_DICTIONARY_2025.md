@@ -42,8 +42,19 @@ par, så antallet kan variere mellom variabler.
 | `positive_procured_volume` | Forklaringsvariabel mot middelpris kun i timer med positivt reservevolum |
 
 Den siste varianten er ikke volumvektet. Differanser og etterslep beregnes
-før manglende par fjernes, slik at hull ikke blir hoppet over. Figurene viser
-nivå og ukeendring; alle fem varianter finnes i CSV-tabellen.
+før manglende par fjernes, slik at hull ikke blir hoppet over. Alle fem
+varianter finnes i CSV-tabellen, men bare nivå vises i korrelasjonsfiguren.
+
+## Figurer
+
+`2025_weekly_overview.png/.pdf` viser fire tidsserier på ukenivå:
+mFRR CM Up-pris, day-ahead-pris, nyttbart tilsig og faktisk landbasert vind.
+
+`2025_correlations.png/.pdf` viser én rad med tre spredningsplott:
+day-ahead-pris, tilsig og faktisk vind mot ukesmiddel av mFRR CM Up-pris.
+Hvert punkt er én kalenderuke. Panelene viser n, Pearson r og Spearman ρ
+og har samme y-akseområde. En enkel lineær trendlinje viser retning på
+samvariasjonen; den er ikke en kausal modell. Ukeendringer vises ikke.
 
 Resultatene er deskriptive. Det er ikke beregnet p-verdier eller
 konfidensintervaller som håndterer tidsavhengighet. Realisert vind og tilsig

@@ -108,22 +108,43 @@ def make_plots(weekly, correlations, output):
     fig.savefig(output / "2025_weekly_overview.png", dpi=160)
     fig.savefig(output / "2025_weekly_overview.pdf")
     plt.close(fig)
-    fig, axes = plt.subplots(2, 3, figsize=(15, 9))
-    for j, (driver, label) in enumerate(DRIVERS.items()):
-        for i, mode in enumerate(["level", "consecutive_week_change"]):
-            ax = axes[i, j]
-            paired = weekly[[driver, TARGET]] if i == 0 else weekly[[driver, TARGET]].diff()
-            paired = paired.dropna()
-            stats = correlations.loc[(correlations.driver == driver) & (correlations.transformation == mode)].iloc[0]
-            if len(paired):
-                ax.scatter(paired[driver], paired[TARGET], s=27, color="#176b87", alpha=.75)
-            ax.set_xlabel(label if i == 0 else f"Ukeendring: {label}", fontsize=9)
-            ax.set_ylabel("mFRR CM opp (EUR/MW)" if i == 0 else "Ukeendring i mFRR CM opp (EUR/MW)", fontsize=9)
-            ax.set_title(f"n={int(stats.n_weeks)} uker | Pearson {stats.pearson:.2f} | Spearman {stats.spearman:.2f}", fontsize=10)
-            ax.grid(alpha=.2)
-    fig.suptitle("Samvariasjon i 2025: nivå øverst, uke-til-uke-endring nederst", fontsize=15)
-    fig.text(.5, .015, "Punkter er uker, ikke timer. Ingen årsakstolkning eller uavhengighetsantakelse. Pristopper er beholdt.", ha="center", fontsize=9)
-    fig.tight_layout(rect=(0, .04, 1, .95))
+    fig, axes = plt.subplots(1, 3, figsize=(16, 5.5), sharey=True)
+    panels = [
+        ("da_price_EUR_MWh", "A) Weekly mean day-ahead price", "Day-ahead price (EUR/MWh)"),
+        ("useful_inflow_gwh", "B) Weekly useful inflow", "Useful inflow (GWh/week)"),
+        ("wind_actual_MW", "C) Weekly mean onshore wind", "Onshore wind (MW)"),
+    ]
+    for ax, (driver, title, xlabel) in zip(axes, panels):
+        # Ukedataene er allerede kvalitetsfiltrert. Fjern bare manglende par;
+        # ingen interpolering eller gjentakelse av tilsig på timeaksen.
+        paired = weekly[[driver, TARGET]].dropna()
+        stats = correlations.loc[
+            (correlations.driver == driver) & (correlations.transformation == "level")
+        ].iloc[0]
+        ax.scatter(paired[driver], paired[TARGET], s=38, color="#176b87", alpha=.85, zorder=3)
+        if len(paired) >= 2 and paired[driver].nunique() >= 2:
+            # Enkel rett linje som visuell retningshjelp, ikke en kausal modell.
+            slope, intercept = np.polyfit(paired[driver], paired[TARGET], 1)
+            line_x = np.array([paired[driver].min(), paired[driver].max()])
+            ax.plot(line_x, slope * line_x + intercept, color="#b87545", lw=2, zorder=2)
+        ax.set_xlabel(xlabel, fontsize=11)
+        ax.set_ylabel("mFRR CM Up price (EUR/MW)", fontsize=11)
+        ax.set_title(
+            f"{title}\n"
+            f"n = {int(stats.n_weeks)} | Pearson r = {stats.pearson:.2f} | Spearman ρ = {stats.spearman:.2f}",
+            fontsize=10, pad=12,
+        )
+        ax.grid(alpha=.15)
+        ax.set_axisbelow(True)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.tick_params(axis="y", labelleft=True)
+    fig.suptitle("Weekly relationships with mFRR capacity prices in NO2, 2025", fontsize=16)
+    fig.text(
+        .5, .025,
+        "Each point represents one week. Correlations describe association, not causation.",
+        ha="center", fontsize=11,
+    )
+    fig.tight_layout(rect=(0, .07, 1, .92))
     fig.savefig(output / "2025_correlations.png", dpi=160)
     fig.savefig(output / "2025_correlations.pdf")
     plt.close(fig)
