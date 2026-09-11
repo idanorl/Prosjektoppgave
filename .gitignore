@@ -1,6 +1,14 @@
 #Local data
 Data/raw
 Data/processed
+Data/interim
 
 
 .env
+/outputs
+
+# Lokalt Python-miljø og genererte mellomfiler
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

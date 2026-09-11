@@ -1,136 +1,119 @@
-# Systemtilstand og scenarioanalyse for NO2
+# Kraftanalyse: NO2 i 2025
 
-Start med `run_analysis.py`. Det bygger én felles tabell med last, landbasert
-vind, prognosefeil, døgnmarkedspris og fysisk flyt. Alle figurer bruker denne
-tabellen. Den tidligere `analyse_entsoe.py` fungerer fortsatt som før.
+Prosjektet sammenligner Statnetts mFRR CM opp-pris med døgnmarkedspris,
+landbasert vind og nyttbart tilsig. Start med `analyse_2025.py`.
+Analysen er retrospektiv: korrelasjon dokumenterer ikke årsakssammenheng.
 
-```powershell
-python -m pip install -r requirements-analysis.txt
-python run_analysis.py
-```
+## Kjør hovedanalysen
 
-Etter første nedlasting kan du lage analysen uten nettverk:
+Bruk prosjektets Python-miljø. Kjør kommandoene fra prosjektroten:
 
 ```powershell
-python run_analysis.py --offline
+.\.venv\Scripts\python.exe -m pip install -r requirements-analysis.txt
+.\.venv\Scripts\python.exe analyse_2025.py --help
+.\.venv\Scripts\python.exe analyse_2025.py download
+.\.venv\Scripts\python.exe analyse_2025.py analyse
 ```
 
-Innstillingene står i [configs/no2.json](configs/no2.json). Standardperioden er
-6. september 2025–5. september 2026. `end` er eksklusiv. Endre `start` for å
-hente 2–5 år. Første 70 % brukes til å definere scenarioer; siste 30 % brukes
-til sammenligning. Lengre perioder bør fortsatt kontrolleres for markeds- og databrudd.
+`download` henter døgnmarkedspris, faktisk vind og vindprognose fra ENTSO-E.
+API-nøkkelen leses fra `ENTSOE_API_KEY` i miljøet eller prosjektets `.env`.
+En eldre reservefunksjon kan fortsatt lese nøkkelen fra `Test_entsoe.py`.
+Ikke legg nøkler i nye Python-filer eller versjonskontroll.
 
-API-nøkkelen leses fra `ENTSOE_API_KEY`, med den eksisterende konstanten i
-`Test_entsoe.py` som reserve. Den kopieres ikke til nye kodefiler eller metadata.
+Statnett- og NVE-eksportene må ligge her før `analyse` kjøres:
 
-## Hvor finner jeg resultatene?
+- `Data/raw/statnett/OtherReserves-mFRR-CM-2025.csv`
+- `Data/raw/nve/hydrologiske_data.xlsx`, ark `Export`
 
-Åpne `outputs/NO_2_2025-09-06_2026-09-06_1h/rapport.md`.
+`analyse` bruker bare lokale data. Kommandoen validerer og behandler Statnett
+og NVE, oppdaterer deres filer i `Data/processed`, og lager tabeller og figurer
+i `outputs/review_2025`. Råfilene endres ikke. Nye kjøringer erstatter tidligere
+resultater med samme navn; kopier resultatmappen hvis en versjon skal bevares.
+Manglende ENTSO-E-filer gir manglende verdier og redusert dekning i analysen.
 
-| Fil/mappe | Innhold |
+## Valgfri nedlasting
+
+```powershell
+.\.venv\Scripts\python.exe analyse_2025.py download --product day-ahead
+.\.venv\Scripts\python.exe analyse_2025.py download --product wind --chunk-days 7
+.\.venv\Scripts\python.exe analyse_2025.py download --offline
+```
+
+`--offline` bygger timefiler fra eksisterende lokale råuttak; det betyr ikke
+at kommandoen er skrivebeskyttet. Bruk samme bolkstørrelse som ved nedlasting
+for å gjenbruke de samme uttakene. Ufullstendige timefiler får `_partial.csv`
+og kommandoen returnerer avslutningskode 2. Dekning og uttaksstatus lagres i
+`outputs/review_2025/downloads/`.
+
+2025-arbeidsflyten er fortsatt spesifikk for NO2 og kalenderåret 2025.
+Å endre bare konfigurasjonens år eller område er ikke nok: lokale kilder,
+filnavn og kalendergrenser må også tilpasses før andre perioder analyseres.
+
+## Hvor ligger hva?
+
+| Fil/mappe | Ansvar |
 |---|---|
-| `figures/00_data_quality.png` | Månedlig datadekning |
-| `figures/01_load.png` | Last, prognose, feilfordeling og døgnprofil |
-| `figures/01_wind.png` | Samme analyse for landbasert vind |
-| `figures/02_system_state.png` | Last/vind, fysisk nettoflyt og døgnmarkedspris |
-| `figures/03_conditional_distributions.png` | Fordelinger ved høy/lav vind, last og ulike flytretninger |
-| `tables/forecast_metrics.csv` | MAE, RMSE, WAPE og bias |
-| `tables/download_manifest.json` | Kilde, periode, status og sporbarhet per uttak |
-| `tables/data_catalog.csv` | Enheter, geografisk scope, oppløsning og transformasjon |
-| `Data/processed/<kjøring>/system_state.csv` | Felles datasett med UTC-tidsakse |
+| `analyse_2025.py` | Felles kommandolinje: nedlasting eller lokal analyse |
+| `kraftanalyse/download_entsoe_2025.py` | ENTSO-E-uttak, timeaggregering og dekningsrapport |
+| `kraftanalyse/process_local_sources_2025.py` | Validering og behandling av Statnett og NVE |
+| `kraftanalyse/analyse_correlations_2025.py` | Sammenstilling, ukeanalyse, korrelasjoner og figurer |
+| `kraftanalyse/fetch.py` | Felles API-kall, nye forsøk og mellomlager |
+| `kraftanalyse/intervals.py` | Tolkning av intervaller, enheter og tidsvekting |
+| `configs/no2_2025.json` | ENTSO-E-produkter og periode for årsanalysen |
+| `scripts/` | Valgfrie inspeksjons- og diagnoseverktøy |
+| `Data/raw/` | Kildedata som skal bevares |
+| `Data/interim/` | Normaliserte ENTSO-E-intervaller |
+| `Data/processed/` | Bearbeidede time- og ukedata |
+| `outputs/review_2025/` | Figurer, analysetabeller og kvalitetsrapporter |
+| `tests/` | Tester med syntetiske data uten nettverk |
+| `legacy/` | Historisk prototype, utenfor hovedarbeidsflyten |
 
-Figurene lagres også som PDF. Scenariofiguren bruker døgnmarkedspris til du
-importerer et reserveprodukt; den utgir seg ikke for å analysere reservepriser.
+De viktigste figurene er `2025_weekly_overview.png` og
+`2025_correlations.png`; begge lagres også som PDF.
+Se [dataordboken](docs/DATA_DICTIONARY_2025.md) for enheter og analysevalg.
 
-## Struktur
+## Hva skjedde med de gamle filnavnene?
 
-```text
-run_analysis.py              # én kommando for hele analysen
-configs/no2.json             # periode, variabler og forbindelser
-kraftanalyse/
-    config.py               # datakatalog og innstillinger
-    fetch.py                # API, caching og metadata
-    intervals.py            # XML-intervaller, enheter og tidsvekting
-    process.py              # felles datasett, datakvalitet og feilmål
-    features.py             # fortegn, nettoflyt og scenarioer
-    external.py             # validerte reserve-/magasinimporter
-    analysis.py             # betingede fordelinger og baseline
-    plots.py                # figurer
-    pipeline.py             # setter sammen arbeidsflyten
-Data/
-    raw/entsoe/             # første originale XML-snapshot + metadata
-    interim/                # normaliserte intervaller i opprinnelig oppløsning
-    processed/              # felles analysetabell og scenarioetiketter
-outputs/                    # rapport, figurer og tabeller per kjøring
-templates/                  # tomme CSV-maler; inneholder ingen markedsdata
-tests/                      # syntetiske metodetester uten nettverk
-docs/METODE.md              # definisjoner, antakelser og videre utvidelser
-```
+| Tidligere inngang | Bruk nå |
+|---|---|
+| `scripts/03_download_day_ahead.py` | `analyse_2025.py download --product day-ahead` |
+| `scripts/04_download_wind.py` | `analyse_2025.py download --product wind` |
+| `scripts/07_analyse_2025.py` | `analyse_2025.py analyse` |
+| `scripts/02_process_mfrr_cm.py` og `scripts/06_process_nve_hydrology.py` | Behandling inngår i `analyse_2025.py analyse` |
+| `scripts/01_inspect_mfrr_cm.py` | `scripts/inspect_statnett_mfrr.py` |
+| `scripts/05_inspect_nve_hydrology.py` | `scripts/inspect_nve_hydrology.py` |
+| `run_analysis.py` | `analyse_system_state.py` |
+| `analyse_entsoe.py` | `legacy/analyse_entsoe.py` |
 
-## Flere datatyper
+De fem små kjøreinngangene er erstattet av hovedkommandoen. Lukk gamle faner
+og oppdater eventuelle egne IDE-kjørekonfigurasjoner til de nye navnene.
+`Test_entsoe.py` er et eldre eksperiment og er ikke del av hovedarbeidsflyten.
 
-Legg til navn i `products` i konfigurasjonen:
+## Feilsøking og andre analyser
 
-- `solar_actual`, `solar_forecast`: solproduksjon og prognose.
-- `hydro_reservoir`, `hydro_river`, `hydro_pumped`: separate vannkrafttyper.
-- `gas`, `nuclear`: utvalgte produksjonstyper; ikke total termisk produksjon.
-- `scheduled`: dagen-før-planlagt flyt i begge retninger på valgte forbindelser.
-- `capacity`: publisert dagen-før-overføringskapasitet, dersom API-et tilbyr serien.
-- `reservoir`: ENTSO-E ukentlig lagret energi i MWh, separat tabell.
+Inspeksjonsskriptene skriver kildeoversikter til terminalen og endrer ingen
+kildedata. `scripts/diagnose_entsoe.py` gjør nettverksforespørsler og skriver
+`outputs/review_2025/entsoe_diagnostic.json`; det trengs bare ved feilsøking.
 
-Dette er valgfrie hentere, ikke en garanti om tilgjengelighet. Manglende
-produkter blir synlige i manifest/dekningsrapport. Valgfrie API-produkter er
-ikke alle validert med historiske NO2-data i denne piloten.
+`analyse_system_state.py` er en separat, valgfri analyse av last,
+prognosefeil, flyt og scenarioer. Den har andre spørsmål og standardperiode
+enn 2025-analysen. Se [egen veiledning](docs/SYSTEM_STATE.md).
+Prototypen i `legacy` beholdes som historikk og bruker motsatt fortegn for
+prognosefeil. Bruk den ikke som parallell kilde til årsanalysens resultater.
 
-For alle NO2-forbindelser, sett `borders` til
-`["DK_1", "NO_1", "NO_5", "DE_LU", "NL", "GB"]`. Samlet nettoimport
-beregnes bare når alle seks er valgt, og bare på intervaller med full dekning.
+## Hold prosjektet ryddig
 
-## Reserveprodukt og magasinfylling
+Legg gjenbrukbare beregninger i `kraftanalyse`, ikke i flere kopierte
+kjøreskript. Dokumenter nye variabler i dataordboken og nye analysevalg i
+metodedokumentasjonen. Gi nye analyser egne resultatmapper. Bevar rådata og
+bruk små Git-commits, slik at endringer kan forstås og tidligere resultater
+kan gjenskapes.
 
-Fyll en kopi av [reservemalen](templates/reserve.csv) med **ett** produkt,
-én retning og ett mål. Se enheter og felt i [metoden](docs/METODE.md).
+Kjør kontrollene etter endringer i beregninger eller databehandling:
 
 ```powershell
-python run_analysis.py --offline --reserve Data/external/afrr_up_price.csv
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Da analyseres dette produktets betingede fordelinger, og en enkel kronologisk
-baseline kjøres mot en konstant referanse. Standardkjøringen henter ikke et
-vilkårlig reserveprodukt: produkt, prisdefinisjon og kilde må være eksplisitte.
-
-For magasinfylling, bruk [magasinmalen](templates/reservoir.csv):
-
-```powershell
-python run_analysis.py --offline --reservoir Data/external/no2_reservoir.csv
-```
-
-Du kan kombinere begge flagg. Prosenter og lagret energi i MWh blandes ikke.
-Kjøringer med eksterne filer får egne mapper med innholdshash i navnet, slik
-at ulike reserveprodukter og dataversjoner ikke overskriver hverandre.
-Sesongnormal krever minst tre historiske observasjoner per ISO-uke, kjent
-før analyseperioden. Publiseringstid styrer når verdien blir tilgjengelig.
-
-## Kvartersanalyse og modellscenarioer
-
-```powershell
-python run_analysis.py --offline --freq 15min
-python run_analysis.py --offline --model Data/external/lyse_scenarios.csv
-```
-
-Kvartersanalysen bruker bare kilder med kvartér eller finere grunnoppløsning.
-Timeverdier blir ikke gjort om til kunstige kvartersobservasjoner. Modellfilen
-følger [modellmalen](templates/model_scenarios.csv), med én sammenhengende
-timeserie per `scenario_id`. Historisk lærte terskler brukes uendret, og
-resultatene lagres separat i `model_scenario_comparison.csv`. Modellen og
-historikken slås ikke sammen til én observasjonsserie.
-
-## Kontroller
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-Testene kontrollerer blant annet tidsvekting, MWh-summering, manglende data,
-sommertid, fortegn, publiseringsforsinkelse og at testperioden ikke påvirker
-treningsparametrene. De laster ikke ned data.
+Se også [kodegjennomgangen](docs/REVIEW_2025.md) og
+[metoden for systemtilstandsanalysen](docs/METODE.md).

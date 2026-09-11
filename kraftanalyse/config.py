@@ -52,9 +52,11 @@ def load_config(path):
 
 
 def get_key():
+    from dotenv import load_dotenv
+    load_dotenv(ROOT / ".env", override=False)
     key = os.environ.get("ENTSOE_API_KEY")
-    if key:
-        return key
+    if key and key.strip():
+        return key.strip()
     # Bakoverkompatibilitet: les en konstant, ikke kjør brukerens prisskript.
     source = ROOT / "Test_entsoe.py"
     if source.exists():

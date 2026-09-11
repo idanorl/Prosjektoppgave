@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-api_key = os.getenv("ENTSOE-API-KEY")
+api_key = os.getenv("ENTSOE_API_KEY")
 
 client = EntsoePandasClient(api_key=api_key) #Oppretter en klient/forbindelse som kan hente data fra ENTSO-E API
 

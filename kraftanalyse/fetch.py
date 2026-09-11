@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
 import json
+import time
 
 import pandas as pd
 from entsoe import EntsoeRawClient
@@ -11,6 +12,28 @@ from requests import HTTPError, RequestException
 
 from .config import ROOT, get_key, specifications
 from .intervals import clean_intervals, parse_xml
+
+
+def request_with_retry(method, *args, attempts=3, **kwargs):
+    """Begrensede nye forsøk for nettverksfeil/429/5xx, ikke feil parametere."""
+    for attempt in range(attempts):
+        try:
+            return method(*args, **kwargs)
+        except RequestException as exc:
+            response = getattr(exc, "response", None)
+            status = response.status_code if response is not None else None
+            if status is not None and status not in {429, 500, 502, 503, 504}:
+                raise
+            if attempt == attempts - 1:
+                raise
+            delay = 2 ** (attempt + 1)
+            if response is not None:
+                try:
+                    delay = min(30, max(delay, float(response.headers.get("Retry-After", 0))))
+                except ValueError:
+                    pass
+            print(f"Midlertidig ENTSO-E-feil ({status or 'nettverk'}). Nytt forsøk om {delay:g} s.", flush=True)
+            time.sleep(delay)
 
 
 def json_write(path, value):
@@ -82,9 +105,9 @@ def fetch_one(cfg, spec, offline=False):
                     continue
                 else:
                     if client is None:
-                        client = EntsoeRawClient(api_key=get_key(), timeout=45, retry_count=2, retry_delay=3)
+                        client = EntsoeRawClient(api_key=get_key(), timeout=45, retry_count=1, retry_delay=3)
                     print(f"Henter {spec['column']}: {left:%Y-%m-%d}–{right:%Y-%m-%d}", flush=True)
-                    text = getattr(client, spec["method"])(*spec["args"], start=left, end=right, **spec["kwargs"])
+                    text = request_with_retry(getattr(client, spec["method"]), *spec["args"], start=left, end=right, **spec["kwargs"])
                     # Skriv kun første uttak. Oppdaterte rådata krever ny snapshot-mappe.
                     with raw.open("x", encoding="utf-8") as handle:
                         handle.write(text)
@@ -108,10 +131,11 @@ def fetch_one(cfg, spec, offline=False):
                 raise RuntimeError(f"ENTSO-E HTTP {status}: tilgang eller rategrense; innhenting avbrutt.") from None
             record.update(status="http_error", http_status=status)
         except RequestException:
-            raise RuntimeError("Nettverksfeil mot ENTSO-E; prøv igjen. Fullførte uttak er lagret.") from None
+            record.update(status="network_error")
         except (ValueError, KeyError) as exc:
             record.update(status="validation_error", detail=str(exc))
         manifest.append(record)
+        json_write(folder / "latest_attempt.json", manifest)
         left = right
     empty = pd.DataFrame(columns=["start", "end", "value", "resolution_s"])
     combined = clean_intervals(pd.concat(frames, ignore_index=True) if frames else empty)

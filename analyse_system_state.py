@@ -1,4 +1,6 @@
-"""Kjør den nye analysen: python run_analysis.py --offline."""
+"""Valgfri systemtilstand/scenarioanalyse: python analyse_system_state.py --offline.
+
+Bruk analyse_2025.py for sammenligningen mellom Statnett, NVE og ENTSO-E."""
 from kraftanalyse.pipeline import main
 
 
