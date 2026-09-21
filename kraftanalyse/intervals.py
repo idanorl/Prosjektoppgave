@@ -9,6 +9,10 @@ def parse_xml(text, spec):
     root = ET.fromstring(text)
     for node in root.iter():
         node.tag = node.tag.split("}")[-1]
+    if spec.get("expected_domain"):
+        domains = {n.text for n in root.iter() if n.tag.endswith("Domain.mRID")}
+        if domains != {spec["expected_domain"]}:
+            raise ValueError("XML-domene samsvarer ikke med valgt geografi.")
     rows = []
     for ts in root.findall(".//TimeSeries"):
         # outBiddingZone i produksjonsserier beskriver forbruk/pumping.

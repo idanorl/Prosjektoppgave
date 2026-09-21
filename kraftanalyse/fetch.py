@@ -65,7 +65,8 @@ def legacy_load(spec, left, right):
 
 def fetch_one(cfg, spec, offline=False):
     signature = hashlib.sha256(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:12]
-    folder = ROOT / "Data" / "raw" / "entsoe" / cfg["area"] / f"{spec['column']}_{signature}"
+    raw_root = cfg.get("raw_root", ROOT / "Data" / "raw" / "entsoe")
+    folder = raw_root / cfg["area"] / f"{spec['column']}_{signature}"
     folder.mkdir(parents=True, exist_ok=True)
     frames, manifest = [], []
     client = None
@@ -85,7 +86,7 @@ def fetch_one(cfg, spec, offline=False):
                 frame = clean_intervals(pd.read_csv(imported))
                 record.update(json.loads(meta.read_text(encoding="utf-8")))
             else:
-                frame, source = legacy_load(spec, left, right)
+                frame, source = legacy_load(spec, left, right) if cfg.get("allow_legacy", True) else (None, None)
                 if frame is not None:
                     frame.to_csv(imported, index=False)
                     record.update(status="legacy_csv", path=str(imported.relative_to(ROOT)),

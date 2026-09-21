@@ -1,10 +1,34 @@
-# Kraftanalyse: NO2 i 2025
+# Kraftanalyse: NO2, last og reservekapasitet
 
-Prosjektet sammenligner Statnetts mFRR CM opp-pris med døgnmarkedspris,
-landbasert vind og nyttbart tilsig. Start med `analyse_2025.py`.
+Den nye timeanalysen sammenligner last og reservekapasitet i 2024–2025.
+Den tidligere ukeanalysen for 2025 er beholdt. Begge kjøres fra `analyse_2025.py`.
 Analysen er retrospektiv: korrelasjon dokumenterer ikke årsakssammenheng.
 
-## Kjør hovedanalysen
+## Ny timeanalyse: last og reservekapasitet
+
+```powershell
+.\.venv\Scripts\python.exe analyse_2025.py hourly
+# Gjenskap fra nedlastede råuttak uten nettverk:
+.\.venv\Scripts\python.exe analyse_2025.py hourly --offline
+```
+
+Dette henter actual load og day-ahead load forecast for NO2 og Norge,
+NO2 day-ahead-pris, og mFRR/aFRR-kapasitet opp/ned fra ENTSO-E.
+Statnetts lokale eksporter brukes til kontroll og for FCR-N D-1 og D-2.
+Vind, ukentlig tilsig og aktiveringsenergi inngår ikke i den nye timeanalysen.
+
+Én timetabell lagres i `Data/processed/hourly_2024_2025/`.
+Fem figurer (PNG og PDF) og kvalitetstabeller lagres i
+`outputs/hourly_2024_2025/`. Nye ENTSO-E-råuttak ligger separat i
+`Data/raw/entsoe_hourly_2024_2025/`. Eksisterende råfiler og gamle ukesresultater
+overskrives ikke. Lukk Statnett-eksportene i Excel før kjøring hvis Excel låser dem.
+
+`--download-only` stopper etter uttak, `--build-only` etter timetabellen.
+`--producer-share 0.50` angir en illustrativ andel av kapasiteten, ikke Lyses
+faktiske markedsandel eller overskudd. Standard er 50 %.
+Se [timeanalysens dataordbok og metode](docs/HOURLY_ANALYSIS.md) før tolkning.
+
+## Tidligere ukeanalyse for 2025
 
 Bruk prosjektets Python-miljø. Kjør kommandoene fra prosjektroten:
 
@@ -56,6 +80,9 @@ filnavn og kalendergrenser må også tilpasses før andre perioder analyseres.
 | `kraftanalyse/download_entsoe_2025.py` | ENTSO-E-uttak, timeaggregering og dekningsrapport |
 | `kraftanalyse/process_local_sources_2025.py` | Validering og behandling av Statnett og NVE |
 | `kraftanalyse/analyse_correlations_2025.py` | Sammenstilling, ukeanalyse, korrelasjoner og figurer |
+| `kraftanalyse/hourly_data.py` | Ny timetabell for last/reservekapasitet 2024–2025 og kildekontroller |
+| `kraftanalyse/reserve_capacity.py` | Kapasitetsuttak A81 fra ENTSO-E, uten aktiveringsenergi |
+| `kraftanalyse/hourly_plots.py` | Fem møtefigurer, timekorrelasjoner og pris × volum |
 | `kraftanalyse/fetch.py` | Felles API-kall, nye forsøk og mellomlager |
 | `kraftanalyse/intervals.py` | Tolkning av intervaller, enheter og tidsvekting |
 | `configs/no2_2025.json` | ENTSO-E-produkter og periode for årsanalysen |
@@ -73,8 +100,9 @@ Se [dataordboken](docs/DATA_DICTIONARY_2025.md) for enheter og analysevalg.
 
 ## Omfang
 
-`analyse_2025.py` er den eneste aktive analyseinngangen. `download` henter
-ENTSO-E-data, og `analyse` behandler Statnett/NVE og lager årets figurer.
+`analyse_2025.py` er den eneste aktive analyseinngangen. `hourly` kjører den nye
+last-/kapasitetsanalysen. For den gamle ukeanalysen henter `download`
+ENTSO-E-data, og `analyse` behandler Statnett/NVE og lager ukefigurene.
 Den tidligere systemtilstandsarbeidsflyten er fjernet; historikken ligger i Git.
 Eksisterende `legacy/` er beholdt som arkiv og er ikke del av kjøringen.
 

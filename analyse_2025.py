@@ -1,4 +1,4 @@
-"""Én inngang for NO2/2025. Kjør med --help for kommandooversikt."""
+"""NO2: timeanalyse 2024–2025 og tidligere ukeanalyse 2025. Se --help."""
 import argparse
 
 
@@ -10,7 +10,18 @@ def main(argv=None):
     download.add_argument("--offline", action="store_true", help="Bruk bare lokale ENTSO-E-uttak")
     download.add_argument("--chunk-days", type=int, choices=range(1, 15), default=14)
     commands.add_parser("analyse", help="Behandle lokale kilder og lag figurer; bruker ikke nettverk")
+    hourly = commands.add_parser("hourly", help="Last og reservekapasitet 2024–2025: timetabell og figurer")
+    hourly.add_argument("--offline", action="store_true", help="Bruk bare eksisterende råuttak")
+    stop_after = hourly.add_mutually_exclusive_group()
+    stop_after.add_argument("--download-only", action="store_true", help="Hent kilder, uten sammenstilling og figurer")
+    stop_after.add_argument("--build-only", action="store_true", help="Hent og bygg timetabell, uten figurer")
+    hourly.add_argument("--producer-share", type=float, default=None, help="Illustrativ andel mellom 0 og 1")
     args = parser.parse_args(argv)
+
+    if args.command == "hourly":
+        from kraftanalyse.hourly_data import run
+        return run(offline=args.offline, download_only=args.download_only,
+                   build_only=args.build_only, producer_share=args.producer_share)
 
     # Importer først etter argumenttolking: --help trenger ikke analysepakkene.
     if args.command == "download":

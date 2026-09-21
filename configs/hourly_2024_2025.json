@@ -1,0 +1,8 @@
+{
+  "start": "2024-01-01",
+  "end": "2026-01-01",
+  "timezone": "Europe/Oslo",
+  "chunk_days": 14,
+  "producer_share": 0.5,
+  "monthly_min_coverage": 0.95
+}
