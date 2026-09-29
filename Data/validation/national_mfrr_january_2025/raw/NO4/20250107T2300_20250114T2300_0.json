@@ -1,0 +1,12 @@
+{
+  "area": "NO4",
+  "domain": "10YNO-4--------9",
+  "start": "2025-01-07 23:00:00+00:00",
+  "end": "2025-01-14 23:00:00+00:00",
+  "offset": 0,
+  "document": "A81",
+  "process": "A47",
+  "contract": "A01",
+  "downloaded_at": "2026-09-28T09:38:54.208793+00:00",
+  "sha256": "c8f7f5fe39d92fcb2bbf03278de5074b0f5df57b2c9c4fb703d4b2aef5138e04"
+}

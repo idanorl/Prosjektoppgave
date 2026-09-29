@@ -1,0 +1,12 @@
+{
+  "area": "NO1",
+  "domain": "10YNO-1--------2",
+  "start": "2025-01-21 23:00:00+00:00",
+  "end": "2025-01-28 23:00:00+00:00",
+  "offset": 0,
+  "document": "A81",
+  "process": "A47",
+  "contract": "A01",
+  "downloaded_at": "2026-09-28T09:38:38.182474+00:00",
+  "sha256": "f1035dfc3d07e2773abdd617039831adcadc497a6cc6c8043a79dec01dbed398"
+}

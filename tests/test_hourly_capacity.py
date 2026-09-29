@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from kraftanalyse.hourly_data import PRODUCTS
-from kraftanalyse.hourly_plots import monthly_values, paired_statistics
+from kraftanalyse.hourly_plots import daily_display, load_quintile_statistics, load_quintile_year_statistics, monthly_values, paired_statistics
 from kraftanalyse.reserve_capacity import parse_capacity
 
 
@@ -29,6 +29,55 @@ def payload(curve="A03", domain="10YNO-2--------T", resolution="PT60M"):
 
 
 class HourlyTests(unittest.TestCase):
+    def test_year_quintiles_use_local_window_and_independent_boundaries(self):
+        frames = []
+        for year, offset in [(2024, 0), (2025, 100)]:
+            dates = [f"{year}-01-01 00:00", f"{year}-02-11 23:00"]
+            dates += [f"{year}-02-12 {hour:02d}:00" for hour in range(10)]
+            dates += [f"{year}-12-31 23:00"]
+            index = pd.to_datetime(dates).tz_localize("Europe/Oslo").tz_convert("UTC")
+            frames.append(pd.DataFrame({"load_actual_no_mw": np.arange(13) + offset,
+                                        "mfrr_up_price_eur_mw": np.arange(13, dtype=float)}, index=index))
+        table = pd.concat(frames)
+        table.loc[frames[1].index[5], "mfrr_up_price_eur_mw"] = np.nan
+        common = load_quintile_year_statistics(table, True)
+        full = load_quintile_year_statistics(table)
+        self.assertEqual(common.groupby("year").n.sum().tolist(), [11, 10])
+        self.assertEqual(full.groupby("year").n.sum().tolist(), [13, 12])
+        self.assertEqual(common.groupby("year").load_lower_bound_mw.min().tolist(), [2, 102])
+        self.assertTrue(common.first_paired_hour_local.str.contains("02-12T00:00").all())
+        self.assertTrue(common.last_paired_hour_local.str.contains("12-31T23:00").all())
+
+    def test_load_quintiles_use_paired_hours_and_keep_extreme_prices(self):
+        load = pd.Series(range(11), dtype=float)
+        price = pd.Series([1.] * 9 + [10001., np.nan])
+        result = load_quintile_statistics(load, price)
+        self.assertEqual(result.n.tolist(), [2] * 5)
+        self.assertEqual(result.iloc[-1].load_upper_bound_mw, 9.)
+        self.assertAlmostEqual(result.iloc[-1].mean_price_eur_mw, 5001.)
+        self.assertAlmostEqual(result.iloc[-1].p95_price_eur_mw, 9501.)
+        self.assertAlmostEqual(result.iloc[0].load_upper_bound_mw, 1.8)
+
+    def test_load_quintile_boundary_ties_stay_in_same_group(self):
+        load = pd.Series([0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9])
+        result = load_quintile_statistics(load, load)
+        self.assertEqual(result.iloc[0].n, 4)
+        self.assertEqual(result.iloc[0].observed_load_max_mw, 2)
+        self.assertEqual(result.iloc[1].observed_load_min_mw, 3)
+        with self.assertRaises(ValueError):
+            load_quintile_statistics(pd.Series([1.] * 10), pd.Series(range(10)))
+
+    def test_daily_display_requires_complete_dst_days(self):
+        for day, hours in [("2025-03-30", 23), ("2025-10-26", 25)]:
+            start = pd.Timestamp(day, tz="Europe/Oslo")
+            index = pd.date_range(start, start+pd.DateOffset(days=1), freq="h", inclusive="left").tz_convert("UTC")
+            self.assertEqual(len(index), hours)
+            series = pd.Series(10., index=index)
+            series.iloc[0] = 100.
+            self.assertAlmostEqual(daily_display(series).iloc[0], series.mean())
+            series.iloc[1] = np.nan
+            self.assertTrue(pd.isna(daily_display(series).iloc[0]))
+
     def test_explicit_step_curve_differs_from_missing_hour(self):
         steps, _ = parse_capacity(payload(), "A47")
         points, _ = parse_capacity(payload(curve="A01"), "A47")

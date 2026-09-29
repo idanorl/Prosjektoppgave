@@ -1,0 +1,1282 @@
+[
+  {
+    "area": "NO1",
+    "domain": "10YNO-1--------2",
+    "start": "2024-12-31 23:00:00+00:00",
+    "end": "2025-01-07 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "9807992b52474ef5a5b1c3016d41750c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-02T06:47:12Z"
+      },
+      {
+        "document_id": "2582a0f339e14fbdad253a5958e4ae1e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-03T06:40:22Z"
+      },
+      {
+        "document_id": "64bcbb36051e463799ca271a19bd655a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2024-12-31T06:46:35Z"
+      },
+      {
+        "document_id": "d6a1fff892be47828bcede78683e6997",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-04T06:40:50Z"
+      },
+      {
+        "document_id": "c93efdf2e77e4e7692873f53e33aaa63",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-01T06:38:58Z"
+      },
+      {
+        "document_id": "8b690d08ede3464eb4d8455892bef878",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-06T06:41:18Z"
+      },
+      {
+        "document_id": "41240dea83b548dd955d2eb88bc749b8",
+        "revision": 1,
+        "created": "2026-09-28T09:38:34Z",
+        "allocation_decision": "2025-01-05T06:42:35Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO1",
+    "domain": "10YNO-1--------2",
+    "start": "2025-01-07 23:00:00+00:00",
+    "end": "2025-01-14 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "54007ea271c94c908e0976b50734a2b4",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-08T06:44:35Z"
+      },
+      {
+        "document_id": "64429ca7a2434a5390bca28f4da9b6b9",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-12T06:46:09Z"
+      },
+      {
+        "document_id": "5aedd73d47ee46b5b7f8bff6e5f89e21",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-13T06:38:06Z"
+      },
+      {
+        "document_id": "25c93d88c4b141b9a91116db7bad2ec5",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-09T06:43:35Z"
+      },
+      {
+        "document_id": "e140b0dc37714cb0817ef2701fcea913",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-11T06:41:08Z"
+      },
+      {
+        "document_id": "425d74d5632947e5bb527e280d7d125a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-10T06:44:08Z"
+      },
+      {
+        "document_id": "b8edcd3fef204846b9337d9734e6928c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-07T06:41:11Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO1",
+    "domain": "10YNO-1--------2",
+    "start": "2025-01-14 23:00:00+00:00",
+    "end": "2025-01-21 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "eec6c546899c4febbf6f87f9105cded2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-17T06:37:46Z"
+      },
+      {
+        "document_id": "f7a82df13e39435987bf2c0b9aacf53b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-18T06:40:22Z"
+      },
+      {
+        "document_id": "ad9e0aedc993442f8dc8479bd52f55cb",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-15T06:39:58Z"
+      },
+      {
+        "document_id": "89f73d59718947ddbdd9eac3b648004a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-20T06:42:55Z"
+      },
+      {
+        "document_id": "0c69ca2850014fffb895a4c9a16efe50",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-16T06:40:46Z"
+      },
+      {
+        "document_id": "c7dd6fb5ec29428ca1e89c285b3e373e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-14T06:42:47Z"
+      },
+      {
+        "document_id": "bb30b249465f4013b9d53eaed4066c7f",
+        "revision": 1,
+        "created": "2026-09-28T09:38:36Z",
+        "allocation_decision": "2025-01-19T06:48:42Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO1",
+    "domain": "10YNO-1--------2",
+    "start": "2025-01-21 23:00:00+00:00",
+    "end": "2025-01-28 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "a64acf0a440741e1b757c6ad688e2afc",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-25T06:39:42Z"
+      },
+      {
+        "document_id": "02d66d476ff44a6d861729ea1e5c7b0d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-24T06:42:18Z"
+      },
+      {
+        "document_id": "86d2d40902544259be91f01d5e0cb75b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-23T06:41:05Z"
+      },
+      {
+        "document_id": "de5fd16337de4ec99a8b275688d9986d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-26T06:43:41Z"
+      },
+      {
+        "document_id": "4b687de22013402b9e4cfa6e13c47e08",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-27T06:42:16Z"
+      },
+      {
+        "document_id": "be751b660f324e499fbe2376c49e8f93",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-21T06:42:29Z"
+      },
+      {
+        "document_id": "3e9f6cc4b80349e7894cf8dc35087b8f",
+        "revision": 1,
+        "created": "2026-09-28T09:38:38Z",
+        "allocation_decision": "2025-01-22T06:45:44Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO1",
+    "domain": "10YNO-1--------2",
+    "start": "2025-01-28 23:00:00+00:00",
+    "end": "2025-01-31 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "2c23eb30b4d94edda506c1b0788d2825",
+        "revision": 1,
+        "created": "2026-09-28T09:38:39Z",
+        "allocation_decision": "2025-01-30T06:58:42Z"
+      },
+      {
+        "document_id": "5257dd7dbdfa413496ef820105986ee9",
+        "revision": 1,
+        "created": "2026-09-28T09:38:39Z",
+        "allocation_decision": "2025-01-29T06:43:34Z"
+      },
+      {
+        "document_id": "5ae1efc621654346a1c519f07c04c6a5",
+        "revision": 1,
+        "created": "2026-09-28T09:38:39Z",
+        "allocation_decision": "2025-01-28T06:44:49Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO2",
+    "domain": "10YNO-2--------T",
+    "start": "2024-12-31 23:00:00+00:00",
+    "end": "2025-01-07 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "50e5e3eda39e4c118a07d6577888d86c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-05T06:42:35Z"
+      },
+      {
+        "document_id": "a6a217fb4957442a946fcf1c2f47afb2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-06T06:41:18Z"
+      },
+      {
+        "document_id": "78d824dcc90f41a692d166c3b91ac047",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-03T06:40:22Z"
+      },
+      {
+        "document_id": "e7c5e0d2ccde4f47872f01e804d57218",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-04T06:40:50Z"
+      },
+      {
+        "document_id": "4a37338a52444664a3ae86d9746c4d85",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2024-12-31T06:46:35Z"
+      },
+      {
+        "document_id": "bfa21c616f194852aec7bedc2a75ba2d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-02T06:47:12Z"
+      },
+      {
+        "document_id": "6eacd78951e2493fb11921215b8a3260",
+        "revision": 1,
+        "created": "2026-09-28T09:38:40Z",
+        "allocation_decision": "2025-01-01T06:38:58Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO2",
+    "domain": "10YNO-2--------T",
+    "start": "2025-01-07 23:00:00+00:00",
+    "end": "2025-01-14 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "25f90f475bf34257803cc6bd3d877795",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-10T06:44:08Z"
+      },
+      {
+        "document_id": "36391e53dbe842a58295bfb25c517b8b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-09T06:43:35Z"
+      },
+      {
+        "document_id": "b431442af93243409dc3d629fb22266c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-12T06:46:09Z"
+      },
+      {
+        "document_id": "f536e0d1f5054e35973278f50bd4f48e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-11T06:41:08Z"
+      },
+      {
+        "document_id": "3260c1fbd0f74d1f90474f76c1737a31",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-13T06:38:06Z"
+      },
+      {
+        "document_id": "3fe76e6c410542b7bd496b8aaa47cd05",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-07T06:41:11Z"
+      },
+      {
+        "document_id": "0d369f974bec45b8bff5298d7fa93668",
+        "revision": 1,
+        "created": "2026-09-28T09:38:41Z",
+        "allocation_decision": "2025-01-08T06:44:35Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO2",
+    "domain": "10YNO-2--------T",
+    "start": "2025-01-14 23:00:00+00:00",
+    "end": "2025-01-21 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "efbba5b6db564f9e97bad1e1f733e48a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-14T06:42:47Z"
+      },
+      {
+        "document_id": "8206e00671ff463799882ade2f0f4aa3",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-20T06:42:55Z"
+      },
+      {
+        "document_id": "9281e1909aef4606a043e9a237523ba9",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-19T06:48:42Z"
+      },
+      {
+        "document_id": "47458e2b7834414e9f48249fe546469a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-16T06:40:46Z"
+      },
+      {
+        "document_id": "7f92372c5ac245be9395982220803c58",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-18T06:40:22Z"
+      },
+      {
+        "document_id": "a5124d4a99984170a9509d610461e1c2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-17T06:37:46Z"
+      },
+      {
+        "document_id": "ced4f393a1554e4eadb169d68dc7e4af",
+        "revision": 1,
+        "created": "2026-09-28T09:38:43Z",
+        "allocation_decision": "2025-01-15T06:39:58Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO2",
+    "domain": "10YNO-2--------T",
+    "start": "2025-01-21 23:00:00+00:00",
+    "end": "2025-01-28 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "c6fef8ca30564da38a2b556d5dc151b4",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-27T06:42:16Z"
+      },
+      {
+        "document_id": "ece24b0e9fb84b20b3e7ee19d42a7bdd",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-26T06:43:41Z"
+      },
+      {
+        "document_id": "4799559e7273436d8f4397d4cbf12d2e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-22T06:45:44Z"
+      },
+      {
+        "document_id": "b69e34dc1b3c4e28a558e76658e0b569",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-23T06:41:05Z"
+      },
+      {
+        "document_id": "6b159a6e455946c6b3e170bdc794c9a3",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-21T06:42:29Z"
+      },
+      {
+        "document_id": "52f33f28396c43a494ebda9e95e64236",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-25T06:39:42Z"
+      },
+      {
+        "document_id": "18b8749e57c2491a9aeb2ea186061548",
+        "revision": 1,
+        "created": "2026-09-28T09:38:44Z",
+        "allocation_decision": "2025-01-24T06:42:18Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO2",
+    "domain": "10YNO-2--------T",
+    "start": "2025-01-28 23:00:00+00:00",
+    "end": "2025-01-31 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "4ccfa7f6c46647ef87036289b704db93",
+        "revision": 1,
+        "created": "2026-09-28T09:38:45Z",
+        "allocation_decision": "2025-01-29T06:43:34Z"
+      },
+      {
+        "document_id": "d6620f548dcc46158a6ac0853b90515a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:45Z",
+        "allocation_decision": "2025-01-30T06:58:42Z"
+      },
+      {
+        "document_id": "85b2b2e1b38c4bcea13716834a056059",
+        "revision": 1,
+        "created": "2026-09-28T09:38:45Z",
+        "allocation_decision": "2025-01-28T06:44:49Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO3",
+    "domain": "10YNO-3--------J",
+    "start": "2024-12-31 23:00:00+00:00",
+    "end": "2025-01-07 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "3b97bb7c1bb542888bba414f59ad6ffe",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-02T06:47:12Z"
+      },
+      {
+        "document_id": "0b9b135a7ac04bc3a34ed446032ba63c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-04T06:40:50Z"
+      },
+      {
+        "document_id": "f217391c95a74ea8b301183393035c58",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2024-12-31T06:46:35Z"
+      },
+      {
+        "document_id": "18153b972b9c4404b55838574de61027",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-05T06:42:35Z"
+      },
+      {
+        "document_id": "5b3c273def7d40129d123d3bd56d9763",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-03T06:40:22Z"
+      },
+      {
+        "document_id": "49f4c4d413a442d191bcd70b3d9ee9ea",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-06T06:41:18Z"
+      },
+      {
+        "document_id": "9ab88c7721a04a858bd3bd74a7e59858",
+        "revision": 1,
+        "created": "2026-09-28T09:38:47Z",
+        "allocation_decision": "2025-01-01T06:38:58Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO3",
+    "domain": "10YNO-3--------J",
+    "start": "2025-01-07 23:00:00+00:00",
+    "end": "2025-01-14 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "dab2ace49bb644d295171379347153cf",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-08T06:44:35Z"
+      },
+      {
+        "document_id": "2e6bd35e5e8e4d76ab98a16009d0e39d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-13T06:38:06Z"
+      },
+      {
+        "document_id": "fc66c801d3f146dab9fc24a874b23458",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-11T06:41:08Z"
+      },
+      {
+        "document_id": "c653fd8d370e42d6b2529a5b2c807f3f",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-09T06:43:35Z"
+      },
+      {
+        "document_id": "9d53cc326e234d7181d142481467dac2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-12T06:46:09Z"
+      },
+      {
+        "document_id": "77facdcb8e734b6f8adc7cb620e1c2d1",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-10T06:44:08Z"
+      },
+      {
+        "document_id": "6a7208ebbda445fa82923af3c1f7dcdc",
+        "revision": 1,
+        "created": "2026-09-28T09:38:48Z",
+        "allocation_decision": "2025-01-07T06:41:11Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO3",
+    "domain": "10YNO-3--------J",
+    "start": "2025-01-14 23:00:00+00:00",
+    "end": "2025-01-21 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "5d3426122c2347b8911b007cc990d352",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-17T06:37:46Z"
+      },
+      {
+        "document_id": "b7f5ff0a5d3f4f628939991269a81811",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-20T06:42:55Z"
+      },
+      {
+        "document_id": "a42583297f794ec7abd72b44161eafd0",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-19T06:48:42Z"
+      },
+      {
+        "document_id": "ad3f619112da49618b6b828de2c3bd58",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-18T06:40:22Z"
+      },
+      {
+        "document_id": "24787bf6b6e1486398c914851b124a2f",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-15T06:39:58Z"
+      },
+      {
+        "document_id": "1a2aa508c4814a0ea88efb4de1c10751",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-16T06:40:46Z"
+      },
+      {
+        "document_id": "c0a3b55ee1554627a58f9a32295b113e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:49Z",
+        "allocation_decision": "2025-01-14T06:42:47Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO3",
+    "domain": "10YNO-3--------J",
+    "start": "2025-01-21 23:00:00+00:00",
+    "end": "2025-01-28 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "8c038484248a41c9855f3163bd92368a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-24T06:42:18Z"
+      },
+      {
+        "document_id": "b71fca72b48e457cbf8cf9d7c7b9463b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-25T06:39:42Z"
+      },
+      {
+        "document_id": "df642f72ee1e4f1ca0ee61eb2e2fb14b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-23T06:41:05Z"
+      },
+      {
+        "document_id": "f026d21651134a8b959989484e2c4b8c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-21T06:42:29Z"
+      },
+      {
+        "document_id": "18cd3f5c000e4441a0736754b8edbaa4",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-22T06:45:44Z"
+      },
+      {
+        "document_id": "1a627c40d0524c898ebcf6d17da4a300",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-27T06:42:16Z"
+      },
+      {
+        "document_id": "c5e92ba81eac47148a20396da461628d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:50Z",
+        "allocation_decision": "2025-01-26T06:43:41Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO3",
+    "domain": "10YNO-3--------J",
+    "start": "2025-01-28 23:00:00+00:00",
+    "end": "2025-01-31 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "26fa2c5316d144d38003599186962b77",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-30T06:58:42Z"
+      },
+      {
+        "document_id": "2c177cb4b1c8480c9c6b62654388695b",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-29T06:43:34Z"
+      },
+      {
+        "document_id": "3d15476a9db045e9b2d9c35c18edd4f7",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-28T06:44:49Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO4",
+    "domain": "10YNO-4--------9",
+    "start": "2024-12-31 23:00:00+00:00",
+    "end": "2025-01-07 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "8011c6daba9646139cbe99eb4e505126",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-02T06:47:12Z"
+      },
+      {
+        "document_id": "a121cae8c2844d18a7772dc09994af76",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-05T06:42:35Z"
+      },
+      {
+        "document_id": "834860d25d944a63aa7d696f123ca8ae",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-01T06:38:58Z"
+      },
+      {
+        "document_id": "b88d401141e94fde90b1af49b189ccbf",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-06T06:41:18Z"
+      },
+      {
+        "document_id": "37ae252d8d9645a58e076d2c110ed13a",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-04T06:40:50Z"
+      },
+      {
+        "document_id": "9be54d6abaf44ab48ca587d4926e6c26",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2025-01-03T06:40:22Z"
+      },
+      {
+        "document_id": "a73e12decca8493b9e664bbf682b9a19",
+        "revision": 1,
+        "created": "2026-09-28T09:38:52Z",
+        "allocation_decision": "2024-12-31T06:46:35Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO4",
+    "domain": "10YNO-4--------9",
+    "start": "2025-01-07 23:00:00+00:00",
+    "end": "2025-01-14 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "e3fa466233a840f0aaf7e73780bec31c",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-12T06:46:09Z"
+      },
+      {
+        "document_id": "a7414e1f53ed448c89d4c1e2339579d5",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-10T06:44:08Z"
+      },
+      {
+        "document_id": "1246fc574e5d4d89945c03dda0e5deb2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-08T06:44:35Z"
+      },
+      {
+        "document_id": "140de5dafa7c4cad8af5853229f9b5e9",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-07T06:41:11Z"
+      },
+      {
+        "document_id": "7cc2febdee2d49d0a47c2d6661bb3455",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-09T06:43:35Z"
+      },
+      {
+        "document_id": "f8821566a5064b25a946dcc3a189fde6",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-11T06:41:08Z"
+      },
+      {
+        "document_id": "bd8c8887ddd54308a083209b5ac47463",
+        "revision": 1,
+        "created": "2026-09-28T09:38:54Z",
+        "allocation_decision": "2025-01-13T06:38:06Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO4",
+    "domain": "10YNO-4--------9",
+    "start": "2025-01-14 23:00:00+00:00",
+    "end": "2025-01-21 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "d67ecc1dc82e4a24ad7516fde2e1f965",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-17T06:37:46Z"
+      },
+      {
+        "document_id": "70c6867422b348f4803fa1c926aade6e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-19T06:48:42Z"
+      },
+      {
+        "document_id": "4d670992c7b543caa0e0b3b56e9838f0",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-16T06:40:46Z"
+      },
+      {
+        "document_id": "e25b4cdd09f14e55b243d94a6953db7d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-14T06:42:47Z"
+      },
+      {
+        "document_id": "d2f83facb6334ee9ad6cd95fbb96a3a0",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-18T06:40:22Z"
+      },
+      {
+        "document_id": "f8caccedb6d4488c8383afbf0e166340",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-15T06:39:58Z"
+      },
+      {
+        "document_id": "761be799f20644a982a33336235af56e",
+        "revision": 1,
+        "created": "2026-09-28T09:38:55Z",
+        "allocation_decision": "2025-01-20T06:42:55Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO4",
+    "domain": "10YNO-4--------9",
+    "start": "2025-01-21 23:00:00+00:00",
+    "end": "2025-01-28 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "0de3fc19bc6843a583635893c5473157",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-23T06:41:05Z"
+      },
+      {
+        "document_id": "63d646e6761345bcb37fae0dfa43c696",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-26T06:43:41Z"
+      },
+      {
+        "document_id": "1dca5d4c6ecd497582dcc02691b48261",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-25T06:39:42Z"
+      },
+      {
+        "document_id": "c1f98a0acad740299adc27aec0c89bbc",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-22T06:45:44Z"
+      },
+      {
+        "document_id": "ac06b2d8d28d4ca984ac9b25451a8303",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-21T06:42:29Z"
+      },
+      {
+        "document_id": "ac3572cbdeb04194b03569c136fcc35d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-27T06:42:16Z"
+      },
+      {
+        "document_id": "2c110fa61fe7400eb4038b88251e23bd",
+        "revision": 1,
+        "created": "2026-09-28T09:38:56Z",
+        "allocation_decision": "2025-01-24T06:42:18Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO4",
+    "domain": "10YNO-4--------9",
+    "start": "2025-01-28 23:00:00+00:00",
+    "end": "2025-01-31 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "ec1a53605ce24e04ac5be390307afd98",
+        "revision": 1,
+        "created": "2026-09-28T09:38:57Z",
+        "allocation_decision": "2025-01-28T06:44:49Z"
+      },
+      {
+        "document_id": "464e165240df478dabbefe6fa4220abe",
+        "revision": 1,
+        "created": "2026-09-28T09:38:57Z",
+        "allocation_decision": "2025-01-29T06:43:34Z"
+      },
+      {
+        "document_id": "c0835a2f217047329fe1a1323f9987c8",
+        "revision": 1,
+        "created": "2026-09-28T09:38:57Z",
+        "allocation_decision": "2025-01-30T06:58:42Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO5",
+    "domain": "10Y1001A1001A48H",
+    "start": "2024-12-31 23:00:00+00:00",
+    "end": "2025-01-07 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "806aa25bd7e84058a97561817d9ca452",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-05T06:42:35Z"
+      },
+      {
+        "document_id": "0bfd335c970046aebf45d152f3fc9877",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2024-12-31T06:46:35Z"
+      },
+      {
+        "document_id": "fe1c63c8185a4ba592f09a71f2f6959d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-06T06:41:18Z"
+      },
+      {
+        "document_id": "a00f8df2fd09427cafaea9ce0bc30c1d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-04T06:40:50Z"
+      },
+      {
+        "document_id": "8a1638fd0368410abf50d24dfebffb24",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-03T06:40:22Z"
+      },
+      {
+        "document_id": "3fc69279bbc244ef8132f36628b0d215",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-01T06:38:58Z"
+      },
+      {
+        "document_id": "546bb5d0aab04fa9a23ea41be9c60dbe",
+        "revision": 1,
+        "created": "2026-09-28T09:38:58Z",
+        "allocation_decision": "2025-01-02T06:47:12Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO5",
+    "domain": "10Y1001A1001A48H",
+    "start": "2025-01-07 23:00:00+00:00",
+    "end": "2025-01-14 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "ad31aeed4cd241d19a4ea83f6d44b054",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-12T06:46:09Z"
+      },
+      {
+        "document_id": "d15df5d1377b4801940c837f3e073474",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-08T06:44:35Z"
+      },
+      {
+        "document_id": "f1f1343819e84943a59de127be037da2",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-11T06:41:08Z"
+      },
+      {
+        "document_id": "d41fb48d242f403ab838c3787e4eb04f",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-13T06:38:06Z"
+      },
+      {
+        "document_id": "6ea02bf630ab452cba70b59c8bb8cd33",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-09T06:43:35Z"
+      },
+      {
+        "document_id": "c2f3be4a756545af8d876cd209d731af",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-07T06:41:11Z"
+      },
+      {
+        "document_id": "7ce092dc69b64b7b881d85513fd8d72d",
+        "revision": 1,
+        "created": "2026-09-28T09:38:59Z",
+        "allocation_decision": "2025-01-10T06:44:08Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO5",
+    "domain": "10Y1001A1001A48H",
+    "start": "2025-01-14 23:00:00+00:00",
+    "end": "2025-01-21 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "d1f5e838a3a54ef0bd60be288bc6fc2b",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-18T06:40:22Z"
+      },
+      {
+        "document_id": "53acf370075c4faca5e4995fca2426fa",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-20T06:42:55Z"
+      },
+      {
+        "document_id": "4a477b0800004b93ad0c4258a2bb7eac",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-17T06:37:46Z"
+      },
+      {
+        "document_id": "af311a9dfa0349e0904b3f776ef7a856",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-15T06:39:58Z"
+      },
+      {
+        "document_id": "416065273f374c3398341b6189db2fdd",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-19T06:48:42Z"
+      },
+      {
+        "document_id": "0656e82a9abd4558aabcd949fbc56036",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-16T06:40:46Z"
+      },
+      {
+        "document_id": "87413885e8a54112b1cecd9d01774705",
+        "revision": 1,
+        "created": "2026-09-28T09:39:00Z",
+        "allocation_decision": "2025-01-14T06:42:47Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO5",
+    "domain": "10Y1001A1001A48H",
+    "start": "2025-01-21 23:00:00+00:00",
+    "end": "2025-01-28 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "5e503f8dc015407e8bb40781c8950886",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-22T06:45:44Z"
+      },
+      {
+        "document_id": "e4db40a56ff54ddfb75ba941d399180c",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-23T06:41:05Z"
+      },
+      {
+        "document_id": "87a01704de524a55a11b03d2a326abda",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-21T06:42:29Z"
+      },
+      {
+        "document_id": "d4f293cd4c464a77b8fe396ecd665a63",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-24T06:42:18Z"
+      },
+      {
+        "document_id": "2d730c043f084c92a655da57c29fe172",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-27T06:42:16Z"
+      },
+      {
+        "document_id": "5fab360a520341499394139350583a67",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-26T06:43:41Z"
+      },
+      {
+        "document_id": "4a70ef4d417745f2a650cf2ffe85c3b6",
+        "revision": 1,
+        "created": "2026-09-28T09:39:02Z",
+        "allocation_decision": "2025-01-25T06:39:42Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  },
+  {
+    "area": "NO5",
+    "domain": "10Y1001A1001A48H",
+    "start": "2025-01-28 23:00:00+00:00",
+    "end": "2025-01-31 23:00:00+00:00",
+    "offset": 0,
+    "document": "A81",
+    "process": "A47",
+    "contract": "A01",
+    "status": "ok",
+    "documents": [
+      {
+        "document_id": "108446a4920348ca988bd871a804dd34",
+        "revision": 1,
+        "created": "2026-09-28T09:39:03Z",
+        "allocation_decision": "2025-01-29T06:43:34Z"
+      },
+      {
+        "document_id": "ae7d653082a6471e8eb8b12c2e3edee6",
+        "revision": 1,
+        "created": "2026-09-28T09:39:03Z",
+        "allocation_decision": "2025-01-30T06:58:42Z"
+      },
+      {
+        "document_id": "72aea6d0c0d24ae1981101d0902faca2",
+        "revision": 1,
+        "created": "2026-09-28T09:39:03Z",
+        "allocation_decision": "2025-01-28T06:44:49Z"
+      }
+    ],
+    "identical_duplicates_removed": 0
+  }
+]

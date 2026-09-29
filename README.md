@@ -18,8 +18,12 @@ Statnetts lokale eksporter brukes til kontroll og for FCR-N D-1 og D-2.
 Vind, ukentlig tilsig og aktiveringsenergi inngår ikke i den nye timeanalysen.
 
 Én timetabell lagres i `Data/processed/hourly_2024_2025/`.
-Fem figurer (PNG og PDF) og kvalitetstabeller lagres i
-`outputs/hourly_2024_2025/`. Nye ENTSO-E-råuttak ligger separat i
+Møtefigurer (PNG og PDF) og kvalitetstabeller lagres i
+`outputs/hourly_2024_2025/`. Bruk `figures/meeting/` til møtet, og
+`figures/supplementary/` for øvrige produkter. Den brede procurement-value-figuren
+er bevart som `figures/04_monthly_procurement_value_no_share.png/.pdf`, uten 50 %-linjer.
+Forecast error–pris-figuren avventer avklaring av kildeavvik.
+Nye ENTSO-E-råuttak ligger separat i
 `Data/raw/entsoe_hourly_2024_2025/`. Eksisterende råfiler og gamle ukesresultater
 overskrives ikke. Lukk Statnett-eksportene i Excel før kjøring hvis Excel låser dem.
 

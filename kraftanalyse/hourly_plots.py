@@ -54,10 +54,15 @@ def monthly_values(table, share, minimum_coverage):
 
 def save(fig, name, title, note):
     fig.suptitle(title, fontsize=15, fontweight="bold", y=0.985)
-    fig.text(0.5, 0.012, note, ha="center", va="bottom", fontsize=9)
+    for text in list(fig.texts):
+        if text.get_gid() == "figure_note":
+            text.remove()
+    fig.text(0.5, 0.012, note, ha="center", va="bottom", fontsize=9, gid="figure_note")
     fig.tight_layout(rect=(0, 0.055, 1, 0.957), h_pad=2.2, w_pad=2.2)
     for ext in ["png", "pdf"]:
-        fig.savefig(OUTPUT / "figures" / f"{name}.{ext}", dpi=170, facecolor="white")
+        destination = OUTPUT / "figures" / f"{name}.{ext}"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        fig.savefig(destination, dpi=170, facecolor="white")
     plt.close(fig)
 
 
@@ -110,10 +115,11 @@ def analysis_tables(table, cfg):
     return monthly
 
 
-def make_figures(table, cfg):
+def make_figures(table, cfg, refresh_tables=True):
     plt.rcParams.update({"font.size": 10, "axes.grid": True, "grid.alpha": .18,
                          "axes.spines.top": False, "axes.spines.right": False})
-    monthly = analysis_tables(table, cfg)
+    # Ved ren figurredigering trenger eksisterende analysetabeller ikke skrives.
+    monthly = analysis_tables(table, cfg) if refresh_tables else monthly_values(table, cfg["producer_share"], cfg["monthly_min_coverage"])
     current = table.loc[table.index.tz_convert(TZ).year == 2025]
     local_time = current.index.tz_convert(TZ)
 
@@ -128,7 +134,7 @@ def make_figures(table, cfg):
         load_axis.grid(False)
         ax.xaxis.set_major_locator(mdates.MonthLocator(interval=2, tz=TZ))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
-    save(fig, "01_reserve_price_and_load_2025", "Hourly reserve capacity prices and Norway load — NO2, 2025",
+    save(fig, "supplementary/previous_overviews/01_reserve_price_and_load_2025", "Hourly reserve capacity prices and Norway load — NO2, 2025",
          "Blue: capacity price (left axis). Orange: national load (right axis). Different units and axis scales.\nMissing hours are not filled. No activation energy or wind is included.")
 
     # 2: de to geografiene sammenlignes hver for seg, på de samme UTC-timene.
@@ -137,7 +143,7 @@ def make_figures(table, cfg):
         for col, (area, region) in enumerate([("no", "Norway"), ("no2", "NO2")]):
             scatter(axes[row, col], current[f"load_actual_{area}_mw"], current[f"{product}_price_eur_mw"],
                     f"{region} actual load (MW)", label)
-    save(fig, "02_load_price_scatter_2025", "Hourly load and reserve capacity prices — NO2, 2025",
+    save(fig, "supplementary/previous_overviews/02_load_price_scatter_2025", "Hourly load and reserve capacity prices — NO2, 2025",
          "Each point is one paired delivery hour. r: Pearson; ρ: Spearman. Trend lines are visual aids.\nRetrospective association, not causation. No missing values are interpolated.")
 
     # 3: timene beholdes; år legges på samme måned/dag-akse kun for visning.
@@ -154,7 +160,7 @@ def make_figures(table, cfg):
             axes[row, col].xaxis.set_major_locator(mdates.MonthLocator(interval=2))
             axes[row, col].xaxis.set_major_formatter(mdates.DateFormatter("%b"))
         axes[row, 0].legend(loc="upper right", fontsize=8)
-    save(fig, "03_capacity_2024_vs_2025", "Hourly capacity prices and procured volumes — NO2, 2024 vs 2025",
+    save(fig, "supplementary/previous_overviews/03_capacity_2024_vs_2025", "Hourly capacity prices and procured volumes — NO2, 2024 vs 2025",
          "Year overlay by local month/day, for display only. Missing periods remain gaps.\nDaily mFRR CM starts in February 2024; dynamic procurement starts at clearing on 12 February 2025.")
 
     # 4: sum(P_t V_t), aldri mean(P) * mean(V). Skravering viser ufullstendig måned.
@@ -169,13 +175,12 @@ def make_figures(table, cfg):
                     bar.set_edgecolor("#333333")
                 if record.paired_hours == 0:
                     ax.text(bar.get_x()+bar.get_width()/2, 0, "×", ha="center", va="bottom", color=color)
-            ax.plot(np.arange(1, 13)+offset, part.illustrative_value_eur/1e6, color=color, ls=":", lw=1.4)
-        ax.set(title=label, xlabel="Month", ylabel="Observed procurement value (million EUR)", xticks=range(1, 13))
+        ax.set(title=label, xlabel="Month", ylabel="Estimated procurement value (million EUR)", xticks=range(1, 13))
     fig.legend(handles=[Patch(color=BLUE, label="2024"), Patch(color=ORANGE, label="2025"),
                         Patch(facecolor="white", hatch="///", label=f"Coverage < {cfg['monthly_min_coverage']:.0%}")],
                loc="upper center", bbox_to_anchor=(.5, .952), ncol=3, frameon=False)
-    save(fig, "04_monthly_procurement_value", "Estimated monthly capacity procurement value — NO2, 2024 vs 2025",
-         f"Observed sum of hourly price × procured MW; no extrapolation. ×: no paired data, not zero value.\nDotted lines: illustrative {cfg['producer_share']:.0%} share of cleared capacity, not Lyse revenue or profit.")
+    save(fig, "04_monthly_procurement_value_no_share", "Estimated monthly capacity procurement value — NO2, 2024 vs 2025",
+         "Observed sum of hourly price × procured MW; no extrapolation. ×: no paired data, not zero value.\nEstimates before settlement adjustments and costs; incomplete months are hatched.")
 
     # 5: faktisk minus prognose er en realisert, retrospektiv feil.
     fig, axes = plt.subplots(2, 2, figsize=(15, 9), sharex=True)
@@ -192,5 +197,295 @@ def make_figures(table, cfg):
                          ylabel="Actual − day-ahead forecast (MW)")
         axes[1, col].xaxis.set_major_locator(mdates.MonthLocator(interval=2, tz=TZ))
         axes[1, col].xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
-    save(fig, "05_load_forecast_and_error_2025", "Actual load, day-ahead forecast and realized error — 2025",
+    save(fig, "supplementary/previous_overviews/05_load_forecast_and_error_2025", "Actual load, day-ahead forecast and realized error — 2025",
          "Retrospective: realized errors were not known when capacity was procured.\nHistorical ENTSO-E forecast snapshot; the initially published auction-time vintage is not certified.")
+    meeting_figures(table, monthly, cfg)
+
+
+def daily_display(series):
+    """Dagsmiddel kun for visning; krev alle 23/24/25 timer i lokalt døgn."""
+    local = series.tz_convert(TZ)
+    result = local.resample("D").mean()
+    expected = pd.Series([
+        ((day + pd.DateOffset(days=1)).tz_convert("UTC")-day.tz_convert("UTC"))/pd.Timedelta(hours=1)
+        for day in result.index], index=result.index)
+    return result.where(local.resample("D").count().eq(expected))
+
+
+def meeting_scatter(x, y, xlabel, title, name):
+    pair, stats = paired_statistics(x, y)
+    fig, ax = plt.subplots(figsize=(10, 6))
+    ax.scatter(pair.x, pair.y, s=9, alpha=.22, color=BLUE, edgecolors="none", rasterized=True)
+    ax.set(xlabel=xlabel, ylabel="Capacity price (EUR/MW)")
+    ax.text(.02, .97, f"Pearson r = {stats['pearson_r']:.2f}   Spearman ρ = {stats['spearman_rho']:.2f}   n = {stats['n']:,}",
+            transform=ax.transAxes, va="top", fontsize=9)
+    save(fig, name, title, "Hourly paired observations. All extremes retained. Association, not causation.")
+    if len(pair) and pair.y.max() > 250:
+        # Egen, tydelig merket detaljvisning. Hovedfiguren viser hele prisområdet.
+        ax.set_ylim(-5, 250)
+        outside = int(((pair.y < -5) | (pair.y > 250)).sum())
+        save(fig, "supplementary/detail_views/" + name.split("/")[-1] + "_detail", title,
+             f"Detail view: −5 to 250 EUR/MW; {outside} observations outside view, retained in full-range figure.\nStatistics use ALL paired hours. No observations removed from calculations.")
+
+
+def meeting_figures(table, monthly, cfg):
+    """Møtefigurer fra eksisterende timedata; øvrige produkter i supplementary."""
+    plt.rcParams.update({"font.size": 10, "axes.grid": True, "grid.alpha": .18,
+                         "axes.spines.top": False, "axes.spines.right": False})
+    current = table.loc[table.index.tz_convert(TZ).year == 2025]
+    coverage = []
+    for year, part in table.groupby(table.index.tz_convert(TZ).year):
+        for product, label in PRODUCTS.items():
+            price, volume = part[f"{product}_price_eur_mw"], part[f"{product}_volume_mw"]
+            valid = price.notna() & volume.notna()
+            coverage.append(dict(product=label, year=year, expected_hours=len(part),
+                                 price_hours=int(price.count()), volume_hours=int(volume.count()),
+                                 paired_hours=int(valid.sum()), coverage_percent=100*valid.mean()))
+    quality = pd.DataFrame(coverage)
+    quality.to_csv(OUTPUT / "tables" / "meeting_coverage_by_product_year.csv", index=False)
+    fig, ax = plt.subplots(figsize=(10, 6))
+    ax.axis("off")
+    cells = []
+    for label in PRODUCTS.values():
+        parts = quality.loc[quality['product'].eq(label)].set_index("year")
+        cells.append([label]+[f"{parts.loc[y, 'paired_hours']:,} / {parts.loc[y, 'expected_hours']:,} ({parts.loc[y, 'coverage_percent']:.2f}%)" for y in [2024, 2025]])
+    grid = ax.table(cellText=cells, colLabels=["Product", "2024", "2025"], cellLoc="left", loc="center")
+    grid.auto_set_font_size(False)
+    grid.set_fontsize(10)
+    grid.scale(1, 2)
+    save(fig, "meeting/00_data_coverage", "Capacity data coverage in NO2, 2024–2025",
+         "Paired price/volume hours. Daily mFRR CM starts in February 2024.\nMissing observations remain missing; years are not equally covered.")
+
+    for product, label in PRODUCTS.items():
+        folder = "meeting" if product == "mfrr_up" else "supplementary"
+        price, volume = current[f"{product}_price_eur_mw"], current[f"{product}_volume_mw"]
+        fig, axes = plt.subplots(2, 1, figsize=(10, 6), sharex=True)
+        for ax, series, ylabel in zip(axes, [price, volume], ["Capacity price (EUR/MW)", "Procured capacity (MW)"]):
+            daily = daily_display(series)
+            ax.plot(daily.index, daily, color=BLUE, lw=1.2)
+            ax.set_ylabel(ylabel)
+        axes[-1].xaxis.set_major_locator(mdates.MonthLocator(interval=2, tz=TZ))
+        axes[-1].xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
+        save(fig, f"{folder}/01_{product}_daily_price_volume_2025", f"{label} capacity price and procured volume in NO2, 2025",
+             "Daily means for display; only complete local days. Calculations remain hourly.\nExtreme hours are included in daily means; no interpolation.")
+        meeting_scatter(current.load_actual_no_mw, price, "Norway actual total load (MW)",
+                        f"Norway load and {label} capacity price, 2025", f"{folder}/02_norway_load_vs_{product}_price_2025")
+        meeting_scatter(volume, price, "Procured capacity (MW)",
+                        f"Procured {label} capacity and capacity price in NO2, 2025", f"{folder}/03_{product}_volume_vs_price_2025")
+        for number, field, ylabel, title in [
+            (4, "mean_price_eur_mw", "Monthly average capacity price (EUR/MW)", f"Monthly {label} capacity price in NO2, 2024–2025"),
+            (5, "mean_volume_mw", "Average procured capacity (MW)", f"Monthly procured {label} capacity in NO2, 2024–2025"),
+            (6, "observed_value_eur", "Estimated procurement value (million EUR)", f"Estimated monthly {label} procurement value in NO2")]:
+            fig, ax = plt.subplots(figsize=(10, 6))
+            for year, color, offset in [(2024, BLUE, -.2), (2025, ORANGE, .2)]:
+                part = monthly.loc[monthly['product'].eq(product) & monthly.year.eq(year)].set_index("month").reindex(range(1, 13))
+                values = part[field]/(1e6 if number == 6 else 1)
+                bars = ax.bar(np.arange(1, 13)+offset, values, width=.38, color=color, label=str(year), alpha=.85)
+                for bar, (_, record) in zip(bars, part.iterrows()):
+                    if record.coverage < cfg["monthly_min_coverage"]:
+                        bar.set_hatch("///")
+                        bar.set_edgecolor("#555555")
+                    if pd.isna(record[field]):
+                        ax.text(bar.get_x()+bar.get_width()/2, .015, "×", transform=ax.get_xaxis_transform(), color=color, ha="center")
+            ax.set(xlabel="Month", ylabel=ylabel, xticks=range(1, 13))
+            ax.legend(handles=[Patch(color=BLUE, label="2024"), Patch(color=ORANGE, label="2025")], frameon=False)
+            filename = {4: "monthly_price_2024_2025", 5: "monthly_volume_2024_2025", 6: "monthly_procurement_value_2024_2025"}[number]
+            note = f"Hourly observations; no extrapolation. Hatching: paired coverage below {cfg['monthly_min_coverage']:.0%}; ×: no data."
+            note += "\nSee coverage table: 2024 mFRR starts in February; years have different market conditions."
+            save(fig, f"{folder}/{number:02d}_{product}_{filename}", title, note)
+
+    largest = current.loc[current.load_error_no_mw.abs().nlargest(10).index,
+                          ["time_local", "load_actual_no_mw", "load_forecast_no_mw", "load_error_no_mw"]]
+    largest.to_csv(OUTPUT / "tables" / "norway_load_forecast_error_top10_2025.csv", index_label="time_utc")
+    fig, ax = plt.subplots(figsize=(10, 6))
+    ax.plot(current.index.tz_convert(TZ), current.load_error_no_mw, color=BLUE, lw=.65)
+    ax.axhline(0, color="#777777", lw=.7)
+    ax.set_ylabel("Forecast error: actual − forecast (MW)")
+    ax.xaxis.set_major_locator(mdates.MonthLocator(interval=2, tz=TZ))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
+    save(fig, "meeting/07_norway_load_forecast_error_2025", "Day-ahead load forecast error in Norway, 2025",
+         "Hourly reported errors, including extremes. 30 March anomalies remain unresolved; see review.\nRetrospective observations; original auction-time forecast vintage is not certified.")
+    # Figur 8 er bevisst ikke laget: kildeavvikene 30. mars er ikke avklart.
+    mfrr_year_comparison(monthly, cfg)
+    mfrr_up_load_distribution(table)
+    mfrr_up_load_year_comparison(table)
+
+
+def load_quintile_statistics(load, price):
+    """Fem lastgrupper fra samme gyldige timepar som scatteren; behold ekstremene."""
+    pair, _ = paired_statistics(load, price)
+    # Like lastverdier holdes samlet. qcut feiler hvis fem ulike grenser ikke finnes.
+    groups, edges = pd.qcut(pair.x, 5, labels=False, retbins=True)
+    rows = []
+    for group in range(5):
+        part = pair.loc[groups.eq(group)]
+        quantiles = part.y.quantile([.5, .75, .9, .95], interpolation="linear")
+        rows.append({
+            "quintile": group + 1,
+            "load_lower_bound_mw": edges[group],
+            "load_upper_bound_mw": edges[group + 1],
+            "lower_inclusive": group == 0,
+            "upper_inclusive": True,
+            "observed_load_min_mw": part.x.min(),
+            "observed_load_max_mw": part.x.max(),
+            "n": len(part),
+            "median_price_eur_mw": quantiles.loc[.5],
+            "p75_price_eur_mw": quantiles.loc[.75],
+            "p90_price_eur_mw": quantiles.loc[.9],
+            "p95_price_eur_mw": quantiles.loc[.95],
+            "mean_price_eur_mw": part.y.mean(),
+        })
+    return pd.DataFrame(rows)
+
+
+def mfrr_up_load_distribution(table):
+    """Ny komplementær figur og tabell; skriver ikke eksisterende figurer eller data."""
+    current = table.loc[table.index.tz_convert(TZ).year == 2025]
+    stats = load_quintile_statistics(current.load_actual_no_mw, current.mfrr_up_price_eur_mw)
+    folder = OUTPUT / "tables"
+    folder.mkdir(parents=True, exist_ok=True)
+    stats.to_csv(folder / "mfrr_up_price_by_load_quintile_2025.csv", index=False)
+
+    fig, ax = plt.subplots(figsize=(12, 7))
+    for field, label, color, marker in [
+        ("median", "Median", BLUE, "o"),
+        ("p75", "75th percentile", "#579478", "s"),
+        ("p90", "90th percentile", ORANGE, "^"),
+        ("p95", "95th percentile", "#806697", "D"),
+    ]:
+        ax.plot(stats.quintile, stats[f"{field}_price_eur_mw"],
+                label=label, color=color, marker=marker, lw=1.7, markersize=6)
+    labels = [f"Q{r.quintile}: {r.load_lower_bound_mw:,.1f}–{r.load_upper_bound_mw:,.1f}\n(n = {r.n:,})"
+              for r in stats.itertuples(index=False)]
+    ax.set_xticks(stats.quintile, labels, fontsize=9)
+    ax.set(xlabel="Norway actual total load (MW; quintile boundaries rounded to 0.1 MW)",
+           ylabel="mFRR CM Up capacity price (EUR/MW)", xlim=(.7, 5.3))
+    ax.grid(axis="y", alpha=.18)
+    ax.grid(axis="x", visible=False)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(frameon=False, ncol=2, loc="upper left")
+    save(fig, "meeting/10_mfrr_up_price_distribution_by_load_2025",
+         "mFRR CM upward capacity price distribution by Norwegian load level, 2025",
+         "Load groups contain approximately equal numbers of hourly observations.\n"
+         "Price quantiles are calculated from all observations within each group.")
+    return stats
+
+
+def load_quintile_year_statistics(table, common_window=False):
+    """Beregn egne kvintiler per år og utvalg, med kalendergrenser i norsk tid."""
+    results = []
+    for year in [2024, 2025]:
+        start = pd.Timestamp(f"{year}-02-12" if common_window else f"{year}-01-01", tz=TZ)
+        end = pd.Timestamp(f"{year + 1}-01-01", tz=TZ)
+        current = table.loc[(table.index >= start) & (table.index < end)]
+        pair, _ = paired_statistics(current.load_actual_no_mw, current.mfrr_up_price_eur_mw)
+        stats = load_quintile_statistics(pair.x, pair.y)
+        stats.insert(0, "year", year)
+        stats.insert(0, "window", "common_window" if common_window else "all_available")
+        stats["window_start_local"] = start.isoformat()
+        stats["window_end_exclusive_local"] = end.isoformat()
+        stats["first_paired_hour_local"] = pair.index.min().tz_convert(TZ).isoformat()
+        stats["last_paired_hour_local"] = pair.index.max().tz_convert(TZ).isoformat()
+        results.append(stats)
+    return pd.concat(results, ignore_index=True)
+
+
+def mfrr_up_load_year_comparison(table):
+    """To nye årsfigurer og CSV-er; eksisterende 2025-figur skrives ikke her."""
+    tables = OUTPUT / "tables"
+    figures = OUTPUT / "figures" / "meeting"
+    tables.mkdir(parents=True, exist_ok=True)
+    figures.mkdir(parents=True, exist_ok=True)
+    results = {name: load_quintile_year_statistics(table, common)
+               for name, common in [("all_available", False), ("common_window", True)]}
+    fields = [("median", "Median", BLUE, "o"),
+              ("p75", "75th percentile", "#579478", "s"),
+              ("p90", "90th percentile", ORANGE, "^"),
+              ("p95", "95th percentile", "#806697", "D")]
+    # Samme skala også mellom de to utvalgsfigurene. Ingen prisobservasjoner klippes.
+    values = pd.concat(results.values())[[f"{field}_price_eur_mw" for field, *_ in fields]]
+    lower, upper = min(0., values.min().min()), values.max().max()
+    padding = max((upper - lower) * .08, 1.)
+    for window, stats in results.items():
+        stem = f"mfrr_up_load_quintiles_2024_2025_{window}"
+        stats.to_csv(tables / f"{stem}.csv", index=False)
+        fig, axes = plt.subplots(1, 2, figsize=(15, 7), sharey=True)
+        for ax, year, letter in zip(axes, [2024, 2025], ["a", "b"]):
+            part = stats.loc[stats.year.eq(year)]
+            for field, label, color, marker in fields:
+                ax.plot(part.quintile, part[f"{field}_price_eur_mw"], label=label,
+                        color=color, marker=marker, lw=1.7, markersize=6)
+            labels = [f"Q{r.quintile}\n{r.load_lower_bound_mw:,.1f}–\n{r.load_upper_bound_mw:,.1f}\nn = {r.n:,}"
+                      for r in part.itertuples(index=False)]
+            ax.set_xticks(part.quintile, labels, fontsize=9)
+            ax.set_title(f"({letter}) {year}  |  n = {part.n.sum():,}", loc="left", fontsize=12)
+            ax.set(xlim=(.7, 5.3), ylim=(lower, upper + padding), xlabel="Norway actual total load (MW)")
+            ax.grid(axis="y", alpha=.18)
+            ax.grid(axis="x", visible=False)
+            ax.spines[["top", "right"]].set_visible(False)
+        axes[0].set_ylabel("mFRR CM Up capacity price (EUR/MW)")
+        fig.suptitle("mFRR CM upward capacity price distribution by Norwegian load level, 2024–2025", fontsize=15, y=.98)
+        subtitle = ("Common calendar window: 12 February–31 December in each year"
+                    if window == "common_window" else
+                    "All available paired hours: 2024 observations start in February; 2025 starts in January")
+        fig.text(.5, .925, subtitle, ha="center", fontsize=11)
+        fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", bbox_to_anchor=(.5, .9), ncol=4, frameon=False)
+        if window != "common_window":
+            fig.text(.5, .025,
+                     "Quintiles are calculated independently for each year and window; group sizes are approximately equal.\n"
+                     "All paired price observations are retained. MW boundaries rounded to 0.1; exact boundaries are in the CSV.\n"
+                     "Descriptive comparison, not causation. Market conditions and market design differ between years.",
+                     ha="center", fontsize=9)
+        fig.tight_layout(rect=(0, .02 if window == "common_window" else .13, 1, .84), w_pad=2)
+        for extension in ["png", "pdf"]:
+            fig.savefig(figures / f"11_{stem}.{extension}", dpi=170, facecolor="white")
+        plt.close(fig)
+    return results
+
+
+def mfrr_year_comparison(monthly, cfg):
+    """En samlet pris-/volumfigur; gjenbruk eksisterende månedsmidler."""
+    from matplotlib.lines import Line2D
+
+    months = np.arange(1, 13)
+    fig, axes = plt.subplots(2, 2, figsize=(12, 7), sharex=True, sharey="row")
+    panel_titles = [["(a) Up capacity price", "(b) Down capacity price"],
+                    ["(c) Up procured capacity", "(d) Down procured capacity"]]
+    for column, product in enumerate(["mfrr_up", "mfrr_down"]):
+        for row, field in enumerate(["mean_price_eur_mw", "mean_volume_mw"]):
+            ax = axes[row, column]
+            ax.set_title(panel_titles[row][column], fontsize=12, pad=10, loc="left")
+            for year, color in [(2024, BLUE), (2025, ORANGE)]:
+                part = monthly.loc[monthly['product'].eq(product) & monthly.year.eq(year)].set_index("month").reindex(months)
+                # NaN beholdes: ingen linje til null ved manglende måneder.
+                ax.plot(months, part[field], color=color, lw=1.8)
+                complete = part.coverage.ge(cfg["monthly_min_coverage"]) & part[field].notna()
+                incomplete = ~complete & part[field].notna()
+                ax.scatter(months[complete], part.loc[complete, field], color=color, s=30, zorder=3)
+                ax.scatter(months[incomplete], part.loc[incomplete, field], facecolors="white", edgecolors=color,
+                           linewidths=1.6, s=42, zorder=4)
+            ax.set_xlim(.7, 12.3)
+            ax.set_xticks(months, ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])
+            ax.grid(axis="y", alpha=.2)
+            ax.grid(axis="x", visible=False)
+            ax.spines[["top", "right"]].set_visible(False)
+    included = monthly.loc[monthly['product'].isin(["mfrr_up", "mfrr_down"])]
+    for row, field in enumerate(["mean_price_eur_mw", "mean_volume_mw"]):
+        maximum = included[field].max()
+        axes[row, 0].set_ylim(0, maximum*1.08 if pd.notna(maximum) and maximum > 0 else 1)
+    axes[0, 0].set_ylabel("Monthly mean capacity price\n(EUR/MW)", fontsize=10)
+    axes[1, 0].set_ylabel("Monthly mean procured capacity\n(MW)", fontsize=10)
+    fig.legend(handles=[Line2D([], [], color=BLUE, marker="o", label="2024"),
+                        Line2D([], [], color=ORANGE, marker="o", label="2025")],
+               loc="upper center", bbox_to_anchor=(.5, .92), ncol=2, frameon=False)
+    fig.suptitle("mFRR CM capacity prices and procured volumes in NO2, 2024–2025", fontsize=15, y=.985)
+    fig.text(.5, .02,
+             f"Monthly means of available hourly data. Open markers: coverage below {cfg['monthly_min_coverage']:.0%}.\n"
+             "Daily mFRR CM starts in February 2024; January 2024 has no data. Missing hours are not filled.",
+             ha="center", fontsize=9)
+    fig.tight_layout(rect=(0, .09, 1, .88), h_pad=2, w_pad=2)
+    folder = OUTPUT / "figures" / "meeting"
+    folder.mkdir(parents=True, exist_ok=True)
+    for extension in ["png", "pdf"]:
+        fig.savefig(folder / f"09_mfrr_up_down_price_volume_2024_2025.{extension}", dpi=170, facecolor="white")
+    plt.close(fig)

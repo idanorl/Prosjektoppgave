@@ -79,24 +79,42 @@ konfliktverdier lagres i manifestet. Seneste klarering antas ikke automatisk
 
 ## Figurer til veileder
 
-Alle ligger i `outputs/hourly_2024_2025/figures/`, både PNG og PDF:
+Den forenklede møtepakken ligger i `outputs/hourly_2024_2025/figures/meeting/`.
+Alle figurer lagres som PNG og PDF, med samme format (10 × 6 tommer).
 
-1. `01_reserve_price_and_load_2025`: seks produkter, timepris og faktisk norsk last.
-   To akser med ulike enheter; visuell likhet er ikke i seg selv korrelasjon.
-2. `02_load_price_scatter_2025`: hvert produkt mot norsk og NO2-last, separat.
-   Ett punkt per gyldig time, enkel trendlinje, Pearson r, Spearman rho og n.
-3. `03_capacity_2024_vs_2025`: timepris og timevolum. Årene legges på samme
-   måned/dag-akse bare for visning; beregningene bruker ekte UTC-tidspunkter.
-4. `04_monthly_procurement_value`: observerte månedsbeløp per produkt/auksjon,
-   2024 mot 2025. Skravering betyr under 95 % parvis dekning; kryss betyr ingen
-   pris/volumpar. Prikkede linjer viser den konfigurerte illustrative andelen.
-5. `05_load_forecast_and_error_2025`: faktisk/prognosert last og realisert feil,
-   både NO2 og Norge. Bias er gjennomsnittlig signert feil; MAE er gjennomsnittlig absoluttfeil.
+0. `00_data_coverage`: parvis pris-/volumdekning per produkt/år, før sammenligningen.
+1. `01_mfrr_up_daily_price_volume_2025`: dagsmiddel av pris og volum, to paneler.
+   Bare komplette lokale 23/24/25-timersdøgn tegnes. Ekstremtimer inngår i middelverdien.
+2. `02_norway_load_vs_mfrr_up_price_2025`: ett scatterplot, norske actual load-timer mot Up-pris.
+3. `03_mfrr_up_volume_vs_price_2025`: ett scatterplot, innkjøpt Up-kapasitet mot Up-pris.
+4. `04_mfrr_up_monthly_price_2024_2025`: månedlig middelpris, to årsserier.
+5. `05_mfrr_up_monthly_volume_2024_2025`: månedlig middelvolum, samme visuelle format.
+6. `06_mfrr_up_monthly_procurement_value_2024_2025`: observerte estimerte månedsbeløp, uten produsentandel.
+7. `07_norway_load_forecast_error_2025`: timevis actual minus forecast, én akse.
+8. Ikke produsert: forecast-error-kilden har uavklarte hopp rundt 30. mars.
 
-Korrelasjoner for 2024 og 2025 beregnes hver for seg og lagres i tabell. Tabellen
-omfatter last, forecast, signert/absolutt forecast error og day-ahead-pris mot
-både kapasitetspris og volum. Det lages ikke en ekstra stor figurpakke av disse.
-Konstante eller for korte serier får ingen definert korrelasjon.
+Den opprinnelige figur 4 med alle seks produkter er bevart. Forbedret versjon
+uten 50 %-linjer heter `figures/04_monthly_procurement_value_no_share.png/.pdf`.
+Originalfilen er ikke slettet. Produsentandelen finnes fortsatt i CSV-tabellene.
+
+Andre produkter får tilsvarende enkle figurer i `figures/supplementary/`.
+De tidligere samlefigurene gjenskapes i `supplementary/previous_overviews/`.
+Eldre filer i figurrotmappen er historiske versjoner; bruk `meeting/` til møtet.
+
+Scatterplottene bruker alle komplette timepar, Pearson r, Spearman rho og n.
+Ingen regresjonslinje, filtrering eller winsorisering. For scattere med pris over
+250 EUR/MW ligger egne detaljvisninger med eksplisitt akseområde −5 til 250 i
+`supplementary/detail_views/`. Disse merker antallet timer utenfor visningen;
+statistikken og hovedfigurene beholder alle timepar. Månedlig pris og volum er
+middelverdier av eksisterende timedata; økonomiberegningen forblir sum av
+pris × volum per time. Skravering markerer under konfigurasjonens parvise
+månedsdekning (standard 95 %), og kryss betyr ingen data. Ingen årsbeløp oppskaleres.
+
+`tables/meeting_coverage_by_product_year.csv` inneholder den kompakte kvalitetstabellen.
+`tables/norway_load_forecast_error_top10_2025.csv` viser ti største absolutte feil.
+Manuell kontroll, kildefunn og avgjørelsen om figur 8 ligger i
+`tables/load_forecast_error_review_2025.md`; råpunktbevis i
+`tables/load_forecast_error_raw_check_2025.csv`. Originaldata er ikke korrigert.
 
 ## Markedsverdi og viktige begrensninger
 
@@ -147,6 +165,34 @@ bare over samme gyldige timer. Dette er ikke et gjennomsnitt av timevise andeler
 Mellomfiler ligger i `Data/interim/hourly_2024_2025/`.
 Manglende cache, nettverks-/valideringsfeil gir avslutningskode 2. En vellykket
 HTTP-innhenting er ikke det samme som full datadekning: les dekningsrapporten.
+
+## Tilleggsfigur: prisfordeling etter norsk lastnivå
+
+`meeting/10_mfrr_up_price_distribution_by_load_2025` (PNG/PDF) viser median,
+75-, 90- og 95-persentil for NO2 mFRR CM Up i fem norske lastkvintiler.
+Utvalget er de samme gyldige timeparene i 2025 som i last/pris-scatteren.
+Like lastverdier holdes samlet, så gruppestørrelsene kan variere litt.
+Alle prisekstremer inngår; ingen interpolering av manglende timer.
+Persentilene bruker lineær interpolasjon mellom sorterte observasjoner.
+Figuren beskriver samvariasjon, ikke årsakssammenheng.
+
+`tables/mfrr_up_price_by_load_quintile_2025.csv` inneholder også gjennomsnitt,
+antall timer, observerte lastområder og eksakte kvantilgrenser i MW.
+Første intervall inkluderer begge grenser; øvrige inkluderer bare øvre grense.
+Figurens grenseetiketter er avrundet til 0,1 MW; CSV-grensene er ikke avrundet.
+
+## Lastkvintiler: sammenligning av 2024 og 2025
+
+To nye topanelfigurer heter `meeting/11_mfrr_up_load_quintiles_2024_2025_`
+med suffiks `all_available` eller `common_window` (PNG/PDF). CSV-er med samme
+navn uten `11_` ligger i `tables/`. Første utvalg bruker alle gyldige timepar
+per år; andre bruker 12. februar kl. 00 til 1. januar neste år kl. 00
+(eksklusiv slutt), i Europe/Oslo. Skuddårsdagen i 2024 inngår.
+Kvintilgrenser beregnes separat per år og utvalg, og representerer derfor
+ikke identiske absolutte lastintervaller mellom år. CSV-ene oppgir eksakte
+grenser, n, prisstatistikk og første/siste gyldige time. Alle fire paneler
+har samme y-skala. Ingen manglende verdier fylles og alle prisekstremer inngår.
+Sammenligningen er beskrivende; markedsvilkår og markedsdesign har også endret seg.
 
 ## Primærkilder for definisjoner
 
