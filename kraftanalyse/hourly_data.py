@@ -253,3 +253,70 @@ def run(offline=False, download_only=False, build_only=False, producer_share=Non
     print(f"Timetabell: {PROCESSED / 'combined_hourly_2024_2025.csv'}", flush=True)
     print(f"Resultater: {OUTPUT}", flush=True)
     return 2 if failed else 0
+
+
+def national_mfrr_2025():
+    """Statnett: observerte nasjonale månedsbeløp, uten utfylling av mangler."""
+    from .hourly_plots import national_mfrr_figure
+    path = ROOT / "Data/raw/statnett/OtherReserves-mFRR-CM-2025.csv"
+    raw = read_statnett(path, "Datetime Start")
+    frame = pd.DataFrame({"start": timestamps(raw["Datetime Start"]),
+                          "end": timestamps(raw["Datetime End"]),
+                          "area": raw["Elspot Area"], "direction": raw.Direction,
+                          "price_eur_mw": number(raw["Price (EUR/MW)"]),
+                          "volume_mw": number(raw["Volume (MW)"])})
+    frame["duration_hours"] = (frame.end-frame.start).dt.total_seconds()/3600
+    if not frame.duration_hours.eq(1).all():
+        raise ValueError("Pris per leveransetime: andre varigheter krever ny enhetskontroll.")
+    if not set(frame.area) <= {"NO1", "NO2", "NO3", "NO4", "NO5"} or not set(frame.direction) <= {"Up", "Down"}:
+        raise ValueError("Ukjent område eller retning.")
+    if frame.duplicated(["area", "direction", "start"]).any():
+        raise ValueError("Dupliserte leveringsperioder; stopp før summering.")
+    if frame.volume_mw.lt(0).any() or frame[["price_eur_mw", "volume_mw"]].isin([np.inf, -np.inf]).any().any():
+        raise ValueError("Ugyldig volum eller pris.")
+    start, end = pd.Timestamp("2025-01-01", tz=TZ), pd.Timestamp("2026-01-01", tz=TZ)
+    expected = pd.date_range(start, end, freq="h", inclusive="left").tz_convert("UTC")
+    if not frame.start.isin(expected).all():
+        raise ValueError("Levering utenfor kalenderåret eller timegitteret.")
+    frame["month"] = frame.start.dt.tz_convert(TZ).dt.month
+    frame["procurement_value_eur"] = frame.price_eur_mw * frame.volume_mw * frame.duration_hours
+    coverage, missing = [], []
+    for area in ["NO1", "NO2", "NO3", "NO4", "NO5"]:
+        for direction in ["Up", "Down"]:
+            part = frame.loc[frame.area.eq(area) & frame.direction.eq(direction)]
+            valid = part.dropna(subset=["price_eur_mw", "volume_mw"])
+            for timestamp in expected.difference(valid.start):
+                missing.append(dict(area=area, direction=direction, time_utc=timestamp,
+                                    time_local=timestamp.tz_convert(TZ)))
+            for month in range(1, 13):
+                n_expected = int((expected.tz_convert(TZ).month == month).sum())
+                observed = part.loc[part.month.eq(month)]
+                n_valid = int(valid.month.eq(month).sum())
+                coverage.append(dict(area=area, direction=direction, month=month,
+                    expected_periods=n_expected, observed_periods=len(observed), valid_periods=n_valid,
+                    missing_periods=n_expected-n_valid, coverage=n_valid/n_expected))
+    quality = pd.DataFrame(coverage)
+    monthly = frame.groupby(["month", "direction"]).procurement_value_eur.sum(min_count=1).reindex(
+        pd.MultiIndex.from_product([range(1, 13), ["Up", "Down"]], names=["month", "direction"])).reset_index()
+    counts = quality.groupby(["month", "direction"])[["expected_periods", "valid_periods", "missing_periods"]].sum().reset_index()
+    monthly = monthly.merge(counts, on=["month", "direction"])
+    monthly["coverage"] = monthly.valid_periods/monthly.expected_periods
+    monthly["procurement_value_million_eur"] = monthly.procurement_value_eur/1e6
+    tables = OUTPUT / "tables"
+    tables.mkdir(parents=True, exist_ok=True)
+    prefix = "statnett_national_mfrr_2025"
+    monthly.to_csv(tables / f"{prefix}_monthly.csv", index=False)
+    quality.to_csv(tables / f"{prefix}_coverage.csv", index=False)
+    pd.DataFrame(missing, columns=["area", "direction", "time_utc", "time_local"]).to_csv(tables / f"{prefix}_missing.csv", index=False)
+    frame.to_csv(tables / f"{prefix}_observations.csv", index=False)
+    annual = frame.groupby("direction").procurement_value_eur.sum(min_count=1)
+    report = dict(source=str(path.relative_to(ROOT)), sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+        rows=len(frame), missing_cells=raw.isna().sum().to_dict(), duplicate_keys=0,
+        annual_observed_value_eur=annual.to_dict(), annual_total_eur=annual.sum(min_count=1),
+        missing_periods=len(missing), formula="Hourly delivery price EUR/MW * MW * duration_hours (all durations = 1)")
+    json_write(tables / f"{prefix}_qa.json", report)
+    print("Annual observed EUR:", annual.to_dict(), "Total:", annual.sum(min_count=1))
+    print("Observations by area/direction:\n", frame.groupby(["area", "direction"]).size().to_string())
+    print("Monthly coverage and observed values:\n", monthly.to_string(index=False))
+    print("Missing periods (not filled):\n", pd.DataFrame(missing).to_string(index=False))
+    national_mfrr_figure(monthly)

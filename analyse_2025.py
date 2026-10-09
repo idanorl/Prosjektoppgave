@@ -16,7 +16,25 @@ def main(argv=None):
     stop_after.add_argument("--download-only", action="store_true", help="Hent kilder, uten sammenstilling og figurer")
     stop_after.add_argument("--build-only", action="store_true", help="Hent og bygg timetabell, uten figurer")
     hourly.add_argument("--producer-share", type=float, default=None, help="Illustrativ andel mellom 0 og 1")
+    commands.add_parser("national-mfrr", help="Nasjonal mFRR-verdi 2025 fra lokal Statnett-fil")
+    commands.add_parser("load-overview", help="NO2 last og mFRR Up: nye time-/døgnfigurer fra eksisterende timefil")
+    commands.add_parser("day-ahead-overview", help="NO2 day-ahead og mFRR Up fra eksisterende timefil")
     args = parser.parse_args(argv)
+
+    if args.command == "day-ahead-overview":
+        from kraftanalyse.hourly_plots import no2_load_capacity_overview
+        no2_load_capacity_overview(day_ahead=True)
+        return 0
+
+    if args.command == "load-overview":
+        from kraftanalyse.hourly_plots import no2_load_capacity_overview
+        no2_load_capacity_overview()
+        return 0
+
+    if args.command == "national-mfrr":
+        from kraftanalyse.hourly_data import national_mfrr_2025
+        national_mfrr_2025()
+        return 0
 
     if args.command == "hourly":
         from kraftanalyse.hourly_data import run

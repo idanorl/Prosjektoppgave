@@ -180,7 +180,7 @@ def make_figures(table, cfg, refresh_tables=True):
                         Patch(facecolor="white", hatch="///", label=f"Coverage < {cfg['monthly_min_coverage']:.0%}")],
                loc="upper center", bbox_to_anchor=(.5, .952), ncol=3, frameon=False)
     save(fig, "04_monthly_procurement_value_no_share", "Estimated monthly capacity procurement value — NO2, 2024 vs 2025",
-         "Observed sum of hourly price × procured MW; no extrapolation. ×: no paired data, not zero value.\nEstimates before settlement adjustments and costs; incomplete months are hatched.")
+         "")
 
     # 5: faktisk minus prognose er en realisert, retrospektiv feil.
     fig, axes = plt.subplots(2, 2, figsize=(15, 9), sharex=True)
@@ -489,3 +489,201 @@ def mfrr_year_comparison(monthly, cfg):
     for extension in ["png", "pdf"]:
         fig.savefig(folder / f"09_mfrr_up_down_price_volume_2024_2025.{extension}", dpi=170, facecolor="white")
     plt.close(fig)
+
+
+def no2_load_capacity_overview(day_ahead=False):
+    """Nye figurer fra lokal timefil; interpolering gjelder kun timevisningen."""
+    from .hourly_data import PROCESSED
+    table = pd.read_csv(PROCESSED / "combined_hourly_2024_2025.csv", index_col="time_utc")
+    table.index = pd.to_datetime(table.index, utc=True)
+    driver = "da_price_no2_eur_mwh" if day_ahead else "load_actual_no2_mw"
+    driver_label = "NO2 day-ahead price" if day_ahead else "NO2 actual load"
+    figure_subject = "NO2 day-ahead price" if day_ahead else "NO2 load"
+    prefix = "14_no2_day_ahead" if day_ahead else "13_no2_load"
+    columns = [driver, "mfrr_up_price_eur_mw", "mfrr_up_volume_mw"]
+    original = table.loc[table.index.tz_convert(TZ).year == 2025, columns].copy()
+    if original.index.has_duplicates:
+        raise ValueError("Dupliserte tidsstempler i timefilen.")
+    index = pd.date_range(pd.Timestamp("2025-01-01", tz=TZ),
+                          pd.Timestamp("2026-01-01", tz=TZ), freq="h", inclusive="left").tz_convert("UTC")
+    original = original.reindex(index)
+    for column in columns[1:]:
+        _, stats = paired_statistics(original[columns[0]], original[column])
+        print(f"{driver_label} vs {column}: Pearson r = {stats['pearson_r']:.6f}; "
+              f"Spearman rho = {stats['spearman_rho']:.6f}; n = {stats['n']}")
+    hourly = original.interpolate(method="time", limit_area="inside")
+    daily = original.apply(daily_display)
+    print("Missing original hourly observations:", original.isna().sum().to_dict())
+    print("Interpolated for hourly display only:", (original.isna() & hourly.notna()).sum().to_dict())
+    print("Daily means require 100% of original hours per series/local day (23/24/25 hours).")
+    print("Valid daily means:", daily.notna().sum().to_dict())
+    labels = [f"{driver_label} [{'EUR/MWh' if day_ahead else 'MW'}]", "mFRR CM Up capacity price\n[EUR/MW]",
+              "mFRR CM Up procured capacity\n[MW]"]
+    for name, frame, title, note in [
+        ("hourly", hourly.tz_convert(TZ), "Hourly observations",
+         "Source: ENTSO-E. Missing interior hours linearly interpolated for display only; observed price spikes retained."),
+        # Fyll hull mellom gyldige døgnmidler kun i figuren, ikke i grunnlaget.
+        ("daily", daily.interpolate(method="time", limit_area="inside"), "Daily means",
+         "Source: ENTSO-E")
+    ]:
+        fig, axes = plt.subplots(3, 1, figsize=(13, 9), sharex=True)
+        for ax, column, label, color in zip(axes, columns, labels, ["#176b87", "#82449b", "#26956b"]):
+            ax.plot(frame.index, frame[column], color=color, lw=.65 if name == "hourly" else 1.2)
+            ax.set_ylabel(label, fontsize=9)
+            ax.grid(alpha=.2)
+            ax.spines[["top", "right"]].set_visible(False)
+        axes[0].set_title(f"{figure_subject} and mFRR CM upward capacity, 2025 — {title}")
+        axes[-1].set_xlim(index[0], index[-1])
+        axes[-1].xaxis.set_major_locator(mdates.MonthLocator(tz=TZ))
+        axes[-1].xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
+        axes[-1].set_xlabel("Month")
+        fig.text(.5, .015, note, ha="center", fontsize=9)
+        fig.tight_layout(rect=(0, .045, 1, 1))
+        folder = OUTPUT / "figures" / "meeting"
+        folder.mkdir(parents=True, exist_ok=True)
+        for extension in ["png", "pdf"]:
+            fig.savefig(folder / f"{prefix}_mfrr_up_2025_{name}.{extension}", dpi=170)
+        plt.close(fig)
+
+
+def national_mfrr_figure(monthly):
+    """Nasjonale Statnett-beløp: Up nederst, Down stablet over."""
+    values = monthly.pivot(index="month", columns="direction", values="procurement_value_million_eur")
+    fig, ax = plt.subplots(figsize=(12, 6))
+    ax.bar(values.index, values.Up, color="#194F78", label="Upward regulation")
+    ax.bar(values.index, values.Down, bottom=values.Up, color="#9CCAE1", label="Downward regulation")
+    ax.set_xticks(range(1, 13), ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])
+    ax.set(xlabel="Month", ylabel="Estimated procurement cost [million EUR]")
+    ax.grid(axis="y", alpha=.18)
+    ax.set_axisbelow(True)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(frameon=False)
+    save(fig, "meeting/12_statnett_national_mfrr_procurement_2025",
+         "Estimated mFRR CM procurement cost in Norway, 2025",
+         "Source: Statnett")
+
+
+def day_ahead_capacity_boxplot():
+    """Prisfordeling etter day-ahead-kvintiler; originale timepar uten interpolering."""
+    from .hourly_data import PROCESSED
+    table = pd.read_csv(PROCESSED / "combined_hourly_2024_2025.csv", index_col="time_utc")
+    table.index = pd.to_datetime(table.index, utc=True)
+    current = table.loc[table.index.tz_convert(TZ).year == 2025]
+    if current.index.has_duplicates:
+        raise ValueError("Dupliserte timeobservasjoner.")
+    pair, correlations = paired_statistics(current.da_price_no2_eur_mwh, current.mfrr_up_price_eur_mw)
+    groups, edges = pd.qcut(pair.x, 5, labels=False, retbins=True)
+    rows, samples = [], []
+    for group in range(5):
+        part = pair.loc[groups.eq(group)]
+        samples.append(part.y.to_numpy())
+        rows.append(dict(quintile=f"Q{group+1}", n=len(part),
+            day_ahead_min_eur_mwh=part.x.min(), day_ahead_median_eur_mwh=part.x.median(),
+            day_ahead_max_eur_mwh=part.x.max(),
+            capacity_price_mean_eur_mw=part.y.mean(), capacity_price_median_eur_mw=part.y.median(),
+            capacity_price_p25_eur_mw=part.y.quantile(.25), capacity_price_p75_eur_mw=part.y.quantile(.75),
+            day_ahead_lower_bound_eur_mwh=edges[group], day_ahead_upper_bound_eur_mwh=edges[group+1]))
+    summary = pd.DataFrame(rows)
+    folder = OUTPUT / "tables"
+    folder.mkdir(parents=True, exist_ok=True)
+    summary.to_csv(folder / "no2_day_ahead_quintiles_mfrr_up_2025.csv", index=False)
+    print(summary.to_string(index=False))
+    print(f"Original hourly pairs: Pearson r = {correlations['pearson_r']:.6f}; "
+          f"Spearman rho = {correlations['spearman_rho']:.6f}; n = {correlations['n']}")
+    fig, ax = plt.subplots(figsize=(11, 7))
+    ax.boxplot(samples, positions=range(1, 6), widths=.5, whis=1.5, showfliers=True,
+               patch_artist=True, boxprops=dict(facecolor="#9CCAE1", edgecolor=BLUE),
+               medianprops=dict(color="#b56838", linewidth=1.8),
+               whiskerprops=dict(color=BLUE), capprops=dict(color=BLUE),
+               flierprops=dict(marker="o", markersize=3, markerfacecolor=BLUE,
+                               markeredgecolor=BLUE, alpha=.4))
+    ax.set_xticks(range(1, 6), ["Q1 (lowest)", "Q2", "Q3", "Q4", "Q5 (highest)"])
+    ax.set(xlabel="NO2 day-ahead price quintile", ylabel="mFRR CM Up capacity price [EUR/MW]")
+    ax.grid(axis="y", alpha=.18)
+    ax.set_axisbelow(True)
+    ax.spines[["top", "right"]].set_visible(False)
+    save(fig, "meeting/15_no2_day_ahead_quintiles_mfrr_up_boxplot_2025",
+         "mFRR CM Up capacity prices by NO2 day-ahead price quintile, 2025",
+         "Source: ENTSO-E. Original paired hourly observations; all outliers shown.\n"
+         "Boxes: 25th–75th percentiles; line: median; whiskers: within 1.5 × IQR. Equal prices stay in the same group.")
+    return summary
+
+
+def seasonal_price_comparison():
+    """Ukesvise z-skårer og separat 30-dagers korrelasjon fra originale timer."""
+    from .hourly_data import PROCESSED
+    table = pd.read_csv(PROCESSED / "combined_hourly_2024_2025.csv", index_col="time_utc")
+    table.index = pd.to_datetime(table.index, utc=True)
+    start, end = pd.Timestamp("2025-01-01", tz=TZ), pd.Timestamp("2026-01-01", tz=TZ)
+    columns = ["da_price_no2_eur_mwh", "mfrr_up_price_eur_mw"]
+    hourly = table.loc[(table.index >= start) & (table.index < end), columns]
+    if hourly.index.has_duplicates:
+        raise ValueError("Dupliserte timeobservasjoner.")
+    hourly = hourly.reindex(pd.date_range(start, end, freq="h", inclusive="left").tz_convert("UTC"))
+    hourly = hourly.replace([np.inf, -np.inf], np.nan)
+    _, stats = paired_statistics(hourly[columns[0]], hourly[columns[1]])
+    print(f"Full-year original hourly pairs: Pearson r = {stats['pearson_r']:.6f}; "
+          f"Spearman rho = {stats['spearman_rho']:.6f}; n = {stats['n']}")
+    local = hourly.tz_convert(TZ)
+    rule = dict(rule="W-MON", label="left", closed="left")
+    weekly = local.resample(**rule).mean()
+    counts = local.resample(**rule).count()
+    expected = pd.Series(((weekly.index + pd.DateOffset(weeks=1)).tz_convert("UTC") -
+                          weekly.index.tz_convert("UTC")).total_seconds()/3600, index=weekly.index)
+    complete = local.resample(**rule).size().eq(expected)
+    coverage = counts.div(expected, axis=0)
+    weekly = weekly.where(coverage >= .95).where(complete, axis=0)
+    # Separat standardisering over alle gyldige ukesmidler i hver serie.
+    standard_deviation = weekly.std(ddof=0)
+    zscore = (weekly-weekly.mean())/standard_deviation.where(standard_deviation.gt(0))
+    # Trailing 30 * 24 hours, never weekly values; incomplete pairs masked together.
+    paired = hourly.where(hourly.notna().all(axis=1), axis=0)
+    rolling_n = paired[columns[0]].rolling("30D", min_periods=1).count()
+    rolling = paired[columns[0]].rolling("30D", min_periods=684).corr(paired[columns[1]])
+    full_window = hourly.index >= hourly.index[0] + pd.Timedelta(hours=719)
+    rolling = rolling.where(full_window & rolling_n.ge(684)).replace([np.inf, -np.inf], np.nan)
+    folder = OUTPUT / "tables"
+    folder.mkdir(parents=True, exist_ok=True)
+    audit = weekly.add_suffix("_weekly_mean").join(zscore.add_suffix("_zscore")).join(coverage.add_suffix("_coverage"))
+    audit["complete_calendar_week"] = complete
+    audit.to_csv(folder / "seasonal_prices_2025_weekly.csv", index_label="week_start_local")
+    pd.DataFrame({"pearson_r": rolling, "paired_hours": rolling_n, "full_30_day_window": full_window}).to_csv(
+        folder / "seasonal_prices_2025_rolling.csv", index_label="time_utc")
+    print("Valid weekly means:", weekly.notna().sum().to_dict())
+    print("Weekly z-score: separate series means and population standard deviations (ddof=0).")
+    print("Monday–Sunday local weeks wholly inside 2025; >=95% coverage per series, DST-aware; no interpolation.")
+    print("Rolling Pearson: original hourly pairs, trailing 720 hours, >=684 pairs; full window required.")
+    for experimental in [False, True]:
+        fig, axes = plt.subplots(2 if experimental else 1, 1, figsize=(13, 8 if experimental else 5),
+                                 sharex=True, squeeze=False)
+        ax = axes[0, 0]
+        for column, label, color in zip(columns, ["NO2 day-ahead price", "mFRR CM Up capacity price"], ["#176b87", "#82449b"]):
+            ax.plot(zscore.index, zscore[column], color=color, label=label, lw=1.5, marker=".")
+        ax.axhline(0, color="#777777", lw=.8, ls="--")
+        ax.set_ylabel("Standardized weekly price (z-score)")
+        ax.set_title("Weekly price patterns in NO2, 2025")
+        ax.legend(frameon=False)
+        if experimental:
+            lower = axes[1, 0]
+            lower.plot(rolling.index.tz_convert(TZ), rolling, color="#286887", lw=1.1)
+            lower.axhline(0, color="#777777", lw=.8, ls="--")
+            lower.set_title("30-day rolling Pearson correlation", loc="left", fontsize=11)
+            lower.set_ylabel("Pearson r")
+            lower.set_ylim(-1, 1)
+        for axis in axes.flat:
+            axis.grid(alpha=.2)
+            axis.spines[["top", "right"]].set_visible(False)
+        bottom = axes[-1, 0]
+        bottom.set_xlim(start, end-pd.Timedelta(hours=1))
+        bottom.xaxis.set_major_locator(mdates.MonthLocator(tz=TZ))
+        bottom.xaxis.set_major_formatter(mdates.DateFormatter("%b", tz=TZ))
+        bottom.set_xlabel("Month")
+        note = "Source: ENTSO-E. Complete calendar weeks; ≥95% hourly coverage. Separate weekly z-scores (population SD); no interpolation."
+        if experimental:
+            note += "\nLower panel: original hourly pairs; trailing 30 days, ≥684 of 720 paired hours; full window required."
+        fig.text(.5, .012, note, ha="center", fontsize=8)
+        fig.tight_layout(rect=(0, .075 if experimental else .06, 1, 1))
+        suffix = "with_rolling" if experimental else "weekly"
+        for extension in ["png", "pdf"]:
+            fig.savefig(OUTPUT / "figures" / "meeting" / f"16_no2_seasonal_prices_2025_{suffix}.{extension}", dpi=170)
+        plt.close(fig)
