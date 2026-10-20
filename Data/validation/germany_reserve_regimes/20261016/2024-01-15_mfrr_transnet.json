@@ -1,0 +1,12 @@
+{
+  "source": "ENTSO-E",
+  "documentType": "A81",
+  "businessType": "B95",
+  "country_code": "10YDE-ENBW-----N",
+  "start": "2024-01-15 00:00:00+01:00",
+  "end": "2024-01-16 00:00:00+01:00",
+  "process_type": "A47",
+  "type_marketagreement_type": "A01",
+  "retrieved_utc": "2026-10-16T11:07:33.913795+00:00",
+  "sha256": "28521fd7e31ac9905eebb279c12463830951b7ce209ebe71694649b5176333e4"
+}

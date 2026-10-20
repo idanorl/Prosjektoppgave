@@ -1,10 +1,17 @@
-"""NO2: timeanalyse 2024–2025 og tidligere ukeanalyse 2025. Se --help."""
+"""NO2: datainnhenting for valgt år og eksisterende analyser for 2024–2025."""
 import argparse
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    germany = commands.add_parser("germany-day-ahead", help="DE-LU day-ahead fra 2024, original oppløsning og QA")
+    germany.add_argument("--offline", action="store_true")
+    germany.add_argument("--snapshot", help="Gjenbruk et eksisterende snapshot med faste datogrenser")
+    collect = commands.add_parser("collect-reserves", help="Kun innhenting og QA: NO2 day-ahead og mFRR/aFRR for valgt år")
+    collect.add_argument("--year", type=int, required=True)
+    collect.add_argument("--offline", action="store_true", help="Gjenbygg valgt snapshot uten nettverk")
+    collect.add_argument("--snapshot", help="Snapshot-ID fra tidligere kjøring; påkrevd offline")
     download = commands.add_parser("download", help="Hent ENTSO-E og lag timefiler")
     download.add_argument("--product", choices=["all", "day-ahead", "wind"], default="all")
     download.add_argument("--offline", action="store_true", help="Bruk bare lokale ENTSO-E-uttak")
@@ -20,6 +27,14 @@ def main(argv=None):
     commands.add_parser("load-overview", help="NO2 last og mFRR Up: nye time-/døgnfigurer fra eksisterende timefil")
     commands.add_parser("day-ahead-overview", help="NO2 day-ahead og mFRR Up fra eksisterende timefil")
     args = parser.parse_args(argv)
+
+    if args.command == "germany-day-ahead":
+        from kraftanalyse.germany_data import run
+        return run(offline=args.offline, snapshot=args.snapshot)
+
+    if args.command == "collect-reserves":
+        from kraftanalyse.reserve_dataset import run
+        return run(args.year, offline=args.offline, snapshot=args.snapshot)
 
     if args.command == "day-ahead-overview":
         from kraftanalyse.hourly_plots import no2_load_capacity_overview

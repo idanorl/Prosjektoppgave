@@ -1,8 +1,27 @@
 # Kraftanalyse: NO2, last og reservekapasitet
 
+DE-LU day-ahead fra 2024 til siste avsluttede leveringsdøgn kan hentes med
+`python analyse_2025.py germany-day-ahead`. Original time-/kvartersoppløsning
+beholdes i separate snapshots, uten figurer eller analyse. Se
+[tysk day-ahead og QA](docs/GERMANY_DATA.md).
+
 Den nye timeanalysen sammenligner last og reservekapasitet i 2024–2025.
 Den tidligere ukeanalysen for 2025 er beholdt. Begge kjøres fra `analyse_2025.py`.
 Analysen er retrospektiv: korrelasjon dokumenterer ikke årsakssammenheng.
+
+## Kun datainnhenting: 2026 hittil i år
+
+`python analyse_2025.py collect-reserves --year 2026` henter NO2 day-ahead-pris
+og mFRR/aFRR CM Up/Down pris og kapasitet, uten figurer eller analyser.
+Sluttgrensen er starten på inneværende døgn i Europe/Oslo. Hver ny kjøring
+lager et eget snapshot; faktisk dekning og siste komplette døgn rapporteres
+separat for hver variabel. Data er ikke nødvendigvis komplette.
+
+Gjenbygg uten nettverk med
+`python analyse_2025.py collect-reserves --year 2026 --offline --snapshot <ID>`.
+Snapshot-ID skrives ved starten av nettkjøringen. Uten `--offline` kan samme
+ID brukes for å fortsette en avbrutt kjøring med dens opprinnelige datogrenser.
+Se [innhenting og QA for delår](docs/RESERVE_DATA_COLLECTION.md).
 
 ## Ny timeanalyse: last og reservekapasitet
 

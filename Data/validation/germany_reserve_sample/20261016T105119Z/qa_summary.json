@@ -1,0 +1,17 @@
+{
+  "raw_zip_files": 8,
+  "raw_xml_documents": 24,
+  "native_steps": 288,
+  "steps_per_product_area_direction": 18,
+  "missing_values": 0,
+  "duplicate_keys": 0,
+  "coverage_issues": [],
+  "negative_volumes": 0,
+  "publication_resolution": "PT15M",
+  "native_step_hours": 4,
+  "reference_blocks_checked": 24,
+  "all_reference_volumes_equal": true,
+  "max_absolute_hourly_price_difference": 0.020000000000010232,
+  "max_absolute_isp_price_difference_from_exact_weighted": 0.0055594405594376894,
+  "all_raw_hashes_verified": true
+}

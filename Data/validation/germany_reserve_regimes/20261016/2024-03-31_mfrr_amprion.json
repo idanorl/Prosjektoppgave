@@ -1,0 +1,12 @@
+{
+  "source": "ENTSO-E",
+  "documentType": "A81",
+  "businessType": "B95",
+  "country_code": "10YDE-RWENET---I",
+  "start": "2024-03-31 00:00:00+01:00",
+  "end": "2024-04-01 00:00:00+02:00",
+  "process_type": "A47",
+  "type_marketagreement_type": "A01",
+  "retrieved_utc": "2026-10-16T11:07:51.012198+00:00",
+  "sha256": "59d3853f7a2ff0b6ef407e493a4b307b3f4a7d4ca87929851cb1ee88b0458570"
+}

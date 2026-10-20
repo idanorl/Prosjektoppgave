@@ -66,7 +66,7 @@ def process_statnett():
     return result
 
 
-def nve_frame(df):
+def nve_frame(df, year=2025):
     """Returner 52 ISO-uker med tilsig og hydrologiske tilstander i GWh.
 
     Bruker produksjons-/magasindata, ikke den alternative HBV-kolonnen.
@@ -75,26 +75,63 @@ def nve_frame(df):
     required = {"Område", "År", "Uke", INFLOW, "Hydrologisk balanse", "Magasinavvik"}
     if not required <= set(df):
         raise ValueError("NVE-filen mangler forventede kolonner.")
-    year = pd.to_numeric(df["År"], errors="raise")
-    df = df.loc[(df["Område"].astype(str).str.strip() == "NO2") & (year == 2025)].copy()
+    source_year = pd.to_numeric(df["År"], errors="raise")
+    df = df.loc[(df["Område"].astype(str).str.strip() == "NO2") & (source_year == year)].copy()
     if df.empty:
-        raise ValueError("Ingen NVE-data for NO2/2025.")
+        raise ValueError(f"Ingen NVE-data for NO2/{year}.")
     weeks = pd.to_numeric(df["Uke"], errors="raise")
     if weeks.isna().any() or not weeks.eq(weeks.round()).all() or not weeks.between(1, 52).all() or weeks.duplicated().any():
-        raise ValueError("Ugyldige eller dupliserte ISO-uker for 2025.")
+        raise ValueError(f"Ugyldige eller dupliserte ISO-uker for {year}.")
     df["week"] = weeks.astype(int)
     df = df.set_index("week").reindex(range(1, 53))
-    result = pd.DataFrame({"area": "NO2", "year": 2025, "week": range(1, 53)})
+    result = pd.DataFrame({"area": "NO2", "year": year, "week": range(1, 53)})
     for raw, clean in [(INFLOW, "useful_inflow_gwh"), ("Hydrologisk balanse", "hydrological_balance_gwh"),
                        ("Magasinavvik", "reservoir_deviation_gwh")]:
         result[clean] = pd.to_numeric(df[raw], errors="raise").to_numpy()
         if result[clean].isin([float("inf"), -float("inf")]).any():
             raise ValueError("Uendelig NVE-verdi.")
     # ISO-uke er eksplisitt analysekonvensjon. Dette er ikke publiseringstid.
-    starts = pd.DatetimeIndex([pd.Timestamp(date.fromisocalendar(2025, w, 1), tz="Europe/Oslo") for w in range(1, 53)])
+    starts = pd.DatetimeIndex([pd.Timestamp(date.fromisocalendar(year, w, 1), tz="Europe/Oslo") for w in range(1, 53)])
     result["week_start_utc"] = starts.tz_convert("UTC")
     result["week_end_utc"] = (starts + pd.DateOffset(weeks=1)).tz_convert("UTC")
     return result
+
+
+def process_hydbal_states():
+    """Direct NVE Hydrologisk balanse (GWh), with pooled 2024–2025 tertiles.
+
+    ISO Monday starts use the same Oslo timezone as the existing NVE table.
+    States describe this sample only; missing balances remain unclassified.
+    """
+    source = ROOT / "Data/raw/nve/hydrologiske_data.xlsx"
+    checksum = hashlib.sha256(source.read_bytes()).hexdigest()
+    raw = pd.read_excel(source, sheet_name="Export")
+    selected = raw.loc[raw["Område"].astype(str).str.strip().eq("NO2")
+                       & pd.to_numeric(raw["År"]).isin([2024, 2025])]
+    duplicates = selected.loc[selected.duplicated(["År", "Uke"], keep=False), ["År", "Uke"]]
+    print("Duplicate year/weeks:", duplicates.to_dict("records"))
+    if not duplicates.empty:
+        raise ValueError("Duplicate NO2 year/week observations; no automatic averaging.")
+    table = pd.concat([nve_frame(raw, year=y) for y in (2024, 2025)], ignore_index=True)
+    table = table.rename(columns={"hydrological_balance_gwh": "hydbal"})
+    table["week_start"] = pd.to_datetime(table.week_start_utc, utc=True).dt.tz_convert("Europe/Oslo")
+    table = table.sort_values(["year", "week"])
+    lower, upper = table.hydbal.quantile([.3333, .6667], interpolation="linear")
+    table["hydbal_state"] = pd.Series(pd.NA, index=table.index, dtype="string")
+    table.loc[table.hydbal < lower, "hydbal_state"] = "Low"
+    table.loc[(table.hydbal >= lower) & (table.hydbal < upper), "hydbal_state"] = "Medium"
+    table.loc[table.hydbal >= upper, "hydbal_state"] = "High"
+    assert table.week_start.is_monotonic_increasing and table.area.eq("NO2").all()
+    output = ROOT / "Data/processed/no2_hydbal_states_2024_2025.csv"
+    table[["year", "week", "week_start", "hydbal", "hydbal_state"]].to_csv(output, index=False)
+    assert hashlib.sha256(source.read_bytes()).hexdigest() == checksum
+    print("Valid observations by year:", table.groupby("year").hydbal.count().to_dict())
+    print("Missing weeks/balances:", table.loc[table.hydbal.isna(), ["year", "week"]].to_dict("records"))
+    print("Min/max GWh:", table.hydbal.min(), table.hydbal.max())
+    print("33.33% / 66.67% thresholds GWh:", lower, upper)
+    print("State counts:", table.hydbal_state.value_counts().to_dict())
+    print("Output:", output)
+    return table
 
 
 def process_nve():

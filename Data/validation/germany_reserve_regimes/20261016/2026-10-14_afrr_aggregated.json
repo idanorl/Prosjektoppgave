@@ -1,0 +1,6 @@
+{
+  "source": "Regelleistung",
+  "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/results/aggregated?productType=aFRR&market=CAPACITY&exportFormat=xlsx&deliveryDate=2026-10-14",
+  "retrieved_utc": "2026-10-16T11:09:25.132958+00:00",
+  "sha256": "0b9fa79718c04db6f5614bfaf3cfe3d5f9d87940297edbff909b4212be6ae31c"
+}
