@@ -143,7 +143,7 @@ def prepare_2024_display(weekly, own_year):
     json_write(OUT / "qa_2024.json",qa)
 
 
-def plot_original(weekly, year):
+def plot_original(weekly, year, interpolate_display=False):
     x=pd.DatetimeIndex(weekly.week_start)
     fig, axes=plt.subplots(3,1,figsize=(13,9),sharex=True)
     axes[0].fill_between(x,weekly.historical_min_pct,weekly.historical_max_pct,color=BLUE,alpha=.12,label=f"Historical min–max ({year-20}–{year-1})")
@@ -154,16 +154,25 @@ def plot_original(weekly, year):
     axes[1].axhline(0,color="gray",ls="--",lw=.8)
     axes[1].set_ylabel("Reservoir anomaly [pp]")
     axes[1].set_title("Positive: above seasonal median; negative: below seasonal median",fontsize=10,loc="left")
-    axes[2].plot(x,weekly.weekly_mean_mfrr_price_eur_mw,color="#82449b")
+    observed = weekly.weekly_mean_mfrr_price_eur_mw
+    displayed = observed.copy()
+    if interpolate_display:
+        # Bridge isolated internal gaps only; never modify analytical values.
+        isolated = observed.isna() & observed.shift().notna() & observed.shift(-1).notna()
+        timed = pd.Series(observed.to_numpy(), index=x)
+        filled = timed.interpolate(method="time", limit_area="inside")
+        displayed.loc[isolated] = filled.to_numpy()[isolated.to_numpy()]
+    axes[2].plot(x,displayed,color="#82449b")
     if year == 2024:
         for week in weekly.index[weekly.mfrr_price_interpolated]:
             segment = weekly.loc[week-1:week+1]
             axes[2].plot(pd.DatetimeIndex(segment.week_start), segment.plotted_weekly_mean_mfrr_price_eur_mw,
                          color="#82449b", ls="--", lw=1)
-    axes[2].set_ylabel("Weekly mean mFRR CM Up\ncapacity price [EUR/MW]")
+    axes[2].set_ylabel("Weekly mean mFRR CM Up\ncapacity price [EUR/MW/h]")
     finish(fig,axes,f"NO2 reservoir state and mFRR CM Up capacity price, {year}",
-        f"no2_reservoir_state_mfrr_up_{year}_original",
-        ("Sources: NVE and ENTSO-E.\nmFRR CM observations begin during 2024; dashed segments interpolate isolated internal gaps for display only." if year == 2024 else
+        f"no2_reservoir_state_mfrr_up_{year}_" + ("display_interpolated" if interpolate_display else "original"),
+        ("Sources: NVE and ENTSO-E. NVE week-end snapshots; price means require ≥95% hourly coverage.\nIsolated missing price weeks are linearly interpolated for display only; analysis uses observed values." if interpolate_display else
+         "Sources: NVE and ENTSO-E.\nmFRR CM observations begin during 2024; dashed segments interpolate isolated internal gaps for display only." if year == 2024 else
          "Sources: NVE and ENTSO-E. NVE week-end snapshots; price means require ≥95% hourly coverage. No interpolation."), year=year)
 
 
