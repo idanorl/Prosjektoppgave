@@ -110,19 +110,23 @@ checks_df.to_csv(OUT / "mfrr_correction_checks.csv", index=False)
 PLOT_WEEK = 10
 sample = result.loc[result["week"] == PLOT_WEEK]
 fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharex=True)
-for ax, direction, label in zip(axes, ("up", "down"), ("mFRR opp", "mFRR ned")):
-    ax.plot(sample["node"], sample[f"mfrr_{direction}_corrected"], "o-", label="Korrigert")
+for ax, direction, label in zip(axes, ("up", "down"), ("mFRR CM Up", "mFRR CM Down")):
+    ax.plot(sample["node"], sample[f"mfrr_{direction}_corrected"], "o-", label="Corrected price")
     ax.axhline(float(sample[f"mfrr_{direction}_baseline"].iloc[0]),
-               linestyle="--", color="gray", label="Referansepris 2025")
+               linestyle="--", color="gray", label="Historical weekly reference (2025)")
     ax.set_title(label)
-    ax.set_xlabel("Energiprisnode (1 = lavest)")
-    ax.set_ylabel("Reservekapasitetspris (EUR/MW/h)")
+    ax.set_xlabel("Electricity price node (1 = lowest)")
+    ax.set_ylabel("Reserve capacity price (EUR/MW/h)")
     ax.set_xticks(range(1, 8))
     ax.grid(alpha=0.2)
     ax.legend()
-fig.suptitle(f"Reservepriskorreksjon – uke {PLOT_WEEK}")
+fig.suptitle(f"Reserve price correction in model week {PLOT_WEEK}")
 fig.tight_layout()
-fig.savefig(OUT / "mfrr_node_correction_example.png", dpi=180)
+for suffix in ("pdf", "png"):
+    path = OUT / f"mfrr_node_correction_example.{suffix}"
+    temporary = path.with_suffix(f".tmp.{suffix}")
+    fig.savefig(temporary, dpi=180)
+    temporary.replace(path)
 plt.close(fig)
 
 # 10) Oppsummer resultatene og varsle om negative korrigerte priser.

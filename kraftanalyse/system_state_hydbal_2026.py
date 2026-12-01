@@ -73,10 +73,13 @@ def plot(means, columns, output=OUT, name='system_state_hydbal_2026', reserve='m
         ax.set_xlim(START, END)
     axes[-1].xaxis.set_major_locator(mdates.MonthLocator(interval=3, tz=TZ))
     axes[-1].xaxis.set_major_formatter(mdates.DateFormatter('%b\n%Y', tz=TZ))
-    axes[-1].set_xlabel('Month (week beginning)')
-    fig.suptitle(f'System conditions, energy price and {reserve} CM Up capacity price in NO2, 2024–2026', fontsize=14)
-    fig.text(.5, .012, sources, ha='center', fontsize=9)
-    fig.tight_layout(rect=(0, .03, 1, .97))
+    if name == 'system_state_hydbal_2026':
+        fig.tight_layout()
+    else:
+        axes[-1].set_xlabel('Month (week beginning)')
+        fig.suptitle(f'System conditions, energy price and {reserve} CM Up capacity price in NO2, 2024–2026', fontsize=14)
+        fig.text(.5, .012, sources, ha='center', fontsize=9)
+        fig.tight_layout(rect=(0, .03, 1, .97))
     for ext in ('png', 'pdf'):
         buffer = BytesIO(); fig.savefig(buffer, format=ext, dpi=200)
         temporary = output/f'.export.{ext}.tmp'; temporary.write_bytes(buffer.getvalue())
