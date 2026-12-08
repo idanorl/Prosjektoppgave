@@ -1,7 +1,7 @@
 ﻿
 """NO2: faktisk forbruk og dagen-for-prognose fra ENTSO-E.
 Historisk prototype. Bruk analyse_2025.py for den aktive årsanalysen.
-Kjor separat: python legacy/analyse_entsoe.py
+Kjor separat: python archive/legacy/analyse_entsoe.py
 Avhengigheter: entsoe-py pandas matplotlib
 Nokkel: ENTSOE_API_KEY, eller api_key i eksisterende Test_entsoe.py.
 """
@@ -17,7 +17,7 @@ from matplotlib.ticker import FuncFormatter
 from entsoe import EntsoePandasClient
 from entsoe.exceptions import NoMatchingDataError
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "Data" / "entsoe_no2"
 START = pd.Timestamp("2025-09-06", tz="Europe/Oslo")
 END = pd.Timestamp("2026-09-06", tz="Europe/Oslo")

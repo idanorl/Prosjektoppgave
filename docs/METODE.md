@@ -22,7 +22,7 @@ eksplisitt uten å anta at ulike datasett er sammenlignbare.
 | `net_import_MW` | sum av alle seks NO2-forbindelser | krever full dekning i begge retninger |
 | `residual_load_onshore_MW` | last − landvind | inkluderer ikke all fornybar produksjon |
 
-Den gamle `legacy/analyse_entsoe.py` har prognose minus faktisk. Den nye pakken bruker
+Den gamle `archive/legacy/analyse_entsoe.py` har prognose minus faktisk. Den nye pakken bruker
 konsekvent faktisk minus prognose. Sammenlign derfor ikke bias mellom de to
 uten å bytte fortegn. MW er effekt; MW ganger timer gir MWh.
 

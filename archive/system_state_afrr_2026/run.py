@@ -1,6 +1,9 @@
 """Same four-panel figure, with aFRR CM Up; uses local data only."""
+from pathlib import Path
+
 import pandas as pd
-from .system_state_hydbal_2026 import ROOT, OUT, START, END, TZ, plot
+
+from kraftanalyse.system_state_hydbal_2026 import END, OUT, ROOT, START, TZ, plot
 
 
 def run():
@@ -19,7 +22,7 @@ def run():
     expected = pd.Series((ends.tz_convert('UTC')-weekly.index.tz_convert('UTC')).total_seconds()/3600, index=weekly.index)
     weekly = weekly.where(grouped.count()/expected >= .95).where(ends <= END)
     means = means.drop(columns='mfrr_up_price_eur_mw').assign(**{column: weekly.reindex(means.index)})
-    output = ROOT/'outputs/analyses_2024_2026'
+    output = Path(__file__).resolve().parent/'exports'
     output.mkdir(parents=True, exist_ok=True)
     means.to_csv(output/'system_state_afrr_2026_weekly.csv')
     plot(means, ['load_actual_no2_mw', 'da_price_no2_eur_mwh', column],

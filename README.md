@@ -1,5 +1,10 @@
 # Kraftanalyse: NO2, last og reservekapasitet
 
+For prosjektoppgaven, se [Gjenskape rapportresultatene](docs/REPORT_RESULTS.md).
+Der står kjørerekkefølgen, hvilke datauttak som trengs, og hvilken eksport
+som hører til hver figur og tabell. Utforskende materiale som er flyttet
+ut av hovedarbeidsflyten, ligger i [archive](archive/README.md).
+
 DE-LU day-ahead fra 2024 til siste avsluttede leveringsdøgn kan hentes med
 `python analyse_2025.py germany-day-ahead`. Original time-/kvartersoppløsning
 beholdes i separate snapshots, uten figurer eller analyse. Se
@@ -115,7 +120,7 @@ filnavn og kalendergrenser må også tilpasses før andre perioder analyseres.
 | `Data/processed/` | Bearbeidede time- og ukedata |
 | `outputs/review_2025/` | Figurer, analysetabeller og kvalitetsrapporter |
 | `tests/` | Tester med syntetiske data uten nettverk |
-| `legacy/` | Historisk prototype, utenfor hovedarbeidsflyten |
+| `archive/legacy/` | Historisk prototype, utenfor hovedarbeidsflyten |
 
 De viktigste figurene er `2025_weekly_overview.png` og
 `2025_correlations.png`; begge lagres også som PDF.
@@ -123,11 +128,11 @@ Se [dataordboken](docs/DATA_DICTIONARY_2025.md) for enheter og analysevalg.
 
 ## Omfang
 
-`analyse_2025.py` er den eneste aktive analyseinngangen. `hourly` kjører den nye
+`analyse_2025.py` er felles inngang for flere datauttak og timeanalysen. `hourly` kjører den nye
 last-/kapasitetsanalysen. For den gamle ukeanalysen henter `download`
 ENTSO-E-data, og `analyse` behandler Statnett/NVE og lager ukefigurene.
 Den tidligere systemtilstandsarbeidsflyten er fjernet; historikken ligger i Git.
-Eksisterende `legacy/` er beholdt som arkiv og er ikke del av kjøringen.
+Den historiske prototypen ligger i `archive/legacy/`.
 
 `2025_weekly_overview.png/.pdf` viser ukesmiddel av reservepris,
 day-ahead-pris og vind, samt nyttbart tilsig i GWh per uke.
