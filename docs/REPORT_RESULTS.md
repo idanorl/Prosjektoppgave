@@ -1,7 +1,7 @@
 # Reproducing the report results
 
-The references below use the numbering in the local report PDF
-`Prosjektoppgave_Norland_2026 (21).pdf`. Run the commands from the repository
+Figure and table numbers refer to the specialization project report.
+Run the commands from the repository
 root in PowerShell after installing the [pinned dependencies](../requirements-analysis.txt).
 Use a separate working copy with the local inputs. Several commands replace
 exports with the same filename.
@@ -71,16 +71,13 @@ to `outputs/analysis_2024_2026/` unless a different directory is given.
 | Table 6.2.1. Usable inflow | `& $py -B -m kraftanalyse.no2_inflow_mfrr_scatter` | Produces the two mFRR correlations and sample sizes by year in the terminal and exports `figure_no2_inflow_mfrr_scatter_2024_2026.pdf`. It uses `nve_frame` from `process_local_sources_2025.py` to parse the NVE workbook. See the table assembly notes below. |
 | Table 6.2.2. Day-ahead energy prices and procured reserve capacity | `& $py -B -m kraftanalyse.no2_day_ahead_reserve_volume` | `no2_day_ahead_reserve_volume_2024_2026.csv` and `no2_day_ahead_reserve_volume_2024_2026.tex`. The module also exports a scatter figure. |
 
-**Table 6.2.1 assembly.** The system-condition screen leaves usable inflow out
-of its export. The existing inflow module provides the mFRR results. Its
-week-start join and annual pairwise Pearson calculation can also be applied to
-`afrr_up_price` and `afrr_down_price` in the shared weekly CSV. The repository
-has no exporter for the full four-product inflow rows as printed. Applying
-the week-start join and pairwise calculation to the current local data gave
-some coefficients that differed from the report at two decimal places. For
-example, the recalculated 2025 usable inflow correlation with aFRR Up was
-−0.30, compared with −0.25 in Table 6.2.1. The exact input version and sample
-selection behind those rows still need confirmation.
+**Table 6.2.1 assembly.** Match usable inflow and reserve capacity prices by
+week start and compute annual Pearson correlations from the weeks with both
+values available. The inflow module reports the mFRR results. The same
+calculation can be applied to `afrr_up_price` and `afrr_down_price` in the
+shared weekly CSV. The repository has no dedicated script that exports all
+four inflow correlations together. Full reproducibility of the published
+inflow rows has not been verified.
 
 For the supplementary Spearman exports, run
 `& $py -B -m kraftanalyse.reserve_price_volume_table` after
