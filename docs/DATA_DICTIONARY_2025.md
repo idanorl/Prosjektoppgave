@@ -1,5 +1,20 @@
 # Dataordbok og analysevalg for NO2/2025
 
+## Kjøring
+
+Fra prosjektroten i det virtuelle miljøet henter
+`python analyse_2025.py download` døgnmarkedspris, faktisk vind og
+vindprognose. Bruk `--product day-ahead` eller `--product wind` for et
+deluttak. `--offline` bygger timefiler fra lokale råuttak. Bruk samme
+`--chunk-days` som ved nedlasting for å finne de samme deluttakene.
+Ved ufullstendig dekning får timefilene suffikset `_partial.csv`, og
+kommandoen gir avslutningskode 2.
+
+`python analyse_2025.py analyse` bruker lokale data. Den leser
+`Data/raw/statnett/OtherReserves-mFRR-CM-2025.csv` og arket `Export` i
+`Data/raw/nve/hydrologiske_data.xlsx`. Den skriver bearbeidede filer i
+`Data/processed/` og analyseresultater i `outputs/review_2025/`.
+
 Tidsstempler i CSV-filer er UTC. Kalenderår, måneder og uker tolkes i
 Europe/Oslo. Sluttgrenser er eksklusive. Manglende observasjoner er NaN,
 ikke null; reelle nuller og pristopper beholdes.

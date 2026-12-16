@@ -6,6 +6,11 @@ Kjør `python analyse_2025.py hourly` i prosjektets virtuelle miljø. Legg til
 `--offline` for å bruke nedlastede råuttak uten nettverk. Konfigurasjonen er
 `configs/hourly_2024_2025.json`. API-nøkkelen leses bare fra miljø/.env.
 
+`--download-only` stopper etter datainnhenting, og `--build-only` stopper
+etter bygging av timetabellen. Råuttakene ligger under
+`Data/raw/entsoe_hourly_2024_2025/`. Lukk Statnett-eksportene i Excel
+hvis de er låst under kjøring.
+
 - `kraftanalyse/hourly_data.py`: innhenting, Statnett-lesing, timetabell og kvalitetskontroll.
 - `kraftanalyse/reserve_capacity.py`: ENTSO-E A81 ZIP/XML for kapasitet.
 - `kraftanalyse/hourly_plots.py`: enkle beregninger og fem figurtyper.
